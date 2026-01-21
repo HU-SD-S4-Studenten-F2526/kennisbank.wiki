@@ -8,10 +8,10 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 | Les | Datum | Voorbereiden | In de les | Opmerking |
 | --- | --- | --- | --- | --- |
-| Les 1 | maandag 9 februari | _geen_ | _geen_ |  |
-| Les 2 | dinsdag 10 februari | _geen_ | _geen_ |  |
-| Les 3 | woensdag 11 februari | _geen_ | _geen_ |  |
-| Les 4 | vrijdag 13 februari | _geen_ | _geen_ |  |
+| Les 1 | maandag 9 februari |     | Introductie S4<br/>Teamvorming<br/>Introductie Portflow<br/><br/>Lingo! |     |
+| Les 2 | dinsdag 10 februari | Opdrachten:<br/>[1. Shrijf Gherkin voor Lingo](https://github.com/HU-SD-S4/S4-kennisbank/wiki/Introductieweek/_edit)<br/>[2. Definieer een API contract](https://github.com/HU-SD-S4/S4-kennisbank/wiki/Introductieweek/_edit)<br/>[3. Maak een domein model](https://github.com/HU-SD-S4/S4-kennisbank/wiki/Introductieweek/_edit) | Peerfeedback op opdracht 1 t/m3<br/>Uitleg portfolio toetsing<br/>[Peerfeedback oefening](https://github.com/HU-SD-S4/S4-kennisbank/wiki/Introductieweek/_edit) |     |
+| Les 3 | woensdag 11 februari | _geen_ | _geen_ |     |
+| Les 4 | vrijdag 13 februari | _geen_ | _geen_ |     |
 
 ### Vakantie (maandag 16 februari t/m vrijdag 20 februari)
 
