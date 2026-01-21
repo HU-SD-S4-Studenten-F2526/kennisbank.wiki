@@ -4,7 +4,27 @@ Deze pagina beschrijft aan de hand van een voorbeeld hoe we met Portflow werken.
 
 We laten zien hoe we een (of meerdere) portfiolio-item opbouwen, welke context we waar neer zetten, en hoe we dit vormgeven. Dit doen we aan de hand van een fictieve casus gebasseerd op een werkelijke les.
 
-**De casus:**
+**TLDR**
+
+- Kies de correcte activiteit
+  
+  - Voor User Stories: nieuwe activiteit
+    
+    - Link deze ook aan de correcte leeruitkomsten
+  
+  - Voor de rest: voeg toe als nieuw bewijs aan de activiteit
+
+- Kies als bewijs meestal 'Vrije tekst'
+
+- Zorg er voor dat je goed linkt / verwijst
+  
+  - Verplaats je in de docent: kan die jouw goed beoordelen zonder veel door te klikken? Heeft die alle informatie op handen?
+
+- Omschrijf beknopt wat je hebt geleerd **als bewijsfeedback** en link ook dit aan de correcte leeruitkomsten (dit maakt het voor docenten makkelijk tijdens peilmomenten)
+
+- Link ook andere relevante bewijsfeedback (van peers en docenten) aan de correcte leeruitkomsten
+
+**De casus / je project:**
 
 Je werkt aan een applicatie die ijsjes in verschillende configuraties kan uitdelen, denk aan verschillende smaken (mango, banaan, etc), maar ook verschillende toppings (chocoladedip, discodip). 
 
@@ -44,8 +64,12 @@ Tijdens de les krijg je peers toegewezen die jouw werk gaan beoordelen. In de le
 
 Stap ook hiervoor weer in de schoenen van je medestudenten. Wat zouden ze mee moeten krijgen om jouw verzoek goed te kunnen beoordelen. Of nog makkelijker, je gaat van andere studenten ook peer-feedback-verzoeken krijgen. Wat zou je in deze verzoeken willen zien om hun te beoordelen? Die context zul je zelf dus ook moeten geven. In dit geval is het dus logisch om een link naar de PR te geven, inclusief de criteria voor jouw pattern.
 
-![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Voorbeeld-Portflow-images\verzoek-feedback.jpg)
+Je kan dit via Portflow aanvragen, maar in het geval van code hoort de feedback in de PR zelf. Dit lijkt ook het meest op een professionele setting. Waar je feedback vraagt mag je zelf weten, maar de reactie in dit geval op code hoort in GitHub.
 
 **Tijdens / na de les**
+
+Tijdens de les krijg je feedback van je peers, deze neem je op in je portfolio. Eventueel leidt dit tot een aanpassing aan de PR, sowieso leidt de hele oefening tot 'dat je iets hebt geleerd'. Dit kun je idealiter tijdens de les afronden, anders doe je het thuis. Deze feedback ontvang je in 
+
+In dit geval was er nog veel te leren over de inhoud, en kreeg je veel waardevolle feedback (in GitHub)![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Voorbeeld-Portflow-peerfeedback.jpg)en heb je nog flinke wijzigingen moeten doen wat leidde tot dit deze change op de PR: https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/pull/2/commits/704f2b34ea3a21889c9fa88bb5613af0eb8572f5
 
 
