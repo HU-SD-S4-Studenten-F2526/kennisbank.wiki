@@ -70,6 +70,6 @@ Je kan dit via Portflow aanvragen, maar in het geval van code hoort de feedback 
 
 Tijdens de les krijg je feedback van je peers, deze neem je op in je portfolio. Eventueel leidt dit tot een aanpassing aan de PR, sowieso leidt de hele oefening tot 'dat je iets hebt geleerd'. Dit kun je idealiter tijdens de les afronden, anders doe je het thuis. Deze feedback ontvang je in 
 
-In dit geval was er nog veel te leren over de inhoud, en kreeg je veel waardevolle feedback (in GitHub)![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Voorbeeld-Portflow-peerfeedback.jpg)en heb je nog flinke wijzigingen moeten doen wat leidde tot dit deze change op de PR: https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/pull/2/commits/704f2b34ea3a21889c9fa88bb5613af0eb8572f5
+In dit geval was er nog veel te leren over de inhoud, en kreeg je veel waardevolle feedback (in GitHub)![](Voorbeeld-Portflow-peerfeedback.jpg)en heb je nog flinke wijzigingen moeten doen wat leidde tot dit deze change op de PR: https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/pull/2/commits/704f2b34ea3a21889c9fa88bb5613af0eb8572f5
 
 
