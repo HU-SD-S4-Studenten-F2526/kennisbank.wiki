@@ -1,1 +1,1 @@
-[[page2#header]]
+[[Setup Guide#installation-steps]]
