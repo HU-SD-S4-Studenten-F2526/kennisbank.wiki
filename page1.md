@@ -1,1 +1,1 @@
-[[page2#installation-steps]]
+[Installation steps](page2#installation-steps)
