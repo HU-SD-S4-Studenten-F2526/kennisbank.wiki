@@ -49,17 +49,7 @@ Afspraken hoeven niet perfect SMART te zijn, maar wel:
 
 ## Kwaliteitscriteria voor een teamcontract
 
-Een goed teamcontract voldoet aan de volgende criteria:
-
-- De afspraken zijn **concreet en duidelijk geformuleerd**
-- Je kunt vaststellen of iemand zich aan de afspraak houdt
-- De afspraken beschrijven **gedrag**, geen intenties of gevoelens
-- Het document is **bruikbaar bij conflicten of problemen**
-- Het contract is **gezamenlijk opgesteld**
-- Het contract wordt **regelmatig geëvalueerd en aangepast**
-- De afspraken passen bij dit vak, dit team en deze context
-
-👉 Als je er niemand op kunt aanspreken, is het geen goede afspraak.
+zie [team contract](Criteria#Teamcontract)
 
 ---
 

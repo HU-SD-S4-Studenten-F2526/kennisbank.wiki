@@ -106,10 +106,20 @@ Voor specifieke UML-soorten, zie hieronder.
 - De Singleton heeft aantoonbare meerwaarde  
   - Indien de instantie niet uniek zou zijn, zouden er fouten of gebreken optreden
 
-## Decorator
+### Decorator
 
 - Alle concrete implementaties erven van dezelfde interface
 - De decorators hebben een referentie naar een decoratee, en roepen deze aan
 - De decorators hebben een duidelijk afgebakende verantwoordelijkheid / losse functionaliteit
 - De decorator wordt ergens in de code gebruikt
 - De decorator heeft meerwaarde (zijn er redenen om de functionaliteiten los te koppelen / zijn er meerdere configuraties die gebruikt zijn? / etc?)
+
+## Teamcontract
+
+- De afspraken zijn **concreet en duidelijk geformuleerd**
+- Je kunt vaststellen of iemand zich aan de afspraak houdt
+- De afspraken beschrijven **gedrag**, geen intenties of gevoelens
+- Het document is **bruikbaar bij conflicten of problemen**
+- Het contract is **gezamenlijk opgesteld**
+- Het contract wordt **regelmatig geëvalueerd en aangepast**
+- De afspraken passen bij dit vak, dit team en deze context
