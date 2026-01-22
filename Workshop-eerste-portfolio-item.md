@@ -130,9 +130,9 @@ De tekst bij het bewijs:
 
 
 
-![portflow_bewijsfeedback.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\portflow_bewijsfeedback.png)
+![portflow_bewijsfeedback.png](portflow_bewijsfeedback.png)
 
-![portflow_bewijsfeedback_doelen.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\portflow_bewijsfeedback_doelen.png)
+![portflow_bewijsfeedback_doelen.png](portflow_bewijsfeedback_doelen.png)
 
 ---
 
@@ -143,7 +143,7 @@ De tekst bij het bewijs:
 - Vraag feedback aan via Portflow
 - Koppel deze feedback aan de juiste doelen
 
-![portfolio_vraag_je_docent_om_feedback.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\portfolio_vraag_je_docent_om_feedback.png)
+![portfolio_vraag_je_docent_om_feedback.png](portfolio_vraag_je_docent_om_feedback.png)
 
 
 
@@ -154,7 +154,7 @@ De tekst bij het bewijs:
 3. Vraag de docent te bevestigen dat jouw weergave klopt
 4. Koppel het bewijs én de feedback aan de juiste doelen
 
-![portflow_feedbackdocent_zelf_opschrijven.png](C:\Users\annet.boog\OneDrive%20-%20Stichting%20Hogeschool%20Utrecht\Documents\semester4\afbeeldingen2\portflow_feedbackdocent_zelf_opschrijven.png)
+![portflow_feedbackdocent_zelf_opschrijven.png](portflow_feedbackdocent_zelf_opschrijven.png)
 
 
 
