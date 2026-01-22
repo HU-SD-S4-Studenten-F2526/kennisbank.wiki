@@ -158,11 +158,11 @@ De tekst bij het bewijs:
 
 
 
-## Deel 9 - Bepalen waar je staat adhv de eeruitkomstenview
+## Deel 9 - Bepalen waar je staat adhv de leeruitkomstenview
 
 - Klik op de leeruitkomst die je hebt gekoppeld aan de bewijsfeedback
   
-  ![portflow_bewijsfeedback_klik_leeruitkomst.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\portflow_bewijsfeedback_klik_leeruitkomst.png)
+  ![portflow_bewijsfeedback_klik_leeruitkomst.png](portflow_bewijsfeedback_klik_leeruitkomst.png)
 
 - De Leeruikomst opent
 
