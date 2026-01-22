@@ -3,18 +3,6 @@
 Dit document beschrijft de criteria die van toepassing zijn op bepaalde onderwerpen.  
 Criteria vormen punten van feedback waarnaar gekeken wordt door (peer)assessors.
 
-## Inhoud
-
-- [Portflow](#portflow)
-- [REST](#rest)
-- [JSON voorbeeldresponse](#json-voorbeeldresponse)
-- [UML](#uml)
-  - [Class diagram](#class-diagram)
-  - [ORM](#orm)
-  - [Domein](#domein)
-- [Testen](#testen)
-- [Gherkin](#gherkin)
-
 ---
 
 ## Portflow
@@ -57,8 +45,6 @@ Criteria vormen punten van feedback waarnaar gekeken wordt door (peer)assessors.
 - Gebruikt correcte datatypen
 - Gebruikt realistische waarden
 
----
-
 ## UML
 
 De volgende punten zijn van toepassing op alle UML.  
@@ -89,13 +75,9 @@ Voor specifieke UML-soorten, zie hieronder.
 
 - TODO: Domein met domeinlogica-gaten
 
----
-
 ## Testen
 
 - Unit testen
-
----
 
 ## Gherkin
 
@@ -110,3 +92,24 @@ Voor specifieke UML-soorten, zie hieronder.
 - Given wordt gebruikt om precondities op te stellen
 - When wordt gebruikt om een actie uit te voeren
 - Then wordt gebruikt om te valideren
+
+## Design Patterns
+
+### Singleton
+
+- De constructor is expliciet `private`
+- De Singleton bevat een statische instantievariabele van zichzelf
+- De Singleton heeft een `getInstance()`- (of vergelijkbare) methode die:
+  - de instantie aanmaakt indien deze nog niet bestaat
+  - de instantie retourneert
+- De Singleton wordt ergens in de code gebruikt
+- De Singleton heeft aantoonbare meerwaarde  
+  - Indien de instantie niet uniek zou zijn, zouden er fouten of gebreken optreden
+
+## Decorator
+
+- Alle concrete implementaties erven van dezelfde interface
+- De decorators hebben een referentie naar een decoratee, en roepen deze aan
+- De decorators hebben een duidelijk afgebakende verantwoordelijkheid / losse functionaliteit
+- De decorator wordt ergens in de code gebruikt
+- De decorator heeft meerwaarde (zijn er redenen om de functionaliteiten los te koppelen / zijn er meerdere configuraties die gebruikt zijn? / etc?)
