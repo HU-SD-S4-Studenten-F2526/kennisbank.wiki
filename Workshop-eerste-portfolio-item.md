@@ -48,7 +48,7 @@ Het **teamcontract** hoort bij de activiteit **Teambuilding** en wordt gedurende
 
 
 
-![portflow_semester4_template.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\portflow_semester4_template.png)
+![portflow_semester4_template.png](portflow_semester4_template.png)
 
 
 
