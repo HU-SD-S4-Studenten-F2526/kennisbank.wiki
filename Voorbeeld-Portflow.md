@@ -44,7 +44,9 @@ Ga naar 'portflow' -> 'je collectie' -> Collectiebewijs -> activiteiten
 
 Zoek onder de activiteiten naar user story, open deze, lees de instructie door. Je leest dat je een nieuwe activiteit moet maken met dit als template:![](Voorbeeld-Portflow-navigeren-user-story-template.jpg)![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Voorbeeld-Portflow-navigeren-user-story-template.jpg)
 
-Maak dus een nieuwe activiteit aan, geef deze de correcte naam (koppel deze aan US #1), en koppel de correcte leerdoelen. Vooralsnog kiezen we leerdoel architectuur want we doen dit voor architectuur. Maar ook onderzoekend wat je hebt dit pattern zelf onderzocht voordat de les begon. Je kan deze doelen later altijd bijwerken.![](C:\Users\jelle.dejong\AppData\Roaming\marktext\images\2026-01-21-14-03-46-image.png)
+Maak dus een nieuwe activiteit aan, geef deze de correcte naam (koppel deze aan US #1), en koppel de correcte leerdoelen. Vooralsnog kiezen we leerdoel architectuur want we doen dit voor architectuur. Maar ook onderzoekend wat je hebt dit pattern zelf onderzocht voordat de les begon. Je kan deze doelen later altijd bijwerken.
+
+![](Voorbeeld-Portflow-doelen-koppelen-aan-activiteit.png)
 
 Scroll naar de nieuwe activiteit en kies voor 'voeg bewijs toe'
 
