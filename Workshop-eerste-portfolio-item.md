@@ -136,7 +136,7 @@ De tekst bij het bewijs:
 
 ---
 
-### Deel 8 -Manieren om feedback van de docent te krijgen
+## Deel 8 -Manieren om feedback van de docent te krijgen
 
 #### Optie 1 – Schriftelijke feedback
 
@@ -157,6 +157,20 @@ De tekst bij het bewijs:
 ![portflow_feedbackdocent_zelf_opschrijven.png](C:\Users\annet.boog\OneDrive%20-%20Stichting%20Hogeschool%20Utrecht\Documents\semester4\afbeeldingen2\portflow_feedbackdocent_zelf_opschrijven.png)
 
 
+
+## Deel 9 - Bepalen waar je staat adhv de eeruitkomstenview
+
+- Klik op de leeruitkomst die je hebt gekoppeld aan de bewijsfeedback
+  
+  ![portflow_bewijsfeedback_klik_leeruitkomst.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\portflow_bewijsfeedback_klik_leeruitkomst.png)
+
+- De Leeruikomst opent
+
+- Klik op de tab: "Feedback"
+  
+  
+
+> **!Om te bepalen waar je staat, kijkt de docent naar de feedback die hier staat. Als je geen bewijsfeedback hebt of geen doelen aan je bewijsfeedback hebt gekoppelt, dan worden je bewijzen niet meegenomen in de peilmomenten en de eindbeslissing.**
 
 ---
 
