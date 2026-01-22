@@ -40,23 +40,23 @@ De laatste stap voor de voorbereiding is dat je dit werk ook nog in Portflow vas
 
 Ga naar 'portflow' -> 'je collectie' -> Collectiebewijs -> activiteiten
 
-![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Voorbeeld-Portflow-images\navigeren-collectiebewijs.jpg)
+![](Voorbeeld-Portflow-navigeren-collectiebewijs.jpg)
 
-Zoek onder de activiteiten naar user story, open deze, lees de instructie door. Je leest dat je een nieuwe activiteit moet maken met dit als template:![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Voorbeeld-Portflow-images\navigeren-user-story-template.jpg)
+Zoek onder de activiteiten naar user story, open deze, lees de instructie door. Je leest dat je een nieuwe activiteit moet maken met dit als template:![](Voorbeeld-Portflow-navigeren-user-story-template.jpg)![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Voorbeeld-Portflow-navigeren-user-story-template.jpg)
 
 Maak dus een nieuwe activiteit aan, geef deze de correcte naam (koppel deze aan US #1), en koppel de correcte leerdoelen. Vooralsnog kiezen we leerdoel architectuur want we doen dit voor architectuur. Maar ook onderzoekend wat je hebt dit pattern zelf onderzocht voordat de les begon. Je kan deze doelen later altijd bijwerken.![](C:\Users\jelle.dejong\AppData\Roaming\marktext\images\2026-01-21-14-03-46-image.png)
 
 Scroll naar de nieuwe activiteit en kies voor 'voeg bewijs toe'
 
-![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Voorbeeld-Portflow-images\voeg-bewijs-toe.jpg)
+![](Voorbeeld-Portflow-voeg-bewijs-toe.jpg)
 
 Kies **vrijwel altijd** voor 'Vrije tekst'
 
-![](C:\Users\jelle.dejong\AppData\Roaming\marktext\images\2026-01-21-14-06-26-image.png)
+![](Voorbeeld-Portflow-vrije-tekst.png)
 
 Voorzie de bewijstekst van relevante informatie. Denk hierbij altijd aan het volgende: 'als ik docent zou zijn, wat zou ik willen zien van de student om de aangemerkte leeruitkomsten (architectuur en onderzoekend vermogen) te willen zien?' Voor het architecturele gedeelte: natuurlijk een link naar de PR. Check ook zelf of deze PR inderdaad de correcte informatie bevat. Wat betreft onderzoekende vermogen, laat de bronnen zien die je geraadpleegd hebt bijvoorbeeld. Een bewijs zou dan als volgt er uit kunnen zien:
 
-![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Voorbeeld-Portflow-images\voeg-bewijs-toe-2.png)
+![](Voorbeeld-Portflow-voeg-bewijs-toe-2.png)
 
 **De les**
 
@@ -64,12 +64,38 @@ Tijdens de les krijg je peers toegewezen die jouw werk gaan beoordelen. In de le
 
 Stap ook hiervoor weer in de schoenen van je medestudenten. Wat zouden ze mee moeten krijgen om jouw verzoek goed te kunnen beoordelen. Of nog makkelijker, je gaat van andere studenten ook peer-feedback-verzoeken krijgen. Wat zou je in deze verzoeken willen zien om hun te beoordelen? Die context zul je zelf dus ook moeten geven. In dit geval is het dus logisch om een link naar de PR te geven, inclusief de criteria voor jouw pattern.
 
-Je kan dit via Portflow aanvragen, maar in het geval van code hoort de feedback in de PR zelf. Dit lijkt ook het meest op een professionele setting. Waar je feedback vraagt mag je zelf weten, maar de reactie in dit geval op code hoort in GitHub.
+In het geval van feedback op een PR, willen we deze in GitHub zelf zien, dat is immers hoe het in de praktijk ook werkt.
 
 **Tijdens / na de les**
 
-Tijdens de les krijg je feedback van je peers, deze neem je op in je portfolio. Eventueel leidt dit tot een aanpassing aan de PR, sowieso leidt de hele oefening tot 'dat je iets hebt geleerd'. Dit kun je idealiter tijdens de les afronden, anders doe je het thuis. Deze feedback ontvang je in 
+Tijdens de les krijg je feedback van je peers, deze neem je op in je portfolio. Eventueel leidt dit tot een aanpassing aan de PR, sowieso leidt de hele oefening tot 'dat je iets hebt geleerd'. 
 
 In dit geval was er nog veel te leren over de inhoud, en kreeg je veel waardevolle feedback (in GitHub)![](Voorbeeld-Portflow-peerfeedback.jpg)en heb je nog flinke wijzigingen moeten doen wat leidde tot dit deze change op de PR: https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/pull/2/commits/704f2b34ea3a21889c9fa88bb5613af0eb8572f5
 
+Tenslotte moeten we dit nog vormgeven in Portflow.
 
+- Voeg een nieuwe versie van het bewijs toe waarin je toevoegt hoe je te werk bent gegaan. Zodat wij als docenten jouw pad kunnen volgen.
+
+- Voeg daarnaast een stuk reflectie toe, beschrijf beknopt wat je hebt geleerd, zowel vanuit je eerste poging als je eventuele herziene poging na de review
+
+![](Voorbeeld-Portflow-v2-en-reflectie.jpg)
+
+Koppel tenslotte dit stuk reflectie weer toe aan de leerdoelen
+
+![](Voorbeeld-Portflow-koppel-feedback-aan-doelen.jpg)
+
+![](Voorbeeld-Portflow-link-naar-doelen.png)
+
+In dit geval koppelen we aan architectuur, maar ook aan lerend vermogen. Uit het stuk reflectie blijkt lerend vermogen. Let op dat we deze nu niet linken aan onderzoekend vermogen, want uit dit stuk blijkt geen onderzoekend vermogen.
+
+Controleer nadat je deze aan een leeruitkomst hebt gekoppeld nog even of het er ook 'goed uitziet'. Docenten kijken o.a. per leeruitkomst naar je reflectie- en feedbacktrail. Je kan deze zelf ook inzien. Klik op de leeruitkomst:
+
+![](Voorbeeld-Portflow-leeruitkomst-overview-openen.jpg)
+
+Er opent een nieuw scherm, waar je docent ook naar kijkt. Klik hier op het tabje 'feedback', en je ziet een flow van feedback over de leeruitkomst:
+
+![](Voorbeeld-Portflow-leeruitkomst-overview-feedbacktrail.jpg)
+
+Verplaats jezelf weer in de rol van docent. Stel je scrollt door een dergelijk overzicht heen, geeft het genoeg informatie om een oordeel over je groei en competenties te kunnen schetsen? Dan zit je goed!
+
+Let er op dat je beknopt genoeg schrijft dat het geen heel proza is. Maar ook niet te beknopt dat we niet inhoudelijk kunnen oordelen. Waar een goede grens ligt zul je zelf logisch over moeten redeneren.
