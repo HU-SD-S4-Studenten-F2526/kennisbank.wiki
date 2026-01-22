@@ -49,7 +49,7 @@ Afspraken hoeven niet perfect SMART te zijn, maar wel:
 
 ## Kwaliteitscriteria voor een teamcontract
 
-zie [team contract](Criteria#Teamcontract)
+zie [team contract](criteria#teamcontract)
 
 ---
 
