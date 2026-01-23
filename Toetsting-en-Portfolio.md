@@ -181,7 +181,7 @@ Deze feedbackgeschiedenis vormt een belangrijk onderdeel van de input voor **BOF
 
 ---
 
-### 3.2 Soorten feedback in semester 4
+## 3.2 Soorten feedback in semester 4
 
 We onderscheiden verschillende typen feedback:
 
@@ -251,6 +251,14 @@ OF:
 - vindt plaats tijdens het werken
 - gebruik je om bij te sturen en te verdiepen
 
+**OF kan worden gegeven door o.a.:**
+
+- docenten
+- medestudenten
+- de opdrachtgever
+- de SLB’er
+- gebruikers die je applicatie testen
+
 👉 **Beroepsproducten moeten voldoen aan kwaliteitscriteria.**
 
 ---
@@ -298,6 +306,12 @@ BOF:
 - helpt bepalen wat je nog moet laten zien of verdiepen
 - vormt input voor de uiteindelijke beoordeling
 
+**Belangrijk:**
+
+- **Alleen docenten geven BOF.**
+- Bij het formuleren van BOF worden **OF-momenten meegenomen**.
+  De ontwikkelingsfeedback op beroepsproducten vormt daarmee een belangrijke onderbouwing voor BOF.
+
 👉 **Leeruitkomsten worden geduid met behulp van de eenpuntsrubriek.**
 
 ---
@@ -323,7 +337,7 @@ Zo ontstaat een gedeeld referentiekader voor kwaliteit.
 
 ---
 
-### 3.6 Hoe feedback wordt gewogen: BOND
+### 3.6 Hoe feedback wordt gewogen: BOND
 
 Bij het duiden van je portfolio wordt het **BOND-principe** gebruikt.  
 Dit is **geen beoordelingsmodel**, maar een **denkkader** om holistisch te kijken.
