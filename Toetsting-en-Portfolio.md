@@ -85,7 +85,7 @@ Tijdens het werken aan beroepsproducten doorloop je een vaste set aan activiteit
 
 ### 2.1 Activiteiten vastleggen in je portfolio
 
-Deze activiteiten zijn zichtbaar als **portfolio-activiteiten** in Porflow.
+Deze activiteiten zijn zichtbaar als **portfolio-activiteiten** in Portflow.
 
 Elke keer dat je een activiteit uitvoert:
 
@@ -93,13 +93,15 @@ Elke keer dat je een activiteit uitvoert:
 - leg je vast **wat je hebt gedaan**
 - en reflecteer je op **wat dit zegt over jouw leeruitkomsten**
 
+De uitzondering hierop is het werken aan stories. Voor iedere story die je wilt gebruiken in je portfolio, maak je een nieuwe activiteit aan. Hier wordt beschreven hoe je dat doet: https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Handleiding-Story-in-Portflow-zetten
+
 Onder **Bewijsfeedback** beschrijf je:
 
 - welk bewijs je toevoegt
 - welke feedback je hebt gekregen
 - wat je met de feedback hebt gedaan (feedforward)
 
-Aan docenten vraag je  of ze:
+Aan docenten vraag je of ze:
 
 - Jouw weergave van hun feebdack onder bewijsfeedback willen bevestigen.
 
@@ -148,8 +150,6 @@ Tijdens de beoordeling kijken we niet alleen naar **welke feedback je hebt gekre
 - wat je **met feedback hebt gedaan**
 - en welke **feedback jij zelf hebt gegeven**
 
-
-
 In je portfolio leg je het **feedbackproces** vast door te verwijzen naar bewijsstukken en feedbackmomenten.  
 Uit je portfolio moet blijken dat je een **volledige feedbackcyclus** hebt doorlopen.
 
@@ -176,8 +176,6 @@ Deze feedbackcyclus bestaat uit de volgende stappen:
 
 Door deze cyclus meerdere keren te doorlopen, ontstaat een **feedbackgeschiedenis** waarin jouw ontwikkeling zichtbaar wordt.  
 Deze feedbackgeschiedenis vormt een belangrijk onderdeel van de input voor **BOF** en uiteindelijk voor de **eindbeoordeling**.
-
-
 
 ---
 
@@ -373,8 +371,6 @@ BOND helpt om het totaalbeeld te duiden en vormt input voor BOF en uiteindelijk 
   → wordt onderbouwd met **BO**
 
 Je portfolio laat zien hoe deze elementen samenkomen in jouw ontwikkeling als beginnend professional.
-
-
 
 ---
 

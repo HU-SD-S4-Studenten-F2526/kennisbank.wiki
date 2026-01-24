@@ -38,19 +38,11 @@ Het **teamcontract** hoort bij de activiteit **Teambuilding** en wordt gedurende
 3. Kies **Importeer template**
 4. Gebruik deze code: SYP9MIB
 
-
-
 ![portflow_importeer_template.png](portflow_importeer_template.png)
-
-
 
 5. Bevestig en open de collectie
 
-
-
 ![portflow_semester4_template.png](portflow_semester4_template.png)
-
-
 
 ✅ Je hebt nu de **S4-collectie** toegevoegd.
 
@@ -91,16 +83,19 @@ Een collectie heeft **twee weergaves**:
 ### Stap 3: Teamcontract vastleggen
 
 1. Ga naar de **activiteiten-weergave**
+
 2. Zoek de activiteit **Teambuilding**
+
 3. Klik op **Voeg bewijs toe**
+
 4. Kies type: **Vrije tekst**
+
 5. Voeg toe:
 - Een korte toelichting
+
 - De **link naar jullie PR** waarin het teamcontract staat
   
   ![portflow_team_building_activiteit.png](portflow_team_building_activiteit.png)
-
-
 
 ---
 
@@ -128,8 +123,6 @@ De tekst bij het bewijs:
 - Koppel bewijsfeedback **altijd aan de juiste leeruitkomsten (doelen)**
 - Ongekoppelde en foutief gekoppelde feedback telt niet mee.
 
-
-
 ![portflow_bewijsfeedback.png](portflow_bewijsfeedback.png)
 
 ![portflow_bewijsfeedback_doelen.png](portflow_bewijsfeedback_doelen.png)
@@ -145,8 +138,6 @@ De tekst bij het bewijs:
 
 ![portfolio_vraag_je_docent_om_feedback.png](portfolio_vraag_je_docent_om_feedback.png)
 
-
-
 #### Optie 2 – Mondelinge feedback (voorkeur)
 
 1. Vraag mondeling feedback aan je docent
@@ -156,25 +147,19 @@ De tekst bij het bewijs:
 
 ![portflow_feedbackdocent_zelf_opschrijven.png](portflow_feedbackdocent_zelf_opschrijven.png)
 
-
-
-## Deel 9 - Bepalen waar je staat adhv de leeruitkomstenview
+## Deel 9 - Bepalen waar je staat adhv de eeruitkomstenview
 
 - Klik op de leeruitkomst die je hebt gekoppeld aan de bewijsfeedback
   
-  ![portflow_bewijsfeedback_klik_leeruitkomst.png](portflow_bewijsfeedback_klik_leeruitkomst.png)
+  ![portflow_bewijsfeedback_klik_leeruitkomst.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\portflow_bewijsfeedback_klik_leeruitkomst.png)
 
 - De Leeruikomst opent
 
 - Klik op de tab: "Feedback"
-  
-  
 
 > **!Om te bepalen waar je staat, kijkt de docent naar de feedback die hier staat. Als je geen bewijsfeedback hebt of geen doelen aan je bewijsfeedback hebt gekoppelt, dan worden je bewijzen niet meegenomen in de peilmomenten en de eindbeslissing.**
 
 ---
-
-
 
 ### Check jezelf
 
@@ -187,5 +172,3 @@ De tekst bij het bewijs:
 ---
 
 ## Tip voor later
-
-
