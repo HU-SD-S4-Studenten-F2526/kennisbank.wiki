@@ -122,8 +122,6 @@ Het document laat zien dat het team feedback kan ontvangen, beoordelen en verwer
 - Lesmateriaal S4 over samenwerking en retrospectives  
 - Eigen ervaringen en eerdere teamprojecten  
 
-
-
 ### Portfolio Item - Peerfeedback: Lingo Refinement
 
 ## Visie/scope, Scrum Artefacts en Scrum Events
