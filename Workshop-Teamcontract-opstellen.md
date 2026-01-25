@@ -1,5 +1,7 @@
 ## 
 
+(40 min)
+
 ### Doel van de workshop
 
 Aan het einde van deze workshop heeft het team:
@@ -10,7 +12,7 @@ Aan het einde van deze workshop heeft het team:
 
 ---
 
-## Stap 0 – Voorbereiding (technisch)
+## Stap 0 – Voorbereiding (technisch, 5 min)
 
 1. Clone de **classroom repository**  
    *(link volgt)*
