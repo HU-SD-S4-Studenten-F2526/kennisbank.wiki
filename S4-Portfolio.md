@@ -1,82 +1,126 @@
 ## Portfolio matrices
 
+### Introductieweek
+
+| Portfolio item          | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| ----------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Het Teamcontract]()    |     |     |     |     |     |     |     |     |
+| [Lingo refinement]()    |     |     |     |     |     |     |     |     |
+| [Lingo implementatie]() |     |     |     |     |     |     |     |     |
+
 ### Visie/scope, Scrum Artefacts en Scrum Events
 
-| Portfolio item | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-|---|---|---|---|---|---|---|---|---|
-| [Portfolio Item \- de Retro](#dp-portfolio-item-de-retro) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- de Review sessie](#dp-portfolio-item-de-review-sessie) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- de klassikale standup](#dp-portfolio-item-de-klassikale-standup) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- De planning meeting](#dp-portfolio-item-de-planning-meeting) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- feedback geven en ontvangen op gemaakte stories](#dp-portfolio-item-feedback-geven-en-ontvangen-op-gemaakte-stories) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- feedback van de opdrachtgever op visie/scope verwerken](#dp-portfolio-item-feedback-van-de-opdrachtgever-op-visie-scope-verwerken) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- Analyse met knelpunten en epics die geprioriseerd zijn](#dp-portfolio-item-analyse-met-knelpunten-en-epics-die-geprioriseerd-zijn) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- interview met de opdrachtgever](#dp-portfolio-item-interview-met-de-opdrachtgever) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- user stories met requirements in de vorm van gherkin](#dp-portfolio-item-user-stories-met-requirements-in-de-vorm-van-gherkin) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- de refinement meeting](#dp-portfolio-item-de-refinement-meeting) |  |  |  |  |  |  |  |  |
+| Portfolio item                                                                                                                                        | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Portfolio Item \- de Retro](#dp-portfolio-item-de-retro)                                                                                             |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- de Review sessie](#dp-portfolio-item-de-review-sessie)                                                                             |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- de klassikale standup](#dp-portfolio-item-de-klassikale-standup)                                                                   |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- De planning meeting](#dp-portfolio-item-de-planning-meeting)                                                                       |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- feedback geven en ontvangen op gemaakte stories](#dp-portfolio-item-feedback-geven-en-ontvangen-op-gemaakte-stories)               |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- feedback van de opdrachtgever op visie/scope verwerken](#dp-portfolio-item-feedback-van-de-opdrachtgever-op-visie-scope-verwerken) |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- Analyse met knelpunten en epics die geprioriseerd zijn](#dp-portfolio-item-analyse-met-knelpunten-en-epics-die-geprioriseerd-zijn) |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- interview met de opdrachtgever](#dp-portfolio-item-interview-met-de-opdrachtgever)                                                 |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- user stories met requirements in de vorm van gherkin](#dp-portfolio-item-user-stories-met-requirements-in-de-vorm-van-gherkin)     |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- de refinement meeting](#dp-portfolio-item-de-refinement-meeting)                                                                   |     |     |     |     |     |     |     |     |
 
 ### Overdrachts\- en intake documenten
 
-| Portfolio item | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-|---|---|---|---|---|---|---|---|---|
-| [Portfolio Item \- overdracht: de rol van de advanced coder](#dp-portfolio-item-overdracht-de-rol-van-de-advanced-coder) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- intake: de rol van advanced coder](#dp-portfolio-item-intake-de-rol-van-advanced-coder) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- overdragen van quality management](#dp-portfolio-item-overdragen-van-quality-management) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- De rol van de quality manager](#dp-portfolio-item-de-rol-van-de-quality-manager) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- intake van een rol: software architectuur](#dp-portfolio-item-intake-van-een-rol-software-architectuur) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- overdragen van de architectuur](#dp-portfolio-item-overdragen-van-de-architectuur) |  |  |  |  |  |  |  |  |
+| Portfolio item                                                                                                             | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| -------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Portfolio Item \- overdracht: de rol van de advanced coder](#dp-portfolio-item-overdracht-de-rol-van-de-advanced-coder)   |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- intake: de rol van advanced coder](#dp-portfolio-item-intake-de-rol-van-advanced-coder)                 |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- overdragen van quality management](#dp-portfolio-item-overdragen-van-quality-management)                |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- De rol van de quality manager](#dp-portfolio-item-de-rol-van-de-quality-manager)                        |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- intake van een rol: software architectuur](#dp-portfolio-item-intake-van-een-rol-software-architectuur) |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- overdragen van de architectuur](#dp-portfolio-item-overdragen-van-de-architectuur)                      |     |     |     |     |     |     |     |     |
 
 ### Challenges, opdrachten en kennispresentaties
 
-| Portfolio item | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-|---|---|---|---|---|---|---|---|---|
-| [Portfolio Item \- sorteeralgortitmes: implementatie en presentatie](#dp-portfolio-item-sorteeralgortitmes-implementatie-en-presentatie) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- Presentatie design patterns](#dp-portfolio-item-presentatie-design-patterns) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- the housing association](#dp-portfolio-item-the-housing-association) |  |  |  |  |  |  |  |  |
+| Portfolio item                                                                                                                           | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| ---------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Portfolio Item \- sorteeralgortitmes: implementatie en presentatie](#dp-portfolio-item-sorteeralgortitmes-implementatie-en-presentatie) |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- Presentatie design patterns](#dp-portfolio-item-presentatie-design-patterns)                                          |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- the housing association](#dp-portfolio-item-the-housing-association)                                                  |     |     |     |     |     |     |     |     |
 
 ### De codebase
 
-| Portfolio item | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-|---|---|---|---|---|---|---|---|---|
-| [Portfolio Item \- PR: toepassen van generics](#dp-portfolio-item-pr-toepassen-van-generics) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- Review: bestaande codebase reviewen: datastructuren](#dp-portfolio-item-review-bestaande-codebase-reviewen-datastructuren) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- PR: declararieve code in het project](#dp-portfolio-item-pr-declararieve-code-in-het-project) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- Review: de bestaande codebase reviewen\. Waar worden SOLID principles overschreden?](#dp-portfolio-item-review-de-bestaande-codebase-reviewen-waar-worden-solid-principles-overschreden) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- PR: unit integration testen](#dp-portfolio-item-pr-unit-integration-testen) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- PR: unittesten die gebruik maken van mocks](#dp-portfolio-item-pr-unittesten-die-gebruik-maken-van-mocks) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- Review: de bestaande unittesten reviewen](#dp-portfolio-item-review-de-bestaande-unittesten-reviewen) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- PR: unittesten voor het domein \(BE\)](#dp-portfolio-item-pr-unittesten-voor-het-domein-be) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- PR: Een cucumber file met gherkin specificaties](#dp-portfolio-item-pr-een-cucumber-file-met-gherkin-specificaties) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- PR review: design pattern reviewen](#dp-portfolio-item-pr-review-design-pattern-reviewen) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- PR: Een design pattern toepassen in je project](#dp-portfolio-item-pr-een-design-pattern-toepassen-in-je-project) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- PR: de backend code van het project opdelen in componenten](#dp-portfolio-item-pr-de-backend-code-van-het-project-opdelen-in-componenten) |  |  |  |  |  |  |  |  |
+| Portfolio item                                                                                                                                                                                              | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Portfolio Item \- PR: toepassen van generics](#dp-portfolio-item-pr-toepassen-van-generics)                                                                                                                |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- Review: bestaande codebase reviewen: datastructuren](#dp-portfolio-item-review-bestaande-codebase-reviewen-datastructuren)                                                               |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- PR: declararieve code in het project](#dp-portfolio-item-pr-declararieve-code-in-het-project)                                                                                            |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- Review: de bestaande codebase reviewen\. Waar worden SOLID principles overschreden?](#dp-portfolio-item-review-de-bestaande-codebase-reviewen-waar-worden-solid-principles-overschreden) |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- PR: unit integration testen](#dp-portfolio-item-pr-unit-integration-testen)                                                                                                              |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- PR: unittesten die gebruik maken van mocks](#dp-portfolio-item-pr-unittesten-die-gebruik-maken-van-mocks)                                                                                |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- Review: de bestaande unittesten reviewen](#dp-portfolio-item-review-de-bestaande-unittesten-reviewen)                                                                                    |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- PR: unittesten voor het domein \(BE\)](#dp-portfolio-item-pr-unittesten-voor-het-domein-be)                                                                                              |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- PR: Een cucumber file met gherkin specificaties](#dp-portfolio-item-pr-een-cucumber-file-met-gherkin-specificaties)                                                                      |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- PR review: design pattern reviewen](#dp-portfolio-item-pr-review-design-pattern-reviewen)                                                                                                |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- PR: Een design pattern toepassen in je project](#dp-portfolio-item-pr-een-design-pattern-toepassen-in-je-project)                                                                        |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- PR: de backend code van het project opdelen in componenten](#dp-portfolio-item-pr-de-backend-code-van-het-project-opdelen-in-componenten)                                                |     |     |     |     |     |     |     |     |
 
 ### pipeline met de build, de deployment, geautomatiseerde quality checks en bijbehorende rapporten
 
-| Portfolio item | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-|---|---|---|---|---|---|---|---|---|
-| [Portfolio Item \- automatische clean code check frontend](#dp-portfolio-item-automatische-clean-code-check-frontend) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- Automatische gegenereerde testrapport\(en\)](#dp-portfolio-item-automatische-gegenereerde-testrapport-en) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- end\-to\-end testen: cucumber \+ playwright](#dp-portfolio-item-end-to-end-testen-cucumber-playwright) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- Datapunt: coveragetool met ingestelde thresholds \(FE\)](#dp-portfolio-item-datapunt-coveragetool-met-ingestelde-thresholds-fe) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- coveragetool met ingestelde thresholds \(BE\)](#dp-portfolio-item-coveragetool-met-ingestelde-thresholds-be) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- OTAP deployment op een of meerdere omgevingen dmv de pipeline](#dp-portfolio-item-otap-deployment-op-een-of-meerdere-omgevingen-dmv-de-pipeline) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- een pipeline die de codebase bouwt en een artefact oplevert](#dp-portfolio-item-een-pipeline-die-de-codebase-bouwt-en-een-artefact-oplevert) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- Automatische check op clean code backend](#dp-portfolio-item-automatische-check-op-clean-code-backend) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- statische architectuur analyse](#dp-portfolio-item-statische-architectuur-analyse) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- de deployment op Azure](#dp-portfolio-item-de-deployment-op-azure) |  |  |  |  |  |  |  |  |
+| Portfolio item                                                                                                                                                      | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Portfolio Item \- automatische clean code check frontend](#dp-portfolio-item-automatische-clean-code-check-frontend)                                               |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- Automatische gegenereerde testrapport\(en\)](#dp-portfolio-item-automatische-gegenereerde-testrapport-en)                                        |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- end\-to\-end testen: cucumber \+ playwright](#dp-portfolio-item-end-to-end-testen-cucumber-playwright)                                           |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- Datapunt: coveragetool met ingestelde thresholds \(FE\)](#dp-portfolio-item-datapunt-coveragetool-met-ingestelde-thresholds-fe)                  |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- coveragetool met ingestelde thresholds \(BE\)](#dp-portfolio-item-coveragetool-met-ingestelde-thresholds-be)                                     |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- OTAP deployment op een of meerdere omgevingen dmv de pipeline](#dp-portfolio-item-otap-deployment-op-een-of-meerdere-omgevingen-dmv-de-pipeline) |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- een pipeline die de codebase bouwt en een artefact oplevert](#dp-portfolio-item-een-pipeline-die-de-codebase-bouwt-en-een-artefact-oplevert)     |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- Automatische check op clean code backend](#dp-portfolio-item-automatische-check-op-clean-code-backend)                                           |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- statische architectuur analyse](#dp-portfolio-item-statische-architectuur-analyse)                                                               |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- de deployment op Azure](#dp-portfolio-item-de-deployment-op-azure)                                                                               |     |     |     |     |     |     |     |     |
 
 ### Architectuur document
 
-| Portfolio item | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-|---|---|---|---|---|---|---|---|---|
-| [Portfolio Item \- Componenten in het architectuur document](#dp-portfolio-item-componenten-in-het-architectuur-document) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- 4\+1 views in het architectuur document](#dp-portfolio-item-4-1-views-in-het-architectuur-document) |  |  |  |  |  |  |  |  |
-| [Portfolio Item \- lagen in het architectuurdocument](#dp-portfolio-item-lagen-in-het-architectuurdocument) |  |  |  |  |  |  |  |  |
-
-
+| Portfolio item                                                                                                            | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| ------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Portfolio Item \- Componenten in het architectuur document](#dp-portfolio-item-componenten-in-het-architectuur-document) |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- 4\+1 views in het architectuur document](#dp-portfolio-item-4-1-views-in-het-architectuur-document)    |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- lagen in het architectuurdocument](#dp-portfolio-item-lagen-in-het-architectuurdocument)               |     |     |     |     |     |     |     |     |
 
 ---
+
+## De introductieweek
+
+### Portfolio item – Teamcontract
+
+#### Vorm
+
+Markdown document (`docs/teamcontract.md`) in de teamrepository.
+
+#### Wie
+
+Het volledige projectteam.  
+Het teamcontract wordt gezamenlijk opgesteld, geëvalueerd en aangepast.  
+Een **ander projectteam** voert een peer review uit op het teamcontract.
+
+#### Wat doe je
+
+Het team stelt aan het begin van het vak een teamcontract op met concrete samenwerkingsafspraken.  
+Deze afspraken beschrijven observeerbaar gedrag rondom communicatie, inzet, planning, samenwerking en het omgaan met problemen.  
+
+Tijdens de les laat het team het teamcontract **peer reviewen door een ander team**.  
+De ontvangen feedback wordt besproken en, waar relevant, verwerkt in het teamcontract.  
+
+Het team gebruikt en evalueert het teamcontract actief tijdens retrospectives, bij teamcoaching en wanneer afspraken niet worden nagekomen.  
+Waar nodig wordt het contract aangepast aan de actuele situatie van het team.
+
+#### Wat is het resultaat
+
+Een actueel en bruikbaar teamcontract waarin duidelijke, concrete en toetsbare afspraken zijn vastgelegd.  
+Het document laat zien dat het team feedback kan ontvangen, beoordelen en verwerken, en ondersteunt effectieve samenwerking gedurende het vak.
+
+#### Inspiratie
+
+- [Theorie: Teamcontract ](Teamcontract)
+- Agile team working agreements  
+- Peer feedback tijdens de les  
+- Lesmateriaal S4 over samenwerking en retrospectives  
+- Eigen ervaringen en eerdere teamprojecten  
 
 ## Visie/scope, Scrum Artefacts en Scrum Events
 
@@ -85,121 +129,160 @@
 ### Portfolio Item \- de Retro
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-de-review-sessie"></a>
 
 ### Portfolio Item \- de Review sessie
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-de-klassikale-standup"></a>
 
 ### Portfolio Item \- de klassikale standup
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-de-planning-meeting"></a>
 
 ### Portfolio Item \- De planning meeting
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-feedback-geven-en-ontvangen-op-gemaakte-stories"></a>
 
 ### Portfolio Item \- feedback geven en ontvangen op gemaakte stories
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-feedback-van-de-opdrachtgever-op-visie-scope-verwerken"></a>
 
 ### Portfolio Item \- feedback van de opdrachtgever op visie/scope verwerken
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-analyse-met-knelpunten-en-epics-die-geprioriseerd-zijn"></a>
 
 ### Portfolio Item \- Analyse met knelpunten en epics die geprioriseerd zijn
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-interview-met-de-opdrachtgever"></a>
 
 ### Portfolio Item \- interview met de opdrachtgever
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-user-stories-met-requirements-in-de-vorm-van-gherkin"></a>
 
 ### Portfolio Item \- user stories met requirements in de vorm van gherkin
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-de-refinement-meeting"></a>
 
 ### Portfolio Item \- de refinement meeting
 
 #### Vorm:
+
 #### Wie:
+
 #### Wat doe je:
+
 #### Wat is het resultaat:
+
 #### Portfolio activiteit:
+
 #### Inspiratie:
-
-
 
 ## Overdrachts\- en intake documenten
 
@@ -208,73 +291,96 @@
 ### Portfolio Item \- overdracht: de rol van de advanced coder
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-intake-de-rol-van-advanced-coder"></a>
 
 ### Portfolio Item \- intake: de rol van advanced coder
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-overdragen-van-quality-management"></a>
 
 ### Portfolio Item \- overdragen van quality management
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-de-rol-van-de-quality-manager"></a>
 
 ### Portfolio Item \- De rol van de quality manager
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-intake-van-een-rol-software-architectuur"></a>
 
 ### Portfolio Item \- intake van een rol: software architectuur
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-overdragen-van-de-architectuur"></a>
 
 ### Portfolio Item \- overdragen van de architectuur
 
 #### Vorm:
+
 #### Wie:
+
 #### Wat doe je:
+
 #### Wat is het resultaat:
+
 #### Portfolio activiteit:
+
 #### Inspiratie:
-
-
 
 ## Challenges, opdrachten en kennispresentaties
 
@@ -283,37 +389,48 @@
 ### Portfolio Item \- sorteeralgortitmes: implementatie en presentatie
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-presentatie-design-patterns"></a>
 
 ### Portfolio Item \- Presentatie design patterns
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-the-housing-association"></a>
 
 ### Portfolio Item \- the housing association
 
 #### Vorm:
+
 #### Wie:
+
 #### Wat doe je:
+
 #### Wat is het resultaat:
+
 #### Portfolio activiteit:
+
 #### Inspiratie:
-
-
 
 ## De codebase
 
@@ -322,151 +439,200 @@
 ### Portfolio Item \- PR: toepassen van generics
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-review-bestaande-codebase-reviewen-datastructuren"></a>
 
 ### Portfolio Item \- Review: bestaande codebase reviewen: datastructuren
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-pr-declararieve-code-in-het-project"></a>
 
 ### Portfolio Item \- PR: declararieve code in het project
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-review-de-bestaande-codebase-reviewen-waar-worden-solid-principles-overschreden"></a>
 
 ### Portfolio Item \- Review: de bestaande codebase reviewen\. Waar worden SOLID principles overschreden?
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-pr-unit-integration-testen"></a>
 
 ### Portfolio Item \- PR: unit integration testen
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-pr-unittesten-die-gebruik-maken-van-mocks"></a>
 
 ### Portfolio Item \- PR: unittesten die gebruik maken van mocks
 
 #### Vorm:
+
 #### Wie:
+
 #### Wat doe je:
+
 #### Wat is het resultaat:
+
 #### Portfolio activiteit:
+
 #### Inspiratie:
 
 ## Gelinkte activiteiten
-- [Opdracht \- Quality management \- Workshop mocks gebruiken](Opdracht-Quality-management-Workshop-mocks-gebruiken)
 
+- [Opdracht \- Quality management \- Workshop mocks gebruiken](Opdracht-Quality-management-Workshop-mocks-gebruiken)
 
 <a id="dp-portfolio-item-review-de-bestaande-unittesten-reviewen"></a>
 
 ### Portfolio Item \- Review: de bestaande unittesten reviewen
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-pr-unittesten-voor-het-domein-be"></a>
 
 ### Portfolio Item \- PR: unittesten voor het domein \(BE\)
 
 #### Vorm:
+
 #### Wie:
+
 #### Wat doe je:
+
 #### Wat is het resultaat:
+
 #### Portfolio activiteit:
+
 #### Inspiratie:
 
 ## Gelinkte activiteiten
-- [Opdracht \- Quality management \- Unit testen maken \(domein\)](Opdracht-Quality-management-Unit-testen-maken-(domein))
 
+- [Opdracht \- Quality management \- Unit testen maken \(domein\)](Opdracht-Quality-management-Unit-testen-maken-(domein))
 
 <a id="dp-portfolio-item-pr-een-cucumber-file-met-gherkin-specificaties"></a>
 
 ### Portfolio Item \- PR: Een cucumber file met gherkin specificaties
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-pr-review-design-pattern-reviewen"></a>
 
 ### Portfolio Item \- PR review: design pattern reviewen
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-pr-een-design-pattern-toepassen-in-je-project"></a>
 
 ### Portfolio Item \- PR: Een design pattern toepassen in je project
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-pr-de-backend-code-van-het-project-opdelen-in-componenten"></a>
 
 ### Portfolio Item \- PR: de backend code van het project opdelen in componenten
 
 #### Vorm:
+
 #### Wie:
+
 #### Wat doe je:
+
 #### Wat is het resultaat:
+
 #### Portfolio activiteit:
+
 #### Inspiratie:
-
-
 
 ## pipeline met de build, de deployment, geautomatiseerde quality checks en bijbehorende rapporten
 
@@ -475,124 +641,164 @@
 ### Portfolio Item \- automatische clean code check frontend
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-automatische-gegenereerde-testrapport-en"></a>
 
 ### Portfolio Item \- Automatische gegenereerde testrapport\(en\)
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-end-to-end-testen-cucumber-playwright"></a>
 
 ### Portfolio Item \- end\-to\-end testen: cucumber \+ playwright
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-datapunt-coveragetool-met-ingestelde-thresholds-fe"></a>
 
 ### Portfolio Item \- Datapunt: coveragetool met ingestelde thresholds \(FE\)
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-coveragetool-met-ingestelde-thresholds-be"></a>
 
 ### Portfolio Item \- coveragetool met ingestelde thresholds \(BE\)
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-otap-deployment-op-een-of-meerdere-omgevingen-dmv-de-pipeline"></a>
 
 ### Portfolio Item \- OTAP deployment op een of meerdere omgevingen dmv de pipeline
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-een-pipeline-die-de-codebase-bouwt-en-een-artefact-oplevert"></a>
 
 ### Portfolio Item \- een pipeline die de codebase bouwt en een artefact oplevert
 
 #### Vorm:
+
 #### Wie:
+
 #### Wat doe je:
+
 #### Wat is het resultaat:
+
 #### Portfolio activiteit:
+
 #### Inspiratie:
 
 ## Gelinkte activiteiten
-- [Theorie \- Quality management \- CI/CD](Theorie-Quality-management-CICD)
 
+- [Theorie \- Quality management \- CI/CD](Theorie-Quality-management-CICD)
 
 <a id="dp-portfolio-item-automatische-check-op-clean-code-backend"></a>
 
 ### Portfolio Item \- Automatische check op clean code backend
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-statische-architectuur-analyse"></a>
 
 ### Portfolio Item \- statische architectuur analyse
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-de-deployment-op-azure"></a>
 
 ### Portfolio Item \- de deployment op Azure
 
 #### Vorm:
+
 #### Wie:
+
 #### Wat doe je:
+
 #### Wat is het resultaat:
+
 #### Portfolio activiteit:
+
 #### Inspiratie:
-
-
 
 ## Architectuur document
 
@@ -601,35 +807,45 @@
 ### Portfolio Item \- Componenten in het architectuur document
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-4-1-views-in-het-architectuur-document"></a>
 
 ### Portfolio Item \- 4\+1 views in het architectuur document
 
 #### Vorm:
-#### Wie:
-#### Wat doe je:
-#### Wat is het resultaat:
-#### Portfolio activiteit:
-#### Inspiratie:
 
+#### Wie:
+
+#### Wat doe je:
+
+#### Wat is het resultaat:
+
+#### Portfolio activiteit:
+
+#### Inspiratie:
 
 <a id="dp-portfolio-item-lagen-in-het-architectuurdocument"></a>
 
 ### Portfolio Item \- lagen in het architectuurdocument
 
 #### Vorm:
+
 #### Wie:
+
 #### Wat doe je:
+
 #### Wat is het resultaat:
+
 #### Portfolio activiteit:
+
 #### Inspiratie:
-
-
-
