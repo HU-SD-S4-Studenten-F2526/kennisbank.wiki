@@ -2,11 +2,11 @@
 
 ### Introductieweek
 
-| Portfolio item          | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-| ----------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Het Teamcontract]()    |     |     |     |     |     |     |     |     |
-| [Lingo refinement]()    |     |     |     |     |     |     |     |     |
-| [Lingo implementatie]() |     |     |     |     |     |     |     |     |
+| Portfolio item                      | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| ----------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Het Teamcontract]()                |     |     |     |     |     |     |     |     |
+| [Peerfeedback - Lingo refinement]() |     |     |     |     |     |     |     |     |
+| [Lingo implementatie]()             |     |     |     |     |     |     |     |     |
 
 ### Visie/scope, Scrum Artefacts en Scrum Events
 
@@ -121,6 +121,10 @@ Het document laat zien dat het team feedback kan ontvangen, beoordelen en verwer
 - Peer feedback tijdens de les  
 - Lesmateriaal S4 over samenwerking en retrospectives  
 - Eigen ervaringen en eerdere teamprojecten  
+
+
+
+### Portfolio Item - Peerfeedback: Lingo Refinement
 
 ## Visie/scope, Scrum Artefacts en Scrum Events
 
