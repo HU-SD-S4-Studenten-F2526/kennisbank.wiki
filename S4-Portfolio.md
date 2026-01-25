@@ -4,8 +4,8 @@
 
 | Portfolio item                      | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
 | ----------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Het Teamcontract]()                |     |     |     |     |     |     |     |     |
-| [Peerfeedback - Lingo refinement]() |     |     |     |     |     |     |     |     |
+| [Het Teamcontract](S4-Portfolio#portfolio-item--teamcontract)                |     |     |     |     |     |     |     |     |
+| [Peerfeedback - Lingo refinement](S4-Portfolio#portfolio-item---peerfeedback-lingo-refinement) |     |     |     |     |     |     |     |     |
 | [Lingo implementatie]()             |     |     |     |     |     |     |     |     |
 
 ### Visie/scope, Scrum Artefacts en Scrum Events
