@@ -88,8 +88,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-de-review-sessie"></a>
@@ -100,8 +100,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-de-klassikale-standup"></a>
@@ -112,8 +112,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-de-planning-meeting"></a>
@@ -124,8 +124,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-feedback-geven-en-ontvangen-op-gemaakte-stories"></a>
@@ -136,8 +136,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-feedback-van-de-opdrachtgever-op-visie-scope-verwerken"></a>
@@ -148,8 +148,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-analyse-met-knelpunten-en-epics-die-geprioriseerd-zijn"></a>
@@ -160,8 +160,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-interview-met-de-opdrachtgever"></a>
@@ -172,8 +172,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-user-stories-met-requirements-in-de-vorm-van-gherkin"></a>
@@ -184,8 +184,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-de-refinement-meeting"></a>
@@ -196,8 +196,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 
@@ -211,8 +211,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-intake-de-rol-van-advanced-coder"></a>
@@ -223,8 +223,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-overdragen-van-quality-management"></a>
@@ -235,8 +235,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-de-rol-van-de-quality-manager"></a>
@@ -247,8 +247,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-intake-van-een-rol-software-architectuur"></a>
@@ -259,8 +259,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-overdragen-van-de-architectuur"></a>
@@ -271,8 +271,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 
@@ -286,8 +286,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-presentatie-design-patterns"></a>
@@ -298,8 +298,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-the-housing-association"></a>
@@ -310,8 +310,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 
@@ -325,8 +325,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-review-bestaande-codebase-reviewen-datastructuren"></a>
@@ -337,8 +337,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-pr-declararieve-code-in-het-project"></a>
@@ -349,8 +349,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-review-de-bestaande-codebase-reviewen-waar-worden-solid-principles-overschreden"></a>
@@ -361,8 +361,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-pr-unit-integration-testen"></a>
@@ -373,8 +373,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-pr-unittesten-die-gebruik-maken-van-mocks"></a>
@@ -385,8 +385,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 ## Gelinkte activiteiten
 - [Opdracht \- Quality management \- Workshop mocks gebruiken](Opdracht-Quality-management-Workshop-mocks-gebruiken)
@@ -400,8 +400,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-pr-unittesten-voor-het-domein-be"></a>
@@ -412,8 +412,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 ## Gelinkte activiteiten
 - [Opdracht \- Quality management \- Unit testen maken \(domein\)](Opdracht-Quality-management-Unit-testen-maken-(domein))
@@ -427,8 +427,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-pr-review-design-pattern-reviewen"></a>
@@ -439,8 +439,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-pr-een-design-pattern-toepassen-in-je-project"></a>
@@ -451,8 +451,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-pr-de-backend-code-van-het-project-opdelen-in-componenten"></a>
@@ -463,8 +463,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 
@@ -478,8 +478,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-automatische-gegenereerde-testrapport-en"></a>
@@ -490,8 +490,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-end-to-end-testen-cucumber-playwright"></a>
@@ -502,8 +502,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-datapunt-coveragetool-met-ingestelde-thresholds-fe"></a>
@@ -514,8 +514,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-coveragetool-met-ingestelde-thresholds-be"></a>
@@ -526,8 +526,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-otap-deployment-op-een-of-meerdere-omgevingen-dmv-de-pipeline"></a>
@@ -538,8 +538,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-een-pipeline-die-de-codebase-bouwt-en-een-artefact-oplevert"></a>
@@ -550,8 +550,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 ## Gelinkte activiteiten
 - [Theorie \- Quality management \- CI/CD](Theorie-Quality-management-CICD)
@@ -565,8 +565,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-statische-architectuur-analyse"></a>
@@ -577,8 +577,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-de-deployment-op-azure"></a>
@@ -589,8 +589,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 
@@ -604,8 +604,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-4-1-views-in-het-architectuur-document"></a>
@@ -616,8 +616,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 <a id="dp-portfolio-item-lagen-in-het-architectuurdocument"></a>
@@ -628,8 +628,8 @@
 #### Wie:
 #### Wat doe je:
 #### Wat is het resultaat:
+#### Portfolio activiteit:
 #### Inspiratie:
-
 
 
 
