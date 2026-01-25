@@ -4,6 +4,8 @@
 
 ### Doel van de workshop
 
+We gaan werken aan dit Portfolio Item: [**Het teamcontract**](S4-Portfolio#portfolio-item--teamcontract).
+
 Aan het einde van deze workshop heeft het team:
 
 - een eerste versie van het teamcontract opgesteld
