@@ -117,10 +117,11 @@ Het document laat zien dat het team feedback kan ontvangen, beoordelen en verwer
 #### Inspiratie
 
 - [Theorie: Teamcontract ](Teamcontract)
-- Agile team working agreements  
+- [Criteria: Teamcontract](Criteria#teamcontract)
+- [Workshop: teamcontract opstellen](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Workshop-Teamcontract-opstellen)
+- [Agile team working agreements](https://www.scrum.org/resources/creating-team-working-agreement)
 - Peer feedback tijdens de les  
-- Lesmateriaal S4 over samenwerking en retrospectives  
-- Eigen ervaringen en eerdere teamprojecten  
+ 
 
 ## Visie/scope, Scrum Artefacts en Scrum Events
 
