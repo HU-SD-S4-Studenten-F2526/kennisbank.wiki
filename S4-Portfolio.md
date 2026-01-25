@@ -4,7 +4,7 @@
 
 | Portfolio item          | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
 | ----------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Het Teamcontract]()    |     |     |     |     |     |     |     |     |
+| [Het Teamcontract](S4-Portfolio#portfolio-item--teamcontract)    |     |     |     |     |     |     |     |     |
 | [Lingo refinement]()    |     |     |     |     |     |     |     |     |
 | [Lingo implementatie]() |     |     |     |     |     |     |     |     |
 
