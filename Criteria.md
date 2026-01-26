@@ -34,9 +34,17 @@ Criteria vormen punten van feedback waarnaar gekeken wordt door (peer)assessors.
 
 ## REST
 
-- Verb klopt
-- Pad wijst naar een resource, niet een actie
-- Goed gebruik van statuscodes
+- URL beschrijft een resource
+
+- HTTP-method past bij de actie
+
+- Statuscode klopt met het resultaat
+
+- Path, query en body correct gebruikt
+
+- API is stateless
+
+- Responses zijn begrijpelijk en voorspelbaar
 
 ### JSON voorbeeldresponse
 
