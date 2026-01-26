@@ -19,10 +19,23 @@ https://www.youtube.com/watch?v=oSapSqxUjXM
 
 - We werken in de **classroom repository** die je in les 1 met je team hebt geaccepteerd
 - Je werkt **individueel** aan **opdracht 1 t/m 4**
-- Maak een **eigen branch**
-  - Geef je branch jouw **naam** (normaal doe je dit niet, nu wel voor overzicht)
-- Als opdracht 1 t/m 3 af zijn:
-  - maak je een **Pull Request (PR)**
+- Voor elke (set van) opdracht(en) maak je een **aparte branch**
+- De naam van je branch bestaat uit je **naam + het onderwerp**
+
+**Branch-namen:**
+
+- Opdracht **1 & 2 – Acceptance Criteria & Gherkin**  
+  `[jouw-naam]-gherkin`
+
+- Opdracht **3 – Domeinmodel**  
+  `[jouw-naam]-domein`
+
+- Opdracht **4 – API contract**  
+  `[jouw-naam]-api`
+
+- Als je een opdracht hebt afgerond:
+  
+  - maak je een **Pull Request (PR)** naar `main`
 
 ---
 
@@ -30,7 +43,10 @@ https://www.youtube.com/watch?v=oSapSqxUjXM
 
 Aan het begin van les 2 verwachten we dat je:
 
-- ✅ Een **eigen PR** hebt met **opdracht 1 t/m 3**
+- ✅ **Drie PR’s** hebt aangemaakt:
+  - één voor **opdracht 1 & 2**
+  - één voor **opdracht 3**
+  - één voor **opdracht 4**
 - Deze voorbereiding is nodig om:
   - **essentiële feedback** te ontvangen
   - je **tweede portfolio-item** compleet te maken
@@ -51,6 +67,8 @@ We werken stap voor stap van:
 ---
 
 ## Opdracht 1 – Acceptance Criteria opstellen
+
+**Werk in branch:** `[jouw-naam]-gherkin`
 
 ### Doel
 
@@ -95,7 +113,11 @@ Schrijf de eisen uit als acceptance criteria in checklist-vorm.
 [ ] Het spel eindigt wanneer een woord niet binnen 5 pogingen is geraden  
 ```
 
-## Opdracht 2 – Gherkin & user flows
+
+
+### Opdracht 2 – Gherkin & user flows
+
+**Werk in dezelfde branch:** `[jouw-naam]-gherkin`
 
 ### Doel
 
@@ -123,9 +145,16 @@ https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Specificaties-opstel
 
 `src/test/resources/features/trainer.feature`
 
+
+
+➡️ **Klaar met opdracht 1 & 2?**  
+Maak een **Pull Request** van branch `[jouw-naam]-gherkin`.
+
 ---
 
 ## Opdracht 3 - Domeinmodel (klassediagram) maken
+
+**Werk in branch:** `[jouw-naam]-domein`
 
 In deze opdracht ga je een **domeinmodel** (klassendiagram) maken van de Lingo-applicatie.  
 Het doel is dat je leert **denken in domeinobjecten**: welke concepten spelen een rol in het spel, wat is hun verantwoordelijkheid, en hoe hangen ze samen?
@@ -324,9 +353,18 @@ Je levert minimaal op:
 
 - [ ] Diagram is geëxporteerd en in GitHub geplaatst
 
-### 
+
+
+➡️ **Klaar met opdracht 3?**  
+Maak een **Pull Request** van branch `[jouw-naam]-domein`.
+
+---
+
+
 
 ## Opdracht 4 – API contract
+
+**Werk in branch:** `[jouw-naam]-api`
 
 ### Doel
 
@@ -336,8 +374,6 @@ Beschrijf het **API contract** van de Lingo trainer.
 
 ### Wat beschrijf je?
 
-- Doel & scope van de API. Wat doet de API en voor welke client(s) werkt deze?
-
 - Resources (zelfstandige naamwoorden)
 
 - Endpoints + HTTP-methods
@@ -346,10 +382,6 @@ Beschrijf het **API contract** van de Lingo trainer.
 
 - Statuscodes
 
-- Authenticatie / autorisatie (indien van toepassing)
-
-- Versioning (bijv. `/v1/games`)
-
 📁 Maak in je startproject:
 
 `docs/api.md`
@@ -357,27 +389,7 @@ Beschrijf het **API contract** van de Lingo trainer.
 Gebruik deze template:
 
 ```
-## 1. Doel & Scope
-
-**Doel:**  
-[Wat doet de API?]
-
-**Scope:**  
-[Voor welke clients werkt deze API? Bijv. Mobile, Web, etc.]
-
----
-
-## 2. Authenticatie & Authorisatie
-
-**Type:**  
-[Bijv. JWT Bearer Token / API Key]
-
-**Rollen:**  
-[Bijv. User, Admin, Guest]
-
----
-
-## 3. Resource Overzicht
+## 1. Resource Overzicht
 
 Lijst van zelfstandige naamwoorden:
 
@@ -386,7 +398,7 @@ Lijst van zelfstandige naamwoorden:
 
 ---
 
-## 4. Endpoint Specificatie
+## 2. Endpoint Specificatie
 
 ### [Naam van Actie]
 
@@ -395,6 +407,8 @@ Lijst van zelfstandige naamwoorden:
 
 **Methode:**  
 `[HTTP-METHOD]`
+
+***Doel:***
 
 ### Request
 
@@ -413,7 +427,7 @@ Lijst van zelfstandige naamwoorden:
 
 ---
 
-### Response
+### Responses
 
 **Mogelijke Statuscodes:**
 - `200 OK`: [Reden]
@@ -454,6 +468,8 @@ Het gedeeltelijk bijwerken van een speler.
 
 ---
 
+#### Responses
+
 #### Voorbeeld Request
 
 `PATCH /v1/users/550e8400-e29b-41d4-a716-446655440000`
@@ -464,13 +480,33 @@ Het gedeeltelijk bijwerken van een speler.
 
 #### Response (200 OK)
 
+### Responses
+
+**Mogelijke statuscodes:**
+
+- **`200 OK`**  
+  De gebruiker met het opgegeven ID bestaat en is succesvol (gedeeltelijk) bijgewerkt.  
+  De response bevat de bijgewerkte representatie van de user.
+
+- **`401 Unauthorized`**  
+  De client is niet geauthenticeerd of het meegestuurde token is ongeldig of verlopen.
+
+- **`404 Not Found`**  
+  Er bestaat geen gebruiker met het opgegeven ID.  
+  De resource `/v1/users/{id}` kan daarom niet worden bijgewerkt.
+
 ```
+HTTP/1.1 200 OK
+Content-Type: application/json
+
 {
-  "status": "success",
-  "data": {
-    "id": "550e8400-e29b-41d4-a716-446655440000",
-    "username": "Student_2026",
-    "updated_at": "2026-01-21T15:00:00Z"
-  }
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "username": "Student_2026",
+  "is_active": true,
+  "created_at": "2025-09-01T10:15:30Z",
+  "updated_at": "2026-02-09T14:42:11Z"
 }
 ```
+
+➡️ **Klaar met opdracht 4?**  
+Maak een **Pull Request** van branch `[jouw-naam]-api`.
