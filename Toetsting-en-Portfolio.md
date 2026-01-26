@@ -1,6 +1,6 @@
 # Handleiding Portfolio & Toetsing – Semester 4
 
-Deze handleiding legt uit **hoe portfolio-toetsing in semester 4 werkt**, wat er van jou als student verwacht wordt en hoe feedback, peilmomenten en beoordeling samenhangen.  
+Deze handleiding legt uit **hoe portfolio toetsing in semester 4 werkt**, wat er van jou als student verwacht wordt en hoe feedback, peilmomenten en beoordeling samenhangen.  
 Het portfolio is geen verzameling losse bewijsstukken, maar een **onderbouwd verhaal over jouw ontwikkeling**.
 
 ---
@@ -17,23 +17,21 @@ Dit zijn bijvoorbeeld:
 - de applicatie die je bouwt
 - documentatie (architectuur, ontwerpkeuzes, onderzoek)
 - codekwaliteit en CI/CD
-- samenwerking, communicatie en professioneel gedrag richting stakeholders
+- samenwerking, communicatie en professioneel gedrag richting stakeholders.
+  
+  Denk bijvoorbeeld aan het gesprek met de opdrachtgever waarbij je de requirements ophaalt of de sprintopleveringen aan de opdrachtgever, maar ook aan onderlinge afspraken of de wijze waarop werk wordt verdeeld en afgestemd.
 
 Met deze beroepsproducten toon je aan dat je **leeruitkomsten (LU’s)** beheerst.
 
 ### 1.2 Portfolio items
 
 Je toont je bijdrage aan beroepsproducten aan via **portfolio items**.  
-Deze beschrijven *wat jij hebt gedaan, waarom, hoe en wat dat zegt over jouw ontwikkeling*.
+Deze beschrijven *wat jij hebt gedaan, waarom je voor die aanpak koos, hoe je je aanpak uitvoerde en wat dat zegt over jouw ontwikkeling*.
 
 Alle portfolio items en matrices vind je hier:  
 👉 https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio
 
-Een **portfolio matrix** laat zien:
-
-- welk portfolio item
-- aan welke leeruitkomst(en)
-- en aan welk professioneel vermogen bijdraagt
+Een **portfolio matrix** laat zien welk portfolio item aan welke leeruitkomst(en)
 
 ### 1.3 Lessen, voorbereiding en feedback
 
@@ -45,10 +43,10 @@ De meeste portfolio items zijn gekoppeld aan activiteiten in het rooster:
 
 **Feedback staat centraal** in de beoordeling. Niet het product alleen, maar wat je leert en hoe je bijstuurt.
 
-#### Waar je op moet letten
+#### Wat we van je verwachten:
 
-- Als je lessen niet voorbereidt, loop je **essentiële feedback** en soms portfolio items mis.
-- Als je niet aanwezig bent, mis je feedback. Meld afwezigheid altijd en bespreek hoe je kunt inhalen.
+- **Je bereid je voor.** Die voorbereiding heb je nodig om **essentiële feedback** te ontvangen en je portfolio items compleet te maken.
+- **Je meld afwezigheid altijd.** Je bespreekt hoe je de gemiste informatie, samenwerking en feedback kunt inhalen.
 
 ---
 
@@ -85,13 +83,13 @@ Tijdens het werken aan beroepsproducten doorloop je een vaste set aan activiteit
 
 ### 2.1 Activiteiten vastleggen in je portfolio
 
-Deze activiteiten zijn zichtbaar als **portfolio-activiteiten** in Portflow.
+Deze activiteiten zijn zichtbaar als **portfolio activiteiten** in Portflow.
 
 Elke keer dat je een activiteit uitvoert:
 
 - maak je een **nieuwe versie van het vrije tekstveld**
 - leg je vast **wat je hebt gedaan**
-- en reflecteer je op **wat dit zegt over jouw leeruitkomsten**
+- en reflecteer je op **wat dit zegt over jouw beheersing van leeruitkomsten**
 
 De uitzondering hierop is het werken aan stories. Voor iedere story die je wilt gebruiken in je portfolio, maak je een nieuwe activiteit aan. Hier wordt beschreven hoe je dat doet: https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Handleiding-Story-in-Portflow-zetten
 
@@ -109,26 +107,7 @@ Aan docenten vraag je of ze:
 
 Zo ontstaat per leeruitkomst een **feedbackgeschiedenis** en tijdlijn van jouw ontwikkeling.
 
-### 2.2 Feedbackgeschiedenis en peilmomenten
-
-Tijdens de peilmomenten, willen docenten een beeld krijgen van het proces en kijken ze naar de feedbacktijdlijn per leeruitkomst.
-
-Ze kijken **holistisch** naar jouw portfolio:
-
-- niet naar losse items
-- maar naar het totaalbeeld per leeruitkomst
-
-Op basis hiervan formuleren docenten **BOFjes**  
-(*Beslissingsondersteunende Feedback*).
-
-#### Waar je op moet letten
-
-- Bewijs zonder bewijsfeedback telt **niet mee** bij peilmomenten.
-- Bewijsfeedback moet gekoppeld zijn aan een of meerdere leeruitkomsten anders staat het niet in de feedbackgeschiedenis.
-- Jij bent verantwoordelijk dat je portfolio **op orde is vóór de deadline**. Dit betekent dat de feedbackgeschiedenis onder de leertuikomsten een beeld geeft van waar je staat.
-- Je portfolio moet voldoen aan vastgestelde **kwaliteitscriteria**.
-
----
+--- 
 
 ## 3. Feedback, kwaliteitscriteria en leeruitkomsten
 
@@ -160,13 +139,13 @@ Deze feedbackcyclus bestaat uit de volgende stappen:
    Je maakt expliciet waar je feedback op wilt en waarom.
 
 2. **Feedback ontvangen**  
-   Je ontvangt feedback van verschillende betrokkenen, zoals docenten, medestudenten, SLB’er of opdrachtgever.  
+   Het is belangrijk om **feedback te vragen van verschillende betrokkenen** zoals docenten, medestudenten, SLB’er of opdrachtgever.  
    Je legt vast wat de feedback is en van wie deze komt.
 
 3. **Bepalen wat je met de feedback doet**  
    Je reflecteert op de feedback en maakt keuzes:
    
-   - wat neem je over?
+   - wat neem je over en waarom?
    - wat niet, en waarom?
    - wat betekent dit voor je volgende stap?
 
@@ -175,7 +154,7 @@ Deze feedbackcyclus bestaat uit de volgende stappen:
    Ook hiermee toon je begrip van kwaliteitscriteria, leeruitkomsten en professioneel handelen.
 
 Door deze cyclus meerdere keren te doorlopen, ontstaat een **feedbackgeschiedenis** waarin jouw ontwikkeling zichtbaar wordt.  
-Deze feedbackgeschiedenis vormt een belangrijk onderdeel van de input voor **BOF** en uiteindelijk voor de **eindbeoordeling**.
+Deze feedbackgeschiedenis vormt een belangrijk onderdeel van de input voor de peilmomenten en uiteindelijk voor de **eindbeoordeling**.
 
 ---
 
@@ -245,7 +224,6 @@ Feedback op beroepsproducten, gebaseerd op kwaliteitscriteria, noemen we **OF**.
 OF:
 
 - helpt om de kwaliteit van beroepsproducten te verbeteren
-- is meestal low-stakes
 - vindt plaats tijdens het werken
 - gebruik je om bij te sturen en te verdiepen
 
@@ -335,28 +313,6 @@ Zo ontstaat een gedeeld referentiekader voor kwaliteit.
 
 ---
 
-### 3.6 Hoe feedback wordt gewogen: BOND
-
-Bij het duiden van je portfolio wordt het **BOND-principe** gebruikt.  
-Dit is **geen beoordelingsmodel**, maar een **denkkader** om holistisch te kijken.
-
-- **Breedte** – variatie aan bewijs, activiteiten en feedback  
-- **Ontwikkeling** – groei zichtbaar over tijd  
-- **Niveau** – complexiteit, zelfstandigheid en samenhang  
-- **Dekking** – de hele leeruitkomst wordt geraakt  
-
-Feedback komt **breed** binnen vanuit:
-
-- docenten
-- medestudenten
-- SLB’er
-- opdrachtgever
-- gebruikers
-
-BOND helpt om het totaalbeeld te duiden en vormt input voor BOF en uiteindelijk BO.
-
----
-
 ## Samenvattend
 
 - **Beroepsproducten**  
@@ -392,6 +348,27 @@ Je krijgt tijdens een peilmoment:
   - wat moet je nog doen?
 
 Peilmomenten zijn bedoeld om bij te sturen, niet om af te rekenen.
+
+
+
+### 4.2 Feedbackgeschiedenis en peilmomenten
+
+Tijdens de peilmomenten, willen docenten een beeld krijgen van het proces en kijken ze naar de feedbacktijdlijn per leeruitkomst.
+
+Ze kijken **holistisch** naar jouw portfolio:
+
+- niet naar losse items
+- maar naar het totaalbeeld per leeruitkomst
+
+Op basis hiervan formuleren docenten **BOFjes**  
+(*Beslissingsondersteunende Feedback*).
+
+#### Waar je op moet letten
+
+- Bewijs zonder bewijsfeedback telt **niet mee** bij peilmomenten.
+- Bewijsfeedback moet gekoppeld zijn aan een of meerdere leeruitkomsten anders staat het niet in de feedbackgeschiedenis.
+- Jij bent verantwoordelijk dat je portfolio **op orde is vóór de deadline**. Dit betekent dat de feedbackgeschiedenis onder de leertuikomsten een beeld geeft van waar je staat.
+- Je portfolio moet voldoen aan vastgestelde **kwaliteitscriteria**.
 
 ---
 
@@ -454,9 +431,6 @@ Onderbouwing van de uiteindelijke beoordeling.
 
 **Peilmoment**  
 Formatief moment waarop docenten feedback geven per leeruitkomst.
-
-**BOND**  
-Denkkader om portfolio’s holistisch te duiden: Breedte, Ontwikkeling, Niveau, Dekking.
 
 **Holistisch beoordelen**  
 Beoordelen op samenhang en ontwikkeling, niet op losse onderdelen.
