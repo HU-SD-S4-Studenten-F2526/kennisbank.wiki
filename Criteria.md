@@ -81,7 +81,97 @@ Voor specifieke UML-soorten, zie hieronder.
 
 ### Domein
 
-- TODO: Domein met domeinlogica-gaten
+Domeinbegrip & probleemfocus
+
+- Klassen representeren concepten uit het domein
+  - Geen technische artefacten zoals controllers, repositories of DTO’s
+- Domeintermen zijn consequent gebruikt
+  - Naamgeving sluit aan bij de taal van stakeholders (ubiquitous language)
+- De focus ligt op het probleemgebied
+  - Niet op frameworks, opslag of transport
+
+Centrale domeinentiteit & structuur
+
+- Er is één duidelijk centraal domeinobject (aggregate root)
+  - Dit object vormt het toegangspunt tot het domein
+  - Het bewaakt de consistentie van het model
+- De structuur van het model maakt hiërarchie duidelijk
+  - Ondersteunende objecten zijn logisch gegroepeerd
+- De keuze voor het centrale object is te onderbouwen
+
+Rijk gedrag (geen anemisch domein)
+
+- Domeinobjecten bevatten gedrag
+  - Business rules zijn gemodelleerd als methoden
+- Logica bevindt zich in het domein
+  - Niet uitsluitend in services of helpers
+- Het model voorkomt een anemisch domein
+  - Klassen bevatten meer dan alleen data en getters/setters
+
+Verantwoordelijkheden & Single Responsibility
+
+- Elke klasse heeft één duidelijke verantwoordelijkheid
+  - Taken zijn niet overlappend
+- Klassen zijn begrijpelijk
+  - In één zin te beschrijven
+- Het model bevat geen “god objects”
+  - Verantwoordelijkheden zijn goed verdeeld
+
+Encapsulatie & object-oriented kwaliteit
+
+- Attributen zijn afgeschermd
+  - Directe externe manipulatie is niet mogelijk
+- Objecten bewaken hun eigen invarianten
+  - Ongeldige toestanden worden voorkomen
+- Samenwerking verloopt via gedrag
+  - Objecten communiceren via methoden
+- Encapsulatie en informatieverberging zijn toegepast
+
+Relaties & samenhang
+
+- Relaties tussen klassen zijn expliciet gemodelleerd
+  - Inhoudelijk correct en betekenisvol
+- De juiste relatievormen zijn gekozen
+  - Associatie
+  - Aggregatie
+  - Compositie
+  - Generalisatie
+- Multipliciteiten zijn correct
+  - Ze ondersteunen de domeinregels
+
+Value objects & enums
+
+- Waarden zonder eigen identiteit zijn gemodelleerd
+  - Als value object of enum
+- Value objects dragen betekenis
+  - Domeinregels worden expliciet gemaakt
+- Primitieve types worden beperkt gebruikt
+  - Alleen waar dit logisch is
+- Waarden zijn conceptueel immutable
+
+Consistentie & eenvoud
+
+- Naamgeving is consistent
+  - Geen dubbele of overlappende concepten
+- Elke klasse heeft een duidelijke reden om te bestaan
+- Het model is overzichtelijk
+  - Geen onnodige complexiteit
+
+Toekomstbestendigheid & uitbreidbaarheid
+
+- Het model is uitbreidbaar
+  - Zonder grote herstructurering
+- Nieuwe regels passen logisch binnen bestaande objecten
+- Logica is niet verspreid
+  - Wijzigingen blijven lokaal
+
+Onafhankelijkheid van infrastructuur
+
+- Het domeinmodel is framework-onafhankelijk
+  - Geen Spring-, JPA- of HTTP-concerns
+- Het model is los te begrijpen
+  - Onafhankelijk van technische implementaties
+- Technische details zijn gescheiden van domeinlogica
 
 ## Testen
 

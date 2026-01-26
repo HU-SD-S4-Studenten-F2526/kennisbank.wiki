@@ -18,7 +18,7 @@ https://www.youtube.com/watch?v=oSapSqxUjXM
 ### Repository & samenwerken
 
 - We werken in de **classroom repository** die je in les 1 met je team hebt geaccepteerd
-- Je werkt **individueel** aan **opdracht 1 t/m 3**
+- Je werkt **individueel** aan **opdracht 1 t/m 4**
 - Maak een **eigen branch**
   - Geef je branch jouw **naam** (normaal doe je dit niet, nu wel voor overzicht)
 - Als opdracht 1 t/m 3 af zijn:
@@ -350,8 +350,6 @@ Beschrijf het **API contract** van de Lingo trainer.
 
 - Versioning (bijv. `/v1/games`)
 
-
-
 📁 Maak in je startproject:
 
 `docs/api.md`
@@ -359,7 +357,6 @@ Beschrijf het **API contract** van de Lingo trainer.
 Gebruik deze template:
 
 ```
-
 ## 1. Doel & Scope
 
 **Doel:**  
@@ -433,7 +430,6 @@ Lijst van zelfstandige naamwoorden:
 {
   "veld": "waarde"
 }
-
 ```
 
 ### Uitgewerkt Voorbeeld: Gebruikersprofiel Bijwerken
