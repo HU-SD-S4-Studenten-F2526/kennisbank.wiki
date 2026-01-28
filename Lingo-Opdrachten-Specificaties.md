@@ -1,6 +1,6 @@
 # Introductieweek – Lingo 🎯
 
-Gedurende **heel Semester 4** gebruiken we **Lingo** als voorbeeld- en oefen codebase.  
+Gedurende **heel Semester 4** gebruiken we **Lingo** als voorbeeld- en oefen-codebase.  
 In de introductieweek checken we waar je staat ten opzichte van de in **Semester 3** geleerde principes, zodat we daarop kunnen voortbouwen.
 
 Je vindt de spelregels en technische specificaties hier:
