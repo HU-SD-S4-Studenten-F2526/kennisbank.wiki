@@ -269,29 +269,25 @@ Pas **daarna** ga je verder met:
 - `Round`
 
 - `Game`
-
-## Opdracht 2 – JPA & relationele persistentie 🗄️
+## Opdracht 2 – JPA & relationele persistentie
 
 ### Doel
 
 In deze opdracht leer je:
 
 - hoe domeinobjecten worden opgeslagen met **JPA**
-- hoe **relaties** (`@OneToMany`, `@Embedded`, `@Enumerated`) werken
+- hoe **relaties** werken
 - hoe je database-structuur **afleidt uit je domein**
 - waarom bepaalde annotaties **nodig** zijn (en andere niet)
 
 Je werkt **stap voor stap**, net als bij TDD:
 
->  Elke stap moet werken voordat je doorgaat
-> 
-> 
->  *Je moet kunnen uitleggen waarom de mapping correct is*
-> 
+> Elke stap moet werken voordat je doorgaat  
+> *Je moet kunnen uitleggen waarom de mapping correct is*
 
 ---
 
-## 🔽 Volgorde van werken (belangrijk)
+## Volgorde van werken (belangrijk)
 
 Je werkt in **exact deze volgorde**:
 
@@ -317,18 +313,16 @@ Je gaat **niet door** naar een volgende klasse zolang:
 
 ---
 
-## Stap 1 – Attempt als Value Object 
+## Stap 1 – Attempt als Value Object
 
 ### Context
 
 `Attempt` is een **record**:
 
 ```java
-publicrecordAttempt(String attempt, boolean isValid) {
+public record Attempt(String attempt, boolean isValid) {
 }
-
 ```
-
 Eigenschappen:
 
 - Heeft **geen eigen identiteit**
@@ -342,7 +336,7 @@ Eigenschappen:
     - er **geen aparte tabel** voor `Attempt` komt
     - de velden **wel** in de tabel van `Feedback` staan
 
- **Hint:**
+**Hint:**
 
 Dit is een klassiek *Value Object* in JPA.
 
@@ -350,20 +344,19 @@ Dit is een klassiek *Value Object* in JPA.
 
 ### Verwachting
 
-- Je gebruikt `@Embeddable` en `@Embedded`
 - De tabel `feedback` bevat kolommen voor:
     - `attempt`
     - `is_valid`
 
- Start de applicatie
+Start de applicatie
 
- Bekijk de gegenereerde tabel
+Bekijk de gegenereerde tabel
 
- Verklaar hardop waarom er **geen attempt-tabel** is
+Verklaar hardop waarom er **geen attempt-tabel** is
 
 ---
 
-## Stap 2 – Feedback als Entity 
+## Stap 2 – Feedback als Entity
 
 ### Context
 
@@ -374,16 +367,10 @@ Dit is een klassiek *Value Object* in JPA.
 - een eigen `id`
 
 ```java
-@Entity
-publicclassFeedback {
-@Embedded
-private Attempt attempt;
-
-private List<Mark> marks;
-
-@Id
-@GeneratedValue
-private Long id;
+public class Feedback {
+   private Attempt attempt;
+   private List<Mark> marks;
+   private Long id;
 }
 
 ```
@@ -412,19 +399,17 @@ Je hebt hier een **converter** nodig.
 
 ### Verwachting
 
-- Je gebruikt `@Convert`
-- Je implementeert een `AttributeConverter`
 - In de database zie je **één kolom** voor marks
 
 Start de applicatie
 
 Inspecteer de tabel `feedback`
 
-Leg uit waarom `@ElementCollection` hier **niet** is gekozen
+Leg uit waarom een aparte tabel hier **niet** gewenst is
 
 ---
 
-## Stap 3 – Round & One-To-Many 🔁
+## Stap 3 – Round & One-To-Many
 
 ### Context
 
@@ -435,11 +420,9 @@ Een `Round`:
 - beheert de levenscyclus van die pogingen
 
 ```java
-@Entity
-publicclassRound {
+public class Round {
 
-@OneToMany(cascade = CascadeType.ALL)
-private List<Feedback> attempts;
+   private List<Feedback> attempts;
 }
 
 ```
@@ -448,11 +431,11 @@ private List<Feedback> attempts;
 
 1. Map de relatie tussen `Round` en `Feedback`
 2. Zorg dat:
-    - Feedback **niet kan bestaan zonder Round**
+    - `Feedback` **niet kan bestaan zonder Round**
     - verwijderen van Round ook Feedback verwijdert
     - de database **geen join-tabel** gebruikt
 
- **Hint:**
+**Hint:**
 
 Denk na over **ownership** van de relatie.
 
@@ -460,9 +443,8 @@ Denk na over **ownership** van de relatie.
 
 ### Verwachting
 
-- Je gebruikt `@OneToMany`
-- Je kiest bewust voor `@JoinColumn`
-- Je begrijpt het verschil met `mappedBy`
+- De foreign key staat **in de feedback-tabel**
+- Er bestaat **geen** aparte koppeltabel
 
 Start de applicatie
 
@@ -472,7 +454,7 @@ Leg uit waar de foreign key staat en waarom
 
 ---
 
-## Stap 4 – LingoTrainer & Aggregates 
+## Stap 4 – LingoTrainer & Aggregates
 
 ### Context
 
@@ -483,13 +465,9 @@ Leg uit waar de foreign key staat en waarom
 - Is het **enige object** dat van buitenaf wordt opgeslagen
 
 ```java
-@Entity
 publicclassLingoTrainer {
 
-@OneToMany(cascade = CascadeType.ALL)
 private List<Round> rounds;
-
-@Enumerated(EnumType.STRING)
 private GameStatus status;
 }
 
@@ -513,21 +491,15 @@ Denk aan *Aggregate Design* en *Cascade Rules*.
 
 ### Verwachting
 
-- Je gebruikt `CascadeType.ALL` bewust
-- Je gebruikt `@Enumerated(EnumType.STRING)`
-- Je kunt één `LingoTrainer` opslaan en later **volledig reconstrueren**
+Schrijf een simpele repository test:
 
-Schrijf een simpele repository test
-
-* Sla een game op
-
-* Laad hem opnieuw
-
-* Controleer:
-- rounds
-- attempts
-- feedback
-- status
+- Sla een game op
+- Laad hem opnieuw
+- Controleer:
+    - rounds
+    - attempts
+    - feedback
+    - status
 
 ---
 
@@ -536,6 +508,6 @@ Schrijf een simpele repository test
 Beantwoord schriftelijk:
 
 1. Waarom is `Attempt` **geen Entity**?
-2. Wat zou er misgaan zonder `CascadeType.ALL`?
-3. Waarom is `EnumType.STRING` beter dan `ORDINAL`?
+2. Wat zou er misgaan zonder cascading?
+3. Waarom is leesbaarheid van enums belangrijk?
 4. Welke klasse is de **aggregate root** en waarom?
