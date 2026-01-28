@@ -82,6 +82,7 @@ Lees de Lingo-opdrachtbeschrijving zorgvuldig door en:
 
 - Onderstreep / arceer **functionele eisen**
 - Laat technische details (Spring, database, classes) buiten beschouwing
+- Schrijf alle eisen (requirements) in `/docs/requirements.md` en commit die naar je branch
 
 **Voorbeelden van eisen:**
 
@@ -129,9 +130,9 @@ https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Specificaties-opstel
 
 ### Opdracht
 
-- Selecteer **2 user flows** uit het spel (dit zijn je *features*)
+- Selecteer **2 requirements** uit het spel (dit zijn je *features*)
 
-- Werk **alle scenario’s** uit:
+- Werk **een dekkend aantal scenario’s** uit, denk aan:
   
   - happy flow
   
