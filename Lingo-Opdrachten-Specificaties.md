@@ -1,7 +1,8 @@
 # TLDR: dit moet je inleveren
-- opdracht 1 onder branch `[jouw-naam]-gherkin`: 
--- `/docs/requirements.md` met daarin alle functionele eisen 
--- `src/test/resources/features/trainer.feature` met 2 requirements met goede dekking uitgewerkt
+
+- opdracht 1 onder branch `[jouw-naam]-gherkin`:
+  - /docs/requirements.md` met daarin alle functionele eisen
+  - src/test/resources/features/trainer.feature` met 2 requirements met goede dekking uitgewerkt
 - opdracht 2: branch `[jouw-naam]-domein`Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md` met toelichting
 
 # Introductieweek – Lingo 🎯
@@ -11,7 +12,7 @@ In de introductieweek checken we waar je staat ten opzichte van de in **Semester
 
 Je vindt de spelregels en technische specificaties hier:
 
-👉 **[Lingo Specificaties](Lingo)**
+👉 **[[Lingo Specificaties](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Lingo-Opdrachten-Specificaties/Lingo)](Lingo)**
 
 Weet je niet meer hoe Lingo precies werkt?  
 Bekijk dan deze aflevering:  
@@ -32,13 +33,13 @@ https://www.youtube.com/watch?v=oSapSqxUjXM
 
 - Opdracht **1 & 2 – Acceptance Criteria & Gherkin**  
   `[jouw-naam]-gherkin`
-
+  
 - Opdracht **3 – Domeinmodel**  
   `[jouw-naam]-domein`
-
+  
 - Opdracht **4 – API contract**  
   `[jouw-naam]-api`
-
+  
 - Als je een opdracht hebt afgerond:
   
   - maak je een **Pull Request (PR)** naar `main`
@@ -137,14 +138,15 @@ https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Specificaties-opstel
 ### Opdracht
 
 - Selecteer **2 requirements** uit het spel (dit zijn je *features*)
-
+  
 - Werk **een dekkend aantal scenario’s** uit, denk aan:
   
   - happy flow
-  
+    
   - alternatieve / negatieve scenario’s
-
+    
 - Gebruik correcte Gherkin-syntax
+  
 
 📁 Maak in je startproject:
 
@@ -177,9 +179,9 @@ Het doel is dat je leert **denken in domeinobjecten**: welke concepten spelen ee
 
 1. Lees de **Lingo-specificaties** nog één keer goed door.
 2. Doe een korte brainstorm (5–10 minuten):
-   - Welke **objecten/zelfstandige naamwoorden** kom je tegen?
-   - Welke “dingen” bestaan er in het spel?
-   - Welke dingen veranderen door acties (gok doen, ronde starten, score omhoog)?
+  - Welke **objecten/zelfstandige naamwoorden** kom je tegen?
+  - Welke “dingen” bestaan er in het spel?
+  - Welke dingen veranderen door acties (gok doen, ronde starten, score omhoog)?
 
 Schrijf je brainstorm als ruwe lijst op (nog geen UML, nog geen perfectie).
 
@@ -261,8 +263,9 @@ Nu ga je de relaties tekenen en erbij uitleggen.
 Voorbeeldvragen:
 
 - Heeft een `Game` meerdere `Rounds`?
-
+  
 - Hoort een `Guess` bij precies één `Round`?
+  
 
 #### 4B – Generalisatie / erfelijkheid
 
@@ -279,10 +282,11 @@ Voorbeeldvragen:
 Voeg access modifiers toe als je dit nog niet gedaan hebt:
 
 - `+` public
-
+  
 - `-` private
-
+  
 - `#` protected
+  
 
 > Tip: Begin met attributen meestal als `private (-)`.
 
@@ -300,34 +304,36 @@ Voeg access modifiers toe als je dit nog niet gedaan hebt:
 Je levert minimaal op:
 
 - Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md`
-
+  
 - Een korte toelichting (max 10 regels) met:
   
   - je **centrale domeinobject**
-  
+    
   - je **scope** (in/out)
-  
+    
   - 2 keuzes die je hebt gemaakt (bijv. waarom compositie, waarom deze klassen)
+    
 
 ---
 
 ### Checklist (zelfcontrole vóór je inlevert)
 
 - [ ] Ik heb eerst de specificaties gelezen en gebrainstormd
-
+  
 - [ ] Ik heb een centrale domeinklasse gekozen en bovenaan gezet
-
+  
 - [ ] Ik heb scope bepaald (wel/niet modelleren)
-
+  
 - [ ] Ik heb klassen met attributen (en evt. methoden)
-
+  
 - [ ] Relaties zijn correct + multipliciteiten staan erbij
-
+  
 - [ ] UML-symbolen kloppen
-
+  
 - [ ] Access modifiers zijn toegevoegd
-
+  
 - [ ] Diagram is geëxporteerd en in GitHub geplaatst
+  
 
 ➡️ **Klaar met opdracht 3?**  
 Maak een **Pull Request** van branch `[jouw-naam]-domein`.
