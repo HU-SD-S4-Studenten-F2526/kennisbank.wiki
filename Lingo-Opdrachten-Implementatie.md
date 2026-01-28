@@ -56,7 +56,7 @@ Maak een branch vanaf `main` met de naam:
 <jouw-naam>-lingo-opdracht
 ```
 
-## 🔍 Gaten in de codebase
+## Gaten in de codebase
 
 In **alle opdrachten** geldt:
 
@@ -133,7 +133,7 @@ Je gaat deze methode **test-driven** implementeren.
 
 De spelregels van Lingo vind je hier:
 
-👉[https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Lingo](Lingo)
+[https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Lingo](Lingo)
 
 ---
 
@@ -178,8 +178,8 @@ void generateMarks_allCorrect_whenAttemptMatchesSolution() {
 }
 ```
 
-👉 Run de test  
-👉 De test **faalt** (dat is goed!)
+Run de test  
+De test **faalt** (dat is goed!)
 
 ---
 
@@ -195,8 +195,8 @@ Implementeer **net genoeg** code om deze test te laten slagen.
 
 - Maak de oplossing zo klein mogelijk
 
-👉 Run de test opnieuw  
-👉 De test is **groen**
+Run de test opnieuw  
+De test is **groen**
 
 ---
 
@@ -232,8 +232,8 @@ void generateMarks_marksPresentAndAbsentCorrectly() {
 }
 ```
 
-👉 Run de test  
-👉 De test **faalt**
+Run de test  
+De test **faalt**
 
 ---
 
@@ -245,8 +245,8 @@ void generateMarks_marksPresentAndAbsentCorrectly() {
 
 - Houd de code leesbaar
 
-👉 Run alle tests  
-👉 Alles is **groen**
+Run alle tests  
+Alles is **groen**
 
 ---
 
@@ -269,3 +269,273 @@ Pas **daarna** ga je verder met:
 - `Round`
 
 - `Game`
+
+## Opdracht 2 – JPA & relationele persistentie 🗄️
+
+### Doel
+
+In deze opdracht leer je:
+
+- hoe domeinobjecten worden opgeslagen met **JPA**
+- hoe **relaties** (`@OneToMany`, `@Embedded`, `@Enumerated`) werken
+- hoe je database-structuur **afleidt uit je domein**
+- waarom bepaalde annotaties **nodig** zijn (en andere niet)
+
+Je werkt **stap voor stap**, net als bij TDD:
+
+>  Elke stap moet werken voordat je doorgaat
+> 
+> 
+>  *Je moet kunnen uitleggen waarom de mapping correct is*
+> 
+
+---
+
+## 🔽 Volgorde van werken (belangrijk)
+
+Je werkt in **exact deze volgorde**:
+
+1. `Attempt` (value object)
+2. `Feedback`
+3. `Round`
+4. `LingoTrainer`
+
+Je gaat **niet door** naar een volgende klasse zolang:
+
+- de applicatie niet start met JPA
+- de database tabellen niet correct worden aangemaakt
+- je niet begrijpt hoe de mapping eruitziet
+
+---
+
+## Randvoorwaarden
+
+- Gebruik **Hibernate + JPA**
+- Gebruik een **in-memory database** (H2)
+- Zet `spring.jpa.hibernate.ddl-auto=create-drop`
+- Zet SQL logging aan (`show-sql=true`)
+
+---
+
+## Stap 1 – Attempt als Value Object 
+
+### Context
+
+`Attempt` is een **record**:
+
+```java
+publicrecordAttempt(String attempt, boolean isValid) {
+}
+
+```
+
+Eigenschappen:
+
+- Heeft **geen eigen identiteit**
+- Bestaat **alleen binnen Feedback**
+- Wordt **niet los opgeslagen**
+
+### Opdracht
+
+1. Maak `Attempt` **persistent** binnen `Feedback`
+2. Zorg dat:
+    - er **geen aparte tabel** voor `Attempt` komt
+    - de velden **wel** in de tabel van `Feedback` staan
+
+ **Hint:**
+
+Dit is een klassiek *Value Object* in JPA.
+
+---
+
+### Verwachting
+
+- Je gebruikt `@Embeddable` en `@Embedded`
+- De tabel `feedback` bevat kolommen voor:
+    - `attempt`
+    - `is_valid`
+
+ Start de applicatie
+
+ Bekijk de gegenereerde tabel
+
+ Verklaar hardop waarom er **geen attempt-tabel** is
+
+---
+
+## Stap 2 – Feedback als Entity 
+
+### Context
+
+`Feedback` bevat:
+
+- een `Attempt`
+- een lijst `List<Mark>`
+- een eigen `id`
+
+```java
+@Entity
+publicclassFeedback {
+@Embedded
+private Attempt attempt;
+
+private List<Mark> marks;
+
+@Id
+@GeneratedValue
+private Long id;
+}
+
+```
+
+### Problemen (bewust!)
+
+- `List<Mark>` kan **niet automatisch** gemapt worden
+- `Mark` is een `enum`
+- JPA weet niet hoe dit opgeslagen moet worden
+
+---
+
+### Opdracht
+
+1. Maak `Feedback` correct persistent
+2. Zorg dat:
+    - `Mark` **leesbaar** in de database staat
+    - de volgorde van marks behouden blijft
+    - er **geen extra entiteit** voor `Mark` ontstaat
+
+**Hint:**
+
+Je hebt hier een **converter** nodig.
+
+---
+
+### Verwachting
+
+- Je gebruikt `@Convert`
+- Je implementeert een `AttributeConverter`
+- In de database zie je **één kolom** voor marks
+
+Start de applicatie
+
+Inspecteer de tabel `feedback`
+
+Leg uit waarom `@ElementCollection` hier **niet** is gekozen
+
+---
+
+## Stap 3 – Round & One-To-Many 🔁
+
+### Context
+
+Een `Round`:
+
+- heeft **één oplossing**
+- heeft **meerdere Feedback-pogingen**
+- beheert de levenscyclus van die pogingen
+
+```java
+@Entity
+publicclassRound {
+
+@OneToMany(cascade = CascadeType.ALL)
+private List<Feedback> attempts;
+}
+
+```
+
+### Opdracht
+
+1. Map de relatie tussen `Round` en `Feedback`
+2. Zorg dat:
+    - Feedback **niet kan bestaan zonder Round**
+    - verwijderen van Round ook Feedback verwijdert
+    - de database **geen join-tabel** gebruikt
+
+ **Hint:**
+
+Denk na over **ownership** van de relatie.
+
+---
+
+### Verwachting
+
+- Je gebruikt `@OneToMany`
+- Je kiest bewust voor `@JoinColumn`
+- Je begrijpt het verschil met `mappedBy`
+
+Start de applicatie
+
+Bekijk de tabellen
+
+Leg uit waar de foreign key staat en waarom
+
+---
+
+## Stap 4 – LingoTrainer & Aggregates 
+
+### Context
+
+`LingoTrainer` is de **aggregate root**:
+
+- Beheert meerdere `Round`s
+- Bepaalt spelstatus
+- Is het **enige object** dat van buitenaf wordt opgeslagen
+
+```java
+@Entity
+publicclassLingoTrainer {
+
+@OneToMany(cascade = CascadeType.ALL)
+private List<Round> rounds;
+
+@Enumerated(EnumType.STRING)
+private GameStatus status;
+}
+
+```
+
+---
+
+### Opdracht
+
+1. Map `LingoTrainer` als root entity
+2. Zorg dat:
+    - alle rounds automatisch mee worden opgeslagen
+    - de status **leesbaar** in de database staat
+    - de objectstructuur intact blijft bij laden
+
+**Hint:**
+
+Denk aan *Aggregate Design* en *Cascade Rules*.
+
+---
+
+### Verwachting
+
+- Je gebruikt `CascadeType.ALL` bewust
+- Je gebruikt `@Enumerated(EnumType.STRING)`
+- Je kunt één `LingoTrainer` opslaan en later **volledig reconstrueren**
+
+Schrijf een simpele repository test
+
+* Sla een game op
+
+* Laad hem opnieuw
+
+* Controleer:
+- rounds
+- attempts
+- feedback
+- status
+
+---
+
+## Reflectievragen (verplicht)
+
+Beantwoord schriftelijk:
+
+1. Waarom is `Attempt` **geen Entity**?
+2. Wat zou er misgaan zonder `CascadeType.ALL`?
+3. Waarom is `EnumType.STRING` beter dan `ORDINAL`?
+4. Welke klasse is de **aggregate root** en waarom?
