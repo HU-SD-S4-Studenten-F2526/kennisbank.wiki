@@ -322,7 +322,9 @@ Je gaat **niet door** naar een volgende klasse zolang:
 `Attempt` is een record:
 
 ```java
-public record Attempt(String attempt, boolean isValid) {}
+public record Attempt(String attempt, boolean isValid) {
+
+}
 
 ```
 
@@ -348,10 +350,10 @@ public record Attempt(String attempt, boolean isValid) {}
 **Context:**
 
 ```java
-publicclassFeedback {
-private Attempt attempt;
-private List<Mark> marks;
-private Long id;
+public class Feedback {
+   private Attempt attempt;
+   private List<Mark> marks;
+   private Long id;
 }
 
 ```
@@ -381,8 +383,8 @@ private Long id;
 **Context:**
 
 ```java
-publicclassRound {
-private List<Feedback> attempts;
+public class Round {
+   private List<Feedback> attempts;
 }
 
 ```
@@ -412,9 +414,9 @@ private List<Feedback> attempts;
 **Context:**
 
 ```java
-publicclassLingoTrainer {
-private List<Round> rounds;
-private GameStatus status;
+public class LingoTrainer {
+   private List<Round> rounds;
+   private GameStatus status;
 }
 
 ```
