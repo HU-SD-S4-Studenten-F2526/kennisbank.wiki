@@ -258,13 +258,7 @@ Voorbeeldvragen:
 
 - Hoort een `Guess` bij precies één `Round`?
 
-#### 4B – Aggregaties / composities
-
-- **Compositie** gebruik je als het onderdeel niet kan bestaan zonder het geheel.
-  
-  - Bijvoorbeeld: een `Round` bestaat niet zonder `Game`.
-
-#### 4C – Generalisatie / erfelijkheid
+#### 4B – Generalisatie / erfelijkheid
 
 - Gebruik dit alleen als er echt sprake is van “is-a”.
   
@@ -274,23 +268,7 @@ Voorbeeldvragen:
 
 ---
 
-### Stap 5 – Gebruik de juiste lijnen/symbolen
-
-Zorg dat je diagram **UML-correct** is:
-
-- Associatie: lijn
-
-- Compositie: gevulde ruit
-
-- Aggregatie: lege ruit
-
-- Erfelijkheid: pijl met open driehoek
-
-- Multipliciteit bij de uiteinden
-
----
-
-### Stap 6 – Voeg access modifiers toe
+### Stap 5 – Voeg access modifiers toe
 
 Voeg access modifiers toe als je dit nog niet gedaan hebt:
 
@@ -304,15 +282,10 @@ Voeg access modifiers toe als je dit nog niet gedaan hebt:
 
 ---
 
-### Stap 7 – Exporteer & voeg toe aan GitHub
+### Stap 6 – Exporteer & voeg toe aan GitHub
 
 1. Exporteer je domeinmodel (png/pdf of PlantUML-bestand).
-
-2. Voeg het toe aan je repository in een map zoals:
-   
-   - `/docs/domain-model/`
-   
-   - of `/docs/uml/`
+2. Schrijf alle eisen (requirements) in `/docs/domeinmodel.md` en commit die naar je branch
 
 ---
 
@@ -320,7 +293,7 @@ Voeg access modifiers toe als je dit nog niet gedaan hebt:
 
 Je levert minimaal op:
 
-- Een **klassendiagram** (UML) van het Lingo-domein
+- Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md`
 
 - Een korte toelichting (max 10 regels) met:
   
