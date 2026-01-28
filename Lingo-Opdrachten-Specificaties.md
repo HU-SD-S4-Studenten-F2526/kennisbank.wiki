@@ -134,8 +134,6 @@ Je schrijft **features en scenario’s** voor Lingo met behulp van **Gherkin**, 
 Bekijk eerst:  
 [Specificaties-opstellen](Specificaties-opstellen)
 
-
-
 ---
 
 ### Opdracht
@@ -153,8 +151,6 @@ Bekijk eerst:
 📁 Maak in je startproject:
 
 `src/test/resources/features/trainer.feature`
-
-
 
 ✅ Check [de criteria op de kennisbank](Criteria#gherkin)
 
@@ -503,7 +499,5 @@ Denk bijvoorbeeld aan:
 - relatie tussen domein en requirements;
 
 - gemaakte keuzes en afwegingen.
-
-
 
 ---
