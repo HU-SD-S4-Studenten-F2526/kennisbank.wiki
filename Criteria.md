@@ -2,7 +2,7 @@
 
 Dit document beschrijft de criteria die van toepassing zijn op bepaalde onderwerpen.  
 Criteria vormen punten van feedback waarnaar gekeken wordt door (peer)assessors. 
-**Criteria zijn dus niet verplichte punten die per see aanwezig moeten zijn.**
+**Criteria zijn richtinggevend en niet strikt verplicht.**
 
 ---
 
