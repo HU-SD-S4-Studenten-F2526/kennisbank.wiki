@@ -5,7 +5,7 @@ In de introductieweek checken we waar je staat ten opzichte van de in **Semester
 
 Je vindt de spelregels en technische specificaties hier:
 
-👉 **[Lingo Specificaties](Lingo-Specificaties)**
+👉 **[Lingo Specificaties](Lingo)**
 
 Weet je niet meer hoe Lingo precies werkt?  
 Bekijk dan deze aflevering:  
