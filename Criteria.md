@@ -53,6 +53,14 @@ Criteria vormen punten van feedback waarnaar gekeken wordt door (peer)assessors.
 - Gebruikt correcte datatypen
 - Gebruikt realistische waarden
 
+### Feedback
+
+- Concreet waarneembaar
+- Wat de consequentie is
+- Benoemt aan welke criteria het niet voldoet en waarom, eventueel met verbetervoorstel
+- Gebasseerd op criteria
+- Benoem ook positieve punten
+
 ## UML
 
 De volgende punten zijn van toepassing op alle UML.  
