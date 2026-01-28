@@ -15,13 +15,16 @@ Beroepsproducten zijn producten, diensten en professioneel handelen die horen bi
 Dit zijn bijvoorbeeld:
 
 - de applicatie die je bouwt
+
 - documentatie (architectuur, ontwerpkeuzes, onderzoek)
+
 - codekwaliteit en CI/CD
+
 - samenwerking, communicatie en professioneel gedrag richting stakeholders.
   
   Denk bijvoorbeeld aan het gesprek met de opdrachtgever waarbij je de requirements ophaalt of de sprintopleveringen aan de opdrachtgever, maar ook aan onderlinge afspraken of de wijze waarop werk wordt verdeeld en afgestemd.
 
-Met deze beroepsproducten toon je aan dat je **leeruitkomsten (LU’s)** beheerst.
+Met deze beroepsproducten toon je aan dat je **[leeruitkomsten (LU’s)**](Leeruitkomsten-en-Rubriek) beheerst.
 
 ### 1.2 Portfolio items
 
@@ -81,6 +84,10 @@ Tijdens het werken aan beroepsproducten doorloop je een vaste set aan activiteit
 - **Team- en zelfontwikkeling**  
   Activiteiten gericht op professioneel functioneren, zoals teamcontracten, coaching en reflectie op samenwerking.
 
+
+
+Hier vind je meer informatie over de activiteiten: [Activiteiten-en-Leeruikomsten](Activiteiten-en-Leeruikomsten)
+
 ### 2.1 Activiteiten vastleggen in je portfolio
 
 Deze activiteiten zijn zichtbaar als **portfolio activiteiten** in Portflow.
@@ -91,7 +98,7 @@ Elke keer dat je een activiteit uitvoert:
 - leg je vast **wat je hebt gedaan**
 - en reflecteer je op **wat dit zegt over jouw beheersing van leeruitkomsten**
 
-De uitzondering hierop is het werken aan stories. Voor iedere story die je wilt gebruiken in je portfolio, maak je een nieuwe activiteit aan. Hier wordt beschreven hoe je dat doet: https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Handleiding-Story-in-Portflow-zetten
+De uitzondering hierop is het werken aan stories. Voor iedere story die je wilt gebruiken in je portfolio, maak je een nieuwe activiteit aan. Hier wordt beschreven hoe je dat doet: [Handleiding-Story-in-Portflow-zetten](Handleiding-Story-in-Portflow-zetten)
 
 Onder **Bewijsfeedback** beschrijf je:
 
@@ -237,6 +244,10 @@ OF:
 
 👉 **Beroepsproducten moeten voldoen aan kwaliteitscriteria.**
 
+
+
+Je vind de door ons opgestelde kwaliteitscriteria hier: [Criteria](Criteria)
+
 ---
 
 ### 3.4 Leeruitkomsten, eenpuntsrubriek en BOF
@@ -257,6 +268,8 @@ Een leeruitkomst wordt daarom **altijd onderbouwd met meerdere activiteiten, ber
 #### Wat is een eenpuntsrubriek?
 
 Voor het duiden van leeruitkomsten gebruiken we een **eenpuntsrubriek**.
+
+Je vind deze hier: [Leeruitkomsten-en-Rubriek](Leeruitkomsten-en-Rubriek)
 
 Een eenpuntsrubriek:
 
@@ -349,8 +362,6 @@ Je krijgt tijdens een peilmoment:
 
 Peilmomenten zijn bedoeld om bij te sturen, niet om af te rekenen.
 
-
-
 ### 4.2 Feedbackgeschiedenis en peilmomenten
 
 Tijdens de peilmomenten, willen docenten een beeld krijgen van het proces en kijken ze naar de feedbacktijdlijn per leeruitkomst.
@@ -391,15 +402,6 @@ De cesuur is als volgt :
 - **Boven niveau**:  
   - minimaal 50% van de leeruitkomsten boven niveau  
   - waarvan minimaal één inhoudelijk en één professioneel vermogen  
-
-### 5.2 Holistisch beoordelen
-
-De beoordeling is:
-
-- kwalitatief, niet kwantitatief
-- gebaseerd op samenhang
-- ondersteund door BOND
-- vastgelegd in een BO (beslissingsonderbouwing)
 
 ---
 

@@ -113,8 +113,6 @@ Schrijf de eisen uit als acceptance criteria in checklist-vorm.
 [ ] Het spel eindigt wanneer een woord niet binnen 5 pogingen is geraden  
 ```
 
-
-
 ### Opdracht 2 – Gherkin & user flows
 
 **Werk in dezelfde branch:** `[jouw-naam]-gherkin`
@@ -144,8 +142,6 @@ https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Specificaties-opstel
 📁 Maak in je startproject:
 
 `src/test/resources/features/trainer.feature`
-
-
 
 ➡️ **Klaar met opdracht 1 & 2?**  
 Maak een **Pull Request** van branch `[jouw-naam]-gherkin`.
@@ -353,160 +349,7 @@ Je levert minimaal op:
 
 - [ ] Diagram is geëxporteerd en in GitHub geplaatst
 
-
-
 ➡️ **Klaar met opdracht 3?**  
 Maak een **Pull Request** van branch `[jouw-naam]-domein`.
 
 ---
-
-
-
-## Opdracht 4 – API contract
-
-**Werk in branch:** `[jouw-naam]-api`
-
-### Doel
-
-Beschrijf het **API contract** van de Lingo trainer.
-
----
-
-### Wat beschrijf je?
-
-- Resources (zelfstandige naamwoorden)
-
-- Endpoints + HTTP-methods
-
-- Requests & responses
-
-- Statuscodes
-
-📁 Maak in je startproject:
-
-`docs/api.md`
-
-Gebruik deze template:
-
-```
-## 1. Resource Overzicht
-
-Lijst van zelfstandige naamwoorden:
-
-- [Resource 1]
-- [Resource 2]
-
----
-
-## 2. Endpoint Specificatie
-
-### [Naam van Actie]
-
-**Pad:**  
-`/[resource]/:id`
-
-**Methode:**  
-`[HTTP-METHOD]`
-
-***Doel:***
-
-### Request
-
-**Headers:**
-- `Authorization: Bearer <token>`
-- `Content-Type: application/json`
-
-**Path Parameters:**
-- `id` (`[type]`): [Beschrijving]
-
-**Body (Velden & Typen):**
-
-| Veld | Type | Verplicht | Beschrijving |
-| :--- | :--- | :--- | :--- |
-| [veldnaam] | [type] | [ja/nee] | [beschrijving] |
-
----
-
-### Responses
-
-**Mogelijke Statuscodes:**
-- `200 OK`: [Reden]
-- `201 Created`: [Reden]
-- `400 Bad Request`: [Reden]
-- `401 Unauthorized`: [Reden]
-- `404 Not Found`: [Reden]
-
----
-
-### Voorbeeld succesvol JSON Response
-
-```json
-{
-  "veld": "waarde"
-}
-```
-
-### Uitgewerkt Voorbeeld: Gebruikersprofiel Bijwerken
-
-**Pad:**  
-`/users/:id`
-
-**Method:**  
-`PATCH`
-
-**Doel:**  
-Het gedeeltelijk bijwerken van een speler.
-
----
-
-#### Request Body
-
-| Veld      | Type    | Verplicht | Beschrijving                    |
-| --------- | ------- | --------- | ------------------------------- |
-| username  | String  | Nee       | De nieuwe naam van de gebruiker |
-| is_active | Boolean | Nee       | Status van het account          |
-
----
-
-#### Responses
-
-#### Voorbeeld Request
-
-`PATCH /v1/users/550e8400-e29b-41d4-a716-446655440000`
-
-`{   "username": "Student_2026",   "is_active": true }`
-
----
-
-#### Response (200 OK)
-
-### Responses
-
-**Mogelijke statuscodes:**
-
-- **`200 OK`**  
-  De gebruiker met het opgegeven ID bestaat en is succesvol (gedeeltelijk) bijgewerkt.  
-  De response bevat de bijgewerkte representatie van de user.
-
-- **`401 Unauthorized`**  
-  De client is niet geauthenticeerd of het meegestuurde token is ongeldig of verlopen.
-
-- **`404 Not Found`**  
-  Er bestaat geen gebruiker met het opgegeven ID.  
-  De resource `/v1/users/{id}` kan daarom niet worden bijgewerkt.
-
-```
-HTTP/1.1 200 OK
-Content-Type: application/json
-
-{
-  "id": "550e8400-e29b-41d4-a716-446655440000",
-  "username": "Student_2026",
-  "is_active": true,
-  "created_at": "2025-09-01T10:15:30Z",
-  "updated_at": "2026-02-09T14:42:11Z"
-}
-```
-
-➡️ **Klaar met opdracht 4?**  
-Maak een **Pull Request** van branch `[jouw-naam]-api`.
