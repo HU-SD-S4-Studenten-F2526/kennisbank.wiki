@@ -216,37 +216,37 @@ Te raden woord: **GROEP**
 
 Nieuwe ronde  
 
-![Lingo-Specificaties-ronde-0.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\Lingo-Specificaties-ronde-0.png)
+![Lingo-Specificaties-ronde-0.png](Lingo-Specificaties-ronde-0.png)
 
 
 
 Poging 1: `GEGROET`  
 
-![Lingo-Specificaties-ronde-1.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\Lingo-Specificaties-ronde-1.png)
+![Lingo-Specificaties-ronde-1.png](Lingo-Specificaties-ronde-1.png)
 
 
 
 Poging 2: `GERST`
 
-![Lingo-Specificaties-ronde-2.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\Lingo-Specificaties-ronde-2.png)
+![Lingo-Specificaties-ronde-2.png](Lingo-Specificaties-ronde-2.png)
 
  
 
 Poging 3: `GENEN`  
 
-<img src="file:///C:/Users/annet.boog/WebstormProjects/semester4/kennisbank.wiki/Lingo-Specificaties-ronde-3.png" title="" alt="Lingo-Specificaties-ronde-3.png" width="224">
+<img src="Lingo-Specificaties-ronde-3.png" title="" alt="Lingo-Specificaties-ronde-3.png" width="224">
 
 
 
 Poging 4: `GEDOE`  
 
-<img src="file:///C:/Users/annet.boog/WebstormProjects/semester4/kennisbank.wiki/Lingo-Specificaties-ronde-4.png" title="" alt="Lingo-Specificaties-ronde-4.png" width="226">
+<img src="Lingo-Specificaties-ronde-4.png" title="" alt="Lingo-Specificaties-ronde-4.png" width="226">
 
 
 
 Poging 5: `GROEP` 
 
-![Lingo-Specificaties-ronde-5.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\Lingo-Specificaties-ronde-5.png)
+![Lingo-Specificaties-ronde-5.png](Lingo-Specificaties-ronde-5.png)
 
  
 
