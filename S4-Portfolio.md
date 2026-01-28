@@ -2,11 +2,11 @@
 
 ### Introductieweek
 
-| Portfolio item                      | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-| ----------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Het Teamcontract](S4-Portfolio#portfolio-item--teamcontract)                |     |     |     |     |     |     |     |     |
+| Portfolio item                                                                                 | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| ---------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Het Teamcontract](S4-Portfolio#portfolio-item--teamcontract)                                  |     |     |     |     |     |     |     |     |
 | [Peerfeedback - Lingo refinement](S4-Portfolio#portfolio-item---peerfeedback-lingo-refinement) |     |     |     |     |     |     |     |     |
-| [Lingo implementatie]()             |     |     |     |     |     |     |     |     |
+| [Lingo implementatie]()                                                                        |     |     |     |     |     |     |     |     |
 
 ### Visie/scope, Scrum Artefacts en Scrum Events
 
@@ -122,7 +122,42 @@ Het document laat zien dat het team feedback kan ontvangen, beoordelen en verwer
 - Lesmateriaal S4 over samenwerking en retrospectives  
 - Eigen ervaringen en eerdere teamprojecten  
 
+---
+
+
+
 ### Portfolio Item - Peerfeedback: Lingo Refinement
+
+#### Vorm:
+
+Peerfeedbacksessie en gezamenlijke review tijdens de les, gebaseerd op individuele uitwerkingen en Pull Requests.
+
+#### Wie:
+
+Studenten binnen het projectteam, waarbij iedere student een eigen individuele uitwerking van de Lingo-opdrachten heeft aangeleverd.
+
+#### Wat doe je:
+
+Binnen het team wordt peerfeedback gegeven en ontvangen op de uitwerkingen van Lingo opdracht 1 t/m 3.  
+De verschillende oplossingen worden vergeleken aan de hand van vastgestelde kwaliteitscriteria. Per ronde kiest het team de beste uitwerking en onderbouwt gezamenlijk waarom deze oplossing het sterkst is.  
+De opgehaalde feedback wordt besproken en gebruikt om de gekozen oplossing verder te verfijnen.
+
+#### Wat is het resultaat:
+
+Een gezamenlijk verbeterde Lingo-uitwerking waarin sterke elementen uit individuele oplossingen zijn samengebracht.  
+Daarnaast is er concrete feedback beschikbaar die wordt gebruikt om bijbehorende portfolio items (requirements en domein) aan te scherpen en beter te onderbouwen.
+
+#### Portfolio activiteit:
+
+Story
+
+#### Inspiratie:
+
+- Peerfeedback en groepsdiscussies tijdens de les
+
+- Pull Requests en reviewcomments op GitHub
+
+- Gehanteerde kwaliteitscriteria en leeruitkomsten
 
 ## Visie/scope, Scrum Artefacts en Scrum Events
 

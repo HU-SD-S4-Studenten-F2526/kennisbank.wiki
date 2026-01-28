@@ -1,9 +1,11 @@
-# TLDR: dit moet je inleveren
+# TLDR: dit moet je voorbereid hebben:
 
-- [ ] opdracht 1 onder branch `[jouw-naam]-gherkin`:
-  - /docs/requirements.md` met daarin alle functionele eisen
-  - src/test/resources/features/trainer.feature` met 2 requirements met goede dekking uitgewerkt
-- [ ] opdracht 2: branch `[jouw-naam]-domein`Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md` met toelichting
+- [ ] :white_check_mark:Opdracht 1&2 onder branch `[jouw-naam]-gherkin`:
+  - `/docs/requirements.md` met daarin alle functionele eisen
+  - `src/test/resources/features/trainer.feature` met 2 requirements met goede dekking uitgewerkt
+- [ ] :white_check_mark:Opdracht 3: branch `[jouw-naam]-domein`Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md` met toelichting
+- [ ] :ledger:Portfolio item **introductieweek - requirements**
+- [ ] :ledger:Portfolio item **introductieweek - domein**
 
 # Introductieweek – Lingo 🎯
 
@@ -25,7 +27,7 @@ https://www.youtube.com/watch?v=oSapSqxUjXM
 ### Repository & samenwerken
 
 - We werken in de **classroom repository** die je in les 1 met je team hebt geaccepteerd
-- Je werkt **individueel** aan **opdracht 1 t/m 4**
+- Je werkt **individueel** aan **opdracht 1 t/m 3**
 - Voor elke (set van) opdracht(en) maak je een **aparte branch**
 - De naam van je branch bestaat uit je **naam + het onderwerp**
 
@@ -33,13 +35,10 @@ https://www.youtube.com/watch?v=oSapSqxUjXM
 
 - Opdracht **1 & 2 – Acceptance Criteria & Gherkin**  
   `[jouw-naam]-gherkin`
-  
+
 - Opdracht **3 – Domeinmodel**  
   `[jouw-naam]-domein`
-  
-- Opdracht **4 – API contract**  
-  `[jouw-naam]-api`
-  
+
 - Als je een opdracht hebt afgerond:
   
   - maak je een **Pull Request (PR)** naar `main`
@@ -50,10 +49,12 @@ https://www.youtube.com/watch?v=oSapSqxUjXM
 
 Aan het begin van les 2 verwachten we dat je:
 
-- ✅ **Drie PR’s** hebt aangemaakt:
+- ✅ **Twee PR’s** hebt aangemaakt:
   - één voor **opdracht 1 & 2**
   - één voor **opdracht 3**
-  - één voor **opdracht 4**
+- :ledger: **Twee portfolio items**
+  - introductieweek - requirements
+  - introductieweek - domein
 - Deze voorbereiding is nodig om:
   - **essentiële feedback** te ontvangen
   - je **tweede portfolio-item** compleet te maken
@@ -85,7 +86,7 @@ Je leert functionele eisen herkennen en vertalen naar **acceptance criteria** di
 
 ### Stap 1 – Eisen herkennen
 
-Lees de Lingo-opdrachtbeschrijving zorgvuldig door en:
+Lees [de Lingo-opdrachtbeschrijving](Lingo) zorgvuldig door en:
 
 - Onderstreep / arceer **functionele eisen**
 - Laat technische details (Spring, database, classes) buiten beschouwing
@@ -131,29 +132,117 @@ Je schrijft **features en scenario’s** voor Lingo met behulp van **Gherkin**, 
 
 📚 Frisse kennis nodig?  
 Bekijk eerst:  
-https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Specificaties-opstellen
+[Specificaties-opstellen](Specificaties-opstellen)
+
+
 
 ---
 
 ### Opdracht
 
 - Selecteer **2 requirements** uit het spel (dit zijn je *features*)
-  
+
 - Werk **een dekkend aantal scenario’s** uit, denk aan:
   
   - happy flow
-    
-  - alternatieve / negatieve scenario’s
-    
-- Gebruik correcte Gherkin-syntax
   
+  - alternatieve / negatieve scenario’s
+
+- Gebruik correcte Gherkin-syntax
 
 📁 Maak in je startproject:
 
 `src/test/resources/features/trainer.feature`
 
+
+
+✅ Check [de criteria op de kennisbank](Criteria#gherkin)
+
 ➡️ **Klaar met opdracht 1 & 2?**  
 Maak een **Pull Request** van branch `[jouw-naam]-gherkin`.
+
+---
+
+### :ledger: Portfolio item – *introductieweek – requirements*
+
+*(Lingo opdracht 1 & 2)*
+
+#### Stap 1 – Ga naar de juiste plek
+
+1. Ga naar **Portflow**
+
+2. Open de **S4-collectie**
+
+3. Zet rechtsboven de weergave van **“Bewijsweergave”** naar **“Activiteiten”**
+
+4. Zoek de activiteit **Story**
+
+---
+
+#### Stap 2 – Voeg bewijs toe
+
+1. Klik bij **Story** op **“Voeg bewijs toe”**
+
+2. Kies als type bewijs **“Vrije tekst”**
+
+3. Geef het bewijs de naam:  
+   **`introductieweek – requirements`**
+
+---
+
+#### Stap 3 – Inhoud van het bewijs
+
+1. Copy/paste **de link naar je Pull Request** van **Lingo opdracht 1 & 2** in het tekstveld
+
+2. Voeg kort context toe, zodat duidelijk is:
+   
+   - wat je hebt uitgewerkt;
+   
+   - waar deze PR over gaat;
+   
+   - wat jouw bijdrage of aanpak was.
+
+> Dit hoeft geen uitgebreid verslag te zijn, maar wel voldoende context om te begrijpen *wat er beoordeeld wordt*.
+
+---
+
+#### Stap 4 – Leeruitkomsten controleren (onder *Bewijsdetails*)
+
+1. Bekijk de leeruitkomsten via **Leeruitkomsten-en-Rubriek**
+
+2. Beantwoord voor jezelf de vraag:  
+   **Bij welke leeruitkomst(en) horen Lingo opdracht 1 & 2?**
+
+3. Standaard staat de leeruitkomst vaak op **“Realiseren”**
+
+4. Sta hier bewust bij stil:
+   
+   - Klopt dit inhoudelijk voor deze opdrachten?
+
+5. Zo niet:
+   
+   - **Pas de gekoppelde leeruitkomst(en) aan** onder **Bewijsdetails**
+
+---
+
+#### Stap 5 – Bewijstekst versterken
+
+Breid je bewijstekst uit zodat duidelijk wordt **waarom dit bewijs bij de gekozen leeruitkomst(en) hoort**.
+
+Gebruik steeds deze denkvraag:
+
+> *“Als ik docent zou zijn, wat zou ik hier willen zien  
+> om te begrijpen dat deze leeruitkomst wordt aangetoond?”*
+
+Denk bijvoorbeeld aan:
+
+- gemaakte keuzes in requirements en acceptatiecriteria;
+
+- onderbouwing daarvan;
+
+- hoe dit past bij de leeruitkomst(en);
+
+- wat dit zegt over jouw manier van werken.
 
 ---
 
@@ -177,11 +266,11 @@ Het doel is dat je leert **denken in domeinobjecten**: welke concepten spelen ee
 
 #### Stap 0 – Lees & brainstorm (eerst denken, dan tekenen)
 
-1. Lees de **Lingo-specificaties** nog één keer goed door.
+1. Lees [de **Lingo-specificaties**](Lingo) nog één keer goed door.
 2. Doe een korte brainstorm (5–10 minuten):
-  - Welke **objecten/zelfstandige naamwoorden** kom je tegen?
-  - Welke “dingen” bestaan er in het spel?
-  - Welke dingen veranderen door acties (gok doen, ronde starten, score omhoog)?
+   - Welke **objecten/zelfstandige naamwoorden** kom je tegen?
+   - Welke “dingen” bestaan er in het spel?
+   - Welke dingen veranderen door acties (gok doen, ronde starten, score omhoog)?
 
 Schrijf je brainstorm als ruwe lijst op (nog geen UML, nog geen perfectie).
 
@@ -263,9 +352,8 @@ Nu ga je de relaties tekenen en erbij uitleggen.
 Voorbeeldvragen:
 
 - Heeft een `Game` meerdere `Rounds`?
-  
+
 - Hoort een `Guess` bij precies één `Round`?
-  
 
 #### 4B – Generalisatie / erfelijkheid
 
@@ -282,11 +370,10 @@ Voorbeeldvragen:
 Voeg access modifiers toe als je dit nog niet gedaan hebt:
 
 - `+` public
-  
+
 - `-` private
-  
+
 - `#` protected
-  
 
 > Tip: Begin met attributen meestal als `private (-)`.
 
@@ -304,38 +391,119 @@ Voeg access modifiers toe als je dit nog niet gedaan hebt:
 Je levert minimaal op:
 
 - Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md`
-  
+
 - Een korte toelichting (max 10 regels) met:
   
   - je **centrale domeinobject**
-    
+  
   - je **scope** (in/out)
-    
+  
   - 2 keuzes die je hebt gemaakt (bijv. waarom compositie, waarom deze klassen)
-    
 
 ---
 
 ### Checklist (zelfcontrole vóór je inlevert)
 
 - [ ] Ik heb eerst de specificaties gelezen en gebrainstormd
-  
+
 - [ ] Ik heb een centrale domeinklasse gekozen en bovenaan gezet
-  
+
 - [ ] Ik heb scope bepaald (wel/niet modelleren)
-  
+
 - [ ] Ik heb klassen met attributen (en evt. methoden)
-  
+
 - [ ] Relaties zijn correct + multipliciteiten staan erbij
-  
+
 - [ ] UML-symbolen kloppen
-  
+
 - [ ] Access modifiers zijn toegevoegd
-  
+
 - [ ] Diagram is geëxporteerd en in GitHub geplaatst
-  
 
 ➡️ **Klaar met opdracht 3?**  
 Maak een **Pull Request** van branch `[jouw-naam]-domein`.
+
+---
+
+### :ledger: Portfolio item – *introductieweek – domein*
+
+*(Lingo opdracht 3)*
+
+#### Stap 1 – Ga naar de juiste plek
+
+1. Ga naar **Portflow**
+
+2. Open de **S4-collectie**
+
+3. Zet de weergave op **“Activiteiten”**
+
+4. Zoek de activiteit **Story**
+
+---
+
+#### Stap 2 – Voeg bewijs toe
+
+1. Klik op **“Voeg bewijs toe”**
+
+2. Kies **“Vrije tekst”**
+
+3. Geef het bewijs de naam:  
+   **`introductieweek – domein`**
+
+---
+
+#### Stap 3 – Inhoud van het bewijs
+
+1. Copy/paste **de link naar je Pull Request** van **Lingo opdracht 3**
+
+2. Beschrijf kort:
+   
+   - hoe je het domeinmodel hebt opgezet;
+   
+   - welke kernconcepten je hebt gekozen;
+   
+   - hoe dit model past bij Lingo als systeem.
+
+---
+
+#### Stap 4 – Leeruitkomsten controleren (onder *Bewijsdetails*)
+
+1. Bekijk de leeruitkomsten via **Leeruitkomsten-en-Rubriek**
+
+2. Beantwoord voor jezelf de vraag:  
+   **Bij welke leeruitkomst(en) hoort deze domeinopdracht?**
+
+3. Controleer welke leeruitkomst nu gekoppeld is onder **Bewijsdetails**
+
+4. Sta stil bij de inhoud:
+   
+   - Klopt deze koppeling inhoudelijk?
+
+5. Zo niet:
+   
+   - **Pas de gekoppelde leeruitkomst(en) aan**
+
+---
+
+#### Stap 5 – Bewijstekst versterken
+
+Maak expliciet **wat dit domeinmodel laat zien over jouw niveau**.
+
+Gebruik opnieuw de kernvraag:
+
+> *“Wat moet een docent hier zien om te begrijpen  
+> dat ik deze leeruitkomst daadwerkelijk aantoond?”*
+
+Denk bijvoorbeeld aan:
+
+- kwaliteit en consistentie van het domeinmodel;
+
+- scherpte van begrippen;
+
+- relatie tussen domein en requirements;
+
+- gemaakte keuzes en afwegingen.
+
+
 
 ---
