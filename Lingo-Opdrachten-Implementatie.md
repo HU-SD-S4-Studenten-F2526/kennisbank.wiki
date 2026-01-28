@@ -270,14 +270,14 @@ Pas **daarna** ga je verder met:
 
 - `Game`
 
-## Opdracht 2 – JPA & relationele persistentie 🗄️
+# Opdracht 2 - JPA & relationele persistentie
 
 ### Doel
 
 In deze opdracht leer je:
 
 - hoe domeinobjecten worden opgeslagen met **JPA**
-- hoe **relaties** (`@OneToMany`, `@Embedded`, `@Enumerated`) werken
+- hoe **relaties** (@OneToMany, @Embedded, @Enumerated) werken
 - hoe je database-structuur **afleidt uit je domein**
 - waarom bepaalde annotaties **nodig** zijn (en andere niet)
 
@@ -295,10 +295,10 @@ Je werkt **stap voor stap**, net als bij TDD:
 
 Je werkt in **exact deze volgorde**:
 
-1. `Attempt` (value object)
-2. `Feedback`
-3. `Round`
-4. `LingoTrainer`
+1. Attempt (value object)
+2. Feedback
+3. Round
+4. LingoTrainer
 
 Je gaat **niet door** naar een volgende klasse zolang:
 
@@ -312,230 +312,135 @@ Je gaat **niet door** naar een volgende klasse zolang:
 
 - Gebruik **Hibernate + JPA**
 - Gebruik een **in-memory database** (H2)
-- Zet `spring.jpa.hibernate.ddl-auto=create-drop`
-- Zet SQL logging aan (`show-sql=true`)
+- Zet spring.jpa.hibernate.ddl-auto=create-drop
+- Zet SQL logging aan (show-sql=true)
 
----
+## Stap 1 – Attempt als Value Object
 
-## Stap 1 – Attempt als Value Object 
+**Context:**
 
-### Context
-
-`Attempt` is een **record**:
+`Attempt` is een record:
 
 ```java
-publicrecordAttempt(String attempt, boolean isValid) {
+public record Attempt(String attempt, boolean isValid) {
+
 }
 
 ```
 
-Eigenschappen:
+**Opdracht:**
 
-- Heeft **geen eigen identiteit**
-- Bestaat **alleen binnen Feedback**
-- Wordt **niet los opgeslagen**
-
-### Opdracht
-
-1. Maak `Attempt` **persistent** binnen `Feedback`
-2. Zorg dat:
-    - er **geen aparte tabel** voor `Attempt` komt
-    - de velden **wel** in de tabel van `Feedback` staan
-
- **Hint:**
-
-Dit is een klassiek *Value Object* in JPA.
-
----
-
-### Verwachting
-
-- Je gebruikt `@Embeddable` en `@Embedded`
-- De tabel `feedback` bevat kolommen voor:
-    - `attempt`
-    - `is_valid`
-
- Start de applicatie
-
- Bekijk de gegenereerde tabel
-
- Verklaar hardop waarom er **geen attempt-tabel** is
-
----
-
-## Stap 2 – Feedback als Entity 
-
-### Context
-
-`Feedback` bevat:
-
-- een `Attempt`
-- een lijst `List<Mark>`
-- een eigen `id`
-
-```java
-@Entity
-publicclassFeedback {
-@Embedded
-private Attempt attempt;
-
-private List<Mark> marks;
-
-@Id
-@GeneratedValue
-private Long id;
-}
-
-```
-
-### Problemen (bewust!)
-
-- `List<Mark>` kan **niet automatisch** gemapt worden
-- `Mark` is een `enum`
-- JPA weet niet hoe dit opgeslagen moet worden
-
----
-
-### Opdracht
-
-1. Maak `Feedback` correct persistent
-2. Zorg dat:
-    - `Mark` **leesbaar** in de database staat
-    - de volgorde van marks behouden blijft
-    - er **geen extra entiteit** voor `Mark` ontstaat
+1. Maak Attempt persistent binnen `Feedback`.
+2. Zorg dat er **geen aparte tabel voor Attempt** komt, maar de velden wel in `feedback` staan.
 
 **Hint:**
 
-Je hebt hier een **converter** nodig.
+- Dit is een klassieke **Value Object**.
+- Zoek de juiste JPA-annotatie om een object **in te bedden** in een entity.
+
+**Reflectie:**
+
+- Waarom zou Attempt geen Entity zijn?
+- Welke annotatie gebruik je waarschijnlijk?
 
 ---
 
-### Verwachting
+## Stap 2 – Feedback als Entity
 
-- Je gebruikt `@Convert`
-- Je implementeert een `AttributeConverter`
-- In de database zie je **één kolom** voor marks
-
-Start de applicatie
-
-Inspecteer de tabel `feedback`
-
-Leg uit waarom `@ElementCollection` hier **niet** is gekozen
-
----
-
-## Stap 3 – Round & One-To-Many 🔁
-
-### Context
-
-Een `Round`:
-
-- heeft **één oplossing**
-- heeft **meerdere Feedback-pogingen**
-- beheert de levenscyclus van die pogingen
+**Context:**
 
 ```java
-@Entity
-publicclassRound {
-
-@OneToMany(cascade = CascadeType.ALL)
-private List<Feedback> attempts;
+public class Feedback {
+   private Attempt attempt;
+   private List<Mark> marks;
+   private Long id;
 }
 
 ```
 
-### Opdracht
+**Opdracht:**
 
-1. Map de relatie tussen `Round` en `Feedback`
+1. Maak Feedback correct persistent.
 2. Zorg dat:
-    - Feedback **niet kan bestaan zonder Round**
-    - verwijderen van Round ook Feedback verwijdert
-    - de database **geen join-tabel** gebruikt
-
- **Hint:**
-
-Denk na over **ownership** van de relatie.
-
----
-
-### Verwachting
-
-- Je gebruikt `@OneToMany`
-- Je kiest bewust voor `@JoinColumn`
-- Je begrijpt het verschil met `mappedBy`
-
-Start de applicatie
-
-Bekijk de tabellen
-
-Leg uit waar de foreign key staat en waarom
-
----
-
-## Stap 4 – LingoTrainer & Aggregates 
-
-### Context
-
-`LingoTrainer` is de **aggregate root**:
-
-- Beheert meerdere `Round`s
-- Bepaalt spelstatus
-- Is het **enige object** dat van buitenaf wordt opgeslagen
-
-```java
-@Entity
-publicclassLingoTrainer {
-
-@OneToMany(cascade = CascadeType.ALL)
-private List<Round> rounds;
-
-@Enumerated(EnumType.STRING)
-private GameStatus status;
-}
-
-```
-
----
-
-### Opdracht
-
-1. Map `LingoTrainer` als root entity
-2. Zorg dat:
-    - alle rounds automatisch mee worden opgeslagen
-    - de status **leesbaar** in de database staat
-    - de objectstructuur intact blijft bij laden
+    - `Mark` leesbaar in de database staat
+    - De volgorde van `marks` behouden blijft
+    - Er **geen extra entity voor Mark** ontstaat
 
 **Hint:**
 
-Denk aan *Aggregate Design* en *Cascade Rules*.
+- `Mark` is een enum
+- Een converter kan helpen
+
+**Reflectie:**
+
+- Waarom wil je geen aparte tabel voor `Mark`?
+- Welke annotatie gebruik je waarschijnlijk bij de converter?
 
 ---
 
-### Verwachting
+## Stap 3 – Round & One-To-Many
 
-- Je gebruikt `CascadeType.ALL` bewust
-- Je gebruikt `@Enumerated(EnumType.STRING)`
-- Je kunt één `LingoTrainer` opslaan en later **volledig reconstrueren**
+**Context:**
 
-Schrijf een simpele repository test
+```java
+public class Round {
+   private List<Feedback> attempts;
+}
 
-* Sla een game op
+```
 
-* Laad hem opnieuw
+**Opdracht:**
 
-* Controleer:
-- rounds
-- attempts
-- feedback
-- status
+1. Map de relatie tussen Round en Feedback
+2. Zorg dat:
+    - Feedback niet kan bestaan zonder Round
+    - Verwijderen van Round ook Feedback verwijdert
+    - De database **geen join-tabel** gebruikt
+
+**Hint:**
+
+- Denk aan **ownership van de relatie**.
+- Je hebt waarschijnlijk `cascade` en/of `orphanRemoval` nodig.
+
+**Reflectie:**
+
+- Waar staat de foreign key?
+- Waarom staat hij daar en niet ergens anders?
 
 ---
 
-## Reflectievragen (verplicht)
+## Stap 4 – LingoTrainer & Aggregates
 
-Beantwoord schriftelijk:
+**Context:**
 
-1. Waarom is `Attempt` **geen Entity**?
-2. Wat zou er misgaan zonder `CascadeType.ALL`?
-3. Waarom is `EnumType.STRING` beter dan `ORDINAL`?
-4. Welke klasse is de **aggregate root** en waarom?
+```java
+public class LingoTrainer {
+   private List<Round> rounds;
+   private GameStatus status;
+}
+
+```
+
+**Opdracht:**
+
+1. Map LingoTrainer als **root entity**
+2. Zorg dat:
+    - Alle rounds automatisch mee worden opgeslagen
+    - De status leesbaar in de database staat
+    - De objectstructuur intact blijft bij laden
+
+**Hint:**
+
+- Denk aan **Aggregate Design** en **cascade rules**.
+- Enum leesbaarheid = `@Enumerated(EnumType.STRING)`
+
+**Test:**
+
+- Schrijf een simpele repository test om te controleren dat alles correct wordt opgeslagen en geladen.
+
+**Reflectievragen (laat een paar open):**
+
+1. Waarom is Attempt geen Entity?
+2. Wat zou er misgaan zonder cascading?
+3. Welke klasse is de aggregate root en waarom?
+4. Welke klasse is de aggregate root en waarom?
