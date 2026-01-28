@@ -124,8 +124,6 @@ Het document laat zien dat het team feedback kan ontvangen, beoordelen en verwer
 
 ---
 
-
-
 ### Portfolio Item - Peerfeedback: Lingo Refinement
 
 #### Vorm:
