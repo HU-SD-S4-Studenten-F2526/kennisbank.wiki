@@ -1,3 +1,9 @@
+# TLDR: dit moet je inleveren
+- opdracht 1 onder branch `[jouw-naam]-gherkin`: 
+-- `/docs/requirements.md` met daarin alle functionele eisen 
+-- `src/test/resources/features/trainer.feature` met 2 requirements met goede dekking uitgewerkt
+- opdracht 2: branch `[jouw-naam]-domein`Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md` met toelichting
+
 # Introductieweek – Lingo 🎯
 
 Gedurende **heel Semester 4** gebruiken we **Lingo** als voorbeeld- en oefen-codebase.  
