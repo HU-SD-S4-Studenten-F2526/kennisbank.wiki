@@ -254,7 +254,7 @@ Houd dit beknopt en concreet. Het gaat niet om een uitgebreid reflectieverslag, 
 
 Dit is een cruciale stap.
 
-1. Bekijk de leeruitkomsten via **Leeruitkomsten-en-Rubriek**
+1. Bekijk de leeruitkomsten via **[Leeruitkomsten-en-Rubriek](Leeruitkomsten-en-Rubriek)**
 
 2. Bepaal:
    
