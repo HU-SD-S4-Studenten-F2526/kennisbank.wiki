@@ -116,8 +116,6 @@ Je gaat **niet door** naar een volgende klasse zolang:
 
 - je niet begrijpt waarom de tests slagen
 
-
-
 ## Stap 1 – Feedback
 
 In de klasse `Feedback` ontbreekt de implementatie van:
@@ -139,6 +137,18 @@ De spelregels van Lingo vind je hier:
 
 ---
 
+## Idee achter TTD
+
+Heel beknopt: Het idee achter TTD is om eerst een (falende) test te schrijven, en vervolgens pas de implementatie. In de praktijk blijkt vaak dat testen een nagedachte is en daarmee ook vergeten wordt. Door eerst je test te schrijven ga je ook beter nadenken over de testbaarheid van je oplossing. Binnen TTD ga je als volgt te werk:
+
+- Bepaal het volgende kleine stukje functionaliteit / deelprobleem
+
+- Schrijf een falende test die dit stukje test
+
+- Schrijf een implementatie die de test (en alle testen tot dan toe) groen krijgt
+
+- Herhaal totdat de functionaliteit naar behoren werkt
+
 ## Werkwijze – Test Driven (stap voor stap)
 
 Voor de eerste **twee tests** volg je **exact** deze stappen.
@@ -156,8 +166,6 @@ Voor de eerste **twee tests** volg je **exact** deze stappen.
 #### Stap 2: Schrijf de test (deze faalt nog)
 
 Maak een nieuwe testklasse `FeedbackTest`.
-
-
 
 ```java
 @Test
@@ -269,3 +277,77 @@ Pas **daarna** ga je verder met:
 - `Round`
 
 - `Game`
+
+## Opdracht 3 - Controllers
+
+In deze opdracht leer je:
+
+- REST toepassen
+
+- Testen van je controller
+
+De applicatie moet nog via HTTP te benaderen zijn. De LingoController bestaat al, maar ontbreekt nog van annotaties waardoor deze nog niet via HTTP te benaderen is.
+
+### Stap 1: Begin met controller
+
+Zorg er voor dat de lingo-controller luistert naar het pad '/lingo'. Zet de correcte annotaties waar ze horen
+
+### Stap 2: Begin met een operatie
+
+We beginnen met een relatief eenvoudige operatie: findAllGames.
+
+### Stap 3: TTD, hoe ga je het testen?
+
+Hoe ga je zometeen valideren dat je implementatie werkt? Hoe wil je blijven valideren dat het werkt? Er zijn een aantal alternatieven om over na te denken:
+
+- Browsen naar de endpoint en valideren dat je alle games ziet
+  
+  - Eenvoudig
+  
+  - Niet handig om te blijven valideren
+  
+  - Gaat niet werken zodra je niet meer met GETS werkt
+
+- [Bruno](https://www.usebruno.com/)
+
+- [HTTP client](https://www.jetbrains.com/help/idea/http-client-in-product-code-editor.html)
+
+Schrijf alvast een test die faalt, begin met een makkelijke case (findAllGames), namelijk de operatie gaat goed. Denk in specifiek goed na over:
+
+- Het pad
+
+- Body/request-params
+
+- Http-method
+
+- Statuscode
+
+Voldoen deze aan REST?
+
+### Stap 4: Implementeer
+
+Implementeer:
+
+- Pad / resource
+
+- Annotaties
+
+- Parameters
+
+- HTTP-method
+
+- Roep de correcte methode in het domein aan
+
+- Statuscode / return
+
+### Stap 5: Test
+
+Voer de test uit, corrigeer waar nodig
+
+
+
+Herhaal stap 2 t/m 5 totdat de implementatie klaar is. Schrijf zo bijvoorbeeld eerst de test voor afwijkende situaties als:
+
+- Wat als ik ID's opgeef die niet bestaan?
+
+- Wat als ik foutieve bodies/params meegeef? 
