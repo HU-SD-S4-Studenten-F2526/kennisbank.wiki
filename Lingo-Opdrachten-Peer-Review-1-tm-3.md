@@ -52,10 +52,10 @@ Na iedere ronde bespreken we klassikaal één of meerdere uitwerkingen.
 
 Gebruik hierbij de volgende bronnen:
 
-- **Kwaliteitscriteria:**  
+- :heavy_check_mark:**Kwaliteitscriteria:**  
   https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Criteria#gherkin
 
-- **Achtergrond & voorbeelden:**  
+- :books:**Achtergrond & voorbeelden:**  
   https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Specificaties-opstellen
 
 ---
@@ -138,11 +138,11 @@ Een korte, duidelijke onderbouwing is voldoende.
 
 Gebruik hierbij:
 
-- **Kwaliteitscriteria:**  
-  https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Criteria#domein
+- :heavy_check_mark:**Kwaliteitscriteria:**  
+  [Criteria#domein](Criteria#domein)
 
-- **Achtergrond & verdieping:**  
-  https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Rijk-Domeinmodel
+- :books:**Achtergrond & verdieping:**  
+  [Rijk-Domeinmodel](Rijk-Domeinmodel)
 
 ---
 
@@ -187,3 +187,105 @@ Gebruik opnieuw **kwalitatieve feedback**:
 - Leg vast:
   
   - **waarom** deze uitwerking het best voldoet aan de kwaliteitscriteria
+
+---
+
+## :ledger: Portfolio items bijwerken na peerfeedback
+
+*(introductieweek – requirements & intro­ductieweek – domein)*
+
+Jullie hebben elkaar feedback gegeven en zijn samen tot een **betere oplossing** gekomen.  
+Het huiswerk is om **beide portfolio items bij te werken** op basis van die feedback.
+
+Je werkt dus:
+
+- **introductieweek – requirements**
+
+- **introductieweek – domein**
+
+bij.
+
+---
+
+### Stap 1 – Werk het vrije tekstveld bij
+
+1. Open het portfolio item in **Portflow**
+
+2. Ga naar het **vrije tekstveld**
+
+3. Werk de tekst bij door:
+   
+   - te verwijzen naar de **feedback die je hebt gekregen**;
+   
+   - concreet te benoemen *wat* die feedback was en *waar* deze te vinden is  
+     (bijvoorbeeld een **link naar comments op GitHub / de PR**).
+
+Denk hierbij aan:
+
+- opmerkingen van medestudenten;
+
+- suggesties voor verbetering;
+
+- keuzes die zijn besproken tijdens de review.
+
+> Tip: laat zien dat je feedback **hebt begrepen en gebruikt**, niet alleen dat je die hebt ontvangen.
+
+---
+
+### Stap 2 – Voeg Bewijsfeedback toe
+
+Nu ga je ook het onderdeel **Bewijsfeedback** invullen.
+
+1. Open het onderdeel **Bewijsfeedback**
+
+2. Voeg een **korte reflectie** toe waarin je beschrijft:
+   
+   - wat je hebt geleerd van je **eerste poging**;
+   
+   - wat je hebt geleerd van de **feedback**;
+   
+   - wat je eventueel hebt aangepast in een **herziene versie**.
+
+Houd dit beknopt en concreet. Het gaat niet om een uitgebreid reflectieverslag, maar om **inzicht in je leerproces**.
+
+---
+
+### Stap 3 – Koppel de bewijsfeedback aan leerdoelen :dart:
+
+Dit is een cruciale stap.
+
+1. Bekijk de leeruitkomsten via **[Leeruitkomsten-en-Rubriek](Leeruitkomsten-en-Rubriek)**
+
+2. Bepaal:
+   
+   - **welke leerdoelen** terugkomen in jouw reflectie;
+   
+   - waar jouw leerproces iets zegt over je ontwikkeling op die leerdoelen.
+
+3. **Koppel de bewijsfeedback expliciet aan de juiste leerdoelen**
+
+Stel jezelf hierbij steeds de vraag:
+
+> *“Wat laat mijn reflectie zien over mijn ontwikkeling op deze leerdoelen?”*
+
+---
+
+### Richtlijn voor goede bewijsfeedback
+
+Goede bewijsfeedback:
+
+- benoemt **wat je hebt geleerd**;
+
+- laat zien dat feedback is **vertaald naar actie**;
+
+- maakt expliciet **hoe dit bijdraagt aan de leerdoelen**.
+
+Het doel is dat een docent kan zien:
+
+- wat je startpunt was;
+
+- welke feedback je kreeg;
+
+- hoe je daarvan hebt geleerd;
+
+- en waarom dit relevant is voor de gekoppelde leerdoelen.

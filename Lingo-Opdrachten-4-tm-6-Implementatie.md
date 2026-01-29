@@ -56,7 +56,7 @@ Maak een branch vanaf `main` met de naam:
 <jouw-naam>-lingo-opdracht
 ```
 
-## 🔍 Gaten in de codebase
+## Gaten in de codebase
 
 In **alle opdrachten** geldt:
 
@@ -131,7 +131,7 @@ Je gaat deze methode **test-driven** implementeren.
 
 De spelregels van Lingo vind je hier:
 
-👉[https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Lingo](Lingo)
+[https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Lingo](Lingo)
 
 ---
 
@@ -186,8 +186,8 @@ void generateMarks_allCorrect_whenAttemptMatchesSolution() {
 }
 ```
 
-👉 Run de test  
-👉 De test **faalt** (dat is goed!)
+Run de test  
+De test **faalt** (dat is goed!)
 
 ---
 
@@ -203,8 +203,8 @@ Implementeer **net genoeg** code om deze test te laten slagen.
 
 - Maak de oplossing zo klein mogelijk
 
-👉 Run de test opnieuw  
-👉 De test is **groen**
+Run de test opnieuw  
+De test is **groen**
 
 ---
 
@@ -240,8 +240,8 @@ void generateMarks_marksPresentAndAbsentCorrectly() {
 }
 ```
 
-👉 Run de test  
-👉 De test **faalt**
+Run de test  
+De test **faalt**
 
 ---
 
@@ -253,8 +253,8 @@ void generateMarks_marksPresentAndAbsentCorrectly() {
 
 - Houd de code leesbaar
 
-👉 Run alle tests  
-👉 Alles is **groen**
+Run alle tests  
+Alles is **groen**
 
 ---
 
@@ -276,7 +276,182 @@ Pas **daarna** ga je verder met:
 
 - `Round`
 
-- `Game`
+- `Game`# 
+
+Opdracht 2 - JPA & relationele persistentie
+
+### Doel
+
+In deze opdracht leer je:
+
+- hoe domeinobjecten worden opgeslagen met **JPA**
+- hoe **relaties** (@OneToMany, @Embedded, @Enumerated) werken
+- hoe je database-structuur **afleidt uit je domein**
+- waarom bepaalde annotaties **nodig** zijn (en andere niet)
+
+Je werkt **stap voor stap**, net als bij TDD:
+
+>  Elke stap moet werken voordat je doorgaat
+> 
+> 
+>  *Je moet kunnen uitleggen waarom de mapping correct is*
+> 
+
+---
+
+## 🔽 Volgorde van werken (belangrijk)
+
+Je werkt in **exact deze volgorde**:
+
+1. Attempt (value object)
+2. Feedback
+3. Round
+4. LingoTrainer
+
+Je gaat **niet door** naar een volgende klasse zolang:
+
+- de applicatie niet start met JPA
+- de database tabellen niet correct worden aangemaakt
+- je niet begrijpt hoe de mapping eruitziet
+
+---
+
+## Randvoorwaarden
+
+- Gebruik **Hibernate + JPA**
+- Gebruik een **in-memory database** (H2)
+- Zet spring.jpa.hibernate.ddl-auto=create-drop
+- Zet SQL logging aan (show-sql=true)
+
+## Stap 1 – Attempt als Value Object
+
+**Context:**
+
+`Attempt` is een record:
+
+```java
+public record Attempt(String attempt, boolean isValid) {
+
+}
+
+```
+
+**Opdracht:**
+
+1. Maak Attempt persistent binnen `Feedback`.
+2. Zorg dat er **geen aparte tabel voor Attempt** komt, maar de velden wel in `feedback` staan.
+
+**Hint:**
+
+- Dit is een klassieke **Value Object**.
+- Zoek de juiste JPA-annotatie om een object **in te bedden** in een entity.
+
+**Reflectie:**
+
+- Waarom zou Attempt geen Entity zijn?
+- Welke annotatie gebruik je waarschijnlijk?
+
+---
+
+## Stap 2 – Feedback als Entity
+
+**Context:**
+
+```java
+public class Feedback {
+   private Attempt attempt;
+   private List<Mark> marks;
+   private Long id;
+}
+
+```
+
+**Opdracht:**
+
+1. Maak Feedback correct persistent.
+2. Zorg dat:
+    - `Mark` leesbaar in de database staat
+    - De volgorde van `marks` behouden blijft
+    - Er **geen extra entity voor Mark** ontstaat
+
+**Hint:**
+
+- `Mark` is een enum
+- Een converter kan helpen
+
+**Reflectie:**
+
+- Waarom wil je geen aparte tabel voor `Mark`?
+- Welke annotatie gebruik je waarschijnlijk bij de converter?
+
+---
+
+## Stap 3 – Round & One-To-Many
+
+**Context:**
+
+```java
+public class Round {
+   private List<Feedback> attempts;
+}
+
+```
+
+**Opdracht:**
+
+1. Map de relatie tussen Round en Feedback
+2. Zorg dat:
+    - Feedback niet kan bestaan zonder Round
+    - Verwijderen van Round ook Feedback verwijdert
+    - De database **geen join-tabel** gebruikt
+
+**Hint:**
+
+- Denk aan **ownership van de relatie**.
+- Je hebt waarschijnlijk `cascade` en/of `orphanRemoval` nodig.
+
+**Reflectie:**
+
+- Waar staat de foreign key?
+- Waarom staat hij daar en niet ergens anders?
+
+---
+
+## Stap 4 – LingoTrainer & Aggregates
+
+**Context:**
+
+```java
+public class LingoTrainer {
+   private List<Round> rounds;
+   private GameStatus status;
+}
+
+```
+
+**Opdracht:**
+
+1. Map LingoTrainer als **root entity**
+2. Zorg dat:
+    - Alle rounds automatisch mee worden opgeslagen
+    - De status leesbaar in de database staat
+    - De objectstructuur intact blijft bij laden
+
+**Hint:**
+
+- Denk aan **Aggregate Design** en **cascade rules**.
+- Enum leesbaarheid = `@Enumerated(EnumType.STRING)`
+
+**Test:**
+
+- Schrijf een simpele repository test om te controleren dat alles correct wordt opgeslagen en geladen.
+
+**Reflectievragen (laat een paar open):**
+
+1. Waarom is Attempt geen Entity?
+2. Wat zou er misgaan zonder cascading?
+3. Welke klasse is de aggregate root en waarom?
+4. Welke klasse is de aggregate root en waarom?
 
 ## Opdracht 3 - Controllers
 
@@ -351,3 +526,5 @@ Herhaal stap 2 t/m 5 totdat de implementatie klaar is. Schrijf zo bijvoorbeeld e
 - Wat als ik ID's opgeef die niet bestaan?
 
 - Wat als ik foutieve bodies/params meegeef? 
+
+

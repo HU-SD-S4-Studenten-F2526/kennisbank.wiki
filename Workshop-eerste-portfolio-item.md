@@ -14,7 +14,7 @@ Na deze workshop kan de student:
 ## Context
 
 Binnen S4 gebruiken we **Portflow** om voortgang, bewijs en reflectie vast te leggen.  
-Het **teamcontract** hoort bij de activiteit **Teambuilding** en wordt gedurende het vak onderhouden en aangescherpt.
+Het **teamcontract** hoort bij de activiteit **Team- en zelfontwikkeling** en wordt gedurende het vak onderhouden en aangescherpt.
 
 ---
 
@@ -67,7 +67,7 @@ Een collectie heeft **twee weergaves**:
 
 - Wij werken **niet met losse bewijzen**, maar met **activiteiten**
 - Iedere sprint werk je **alle activiteiten minimaal één keer bij**
-- **Uitzondering:** *Teambuilding*
+- **Uitzondering:** *Team- zelf ontwikkeling*
 
 ### Belangrijk onderscheid
 
@@ -84,7 +84,7 @@ Een collectie heeft **twee weergaves**:
 
 1. Ga naar de **activiteiten-weergave**
 
-2. Zoek de activiteit **Teambuilding**
+2. Zoek de activiteit **Team- en zelfontwikkeling**
 
 3. Klik op **Voeg bewijs toe**
 
@@ -118,14 +118,22 @@ De tekst bij het bewijs:
 
 ## Deel 7 – Bewijsfeedback koppelen
 
-### Regels voor bewijsfeedback
+Bekijk de leeruikomsten hier: [Leeruitkomsten-en-Rubriek](Leeruitkomsten-en-Rubriek)
 
-- Koppel bewijsfeedback **altijd aan de juiste leeruitkomsten (doelen)**
-- Ongekoppelde en foutief gekoppelde feedback telt niet mee.
+Bepaal onder welke leeruitkomst(en) het portfolio item valt.
+
+<br>
+
+Klik nu op de drie puntjes rechte en koppel de juiste leeruitkomsten.
 
 ![portflow_bewijsfeedback.png](portflow_bewijsfeedback.png)
 
 ![portflow_bewijsfeedback_doelen.png](portflow_bewijsfeedback_doelen.png)
+
+#### Regels voor bewijsfeedback
+
+- Koppel bewijsfeedback **altijd aan de juiste leeruitkomsten (doelen)**
+- Ongekoppelde en foutief gekoppelde feedback telt niet mee.
 
 ---
 
@@ -147,11 +155,11 @@ De tekst bij het bewijs:
 
 ![portflow_feedbackdocent_zelf_opschrijven.png](portflow_feedbackdocent_zelf_opschrijven.png)
 
-## Deel 9 - Bepalen waar je staat adhv de eeruitkomstenview
+## Deel 9 - Bepalen waar je staat adhv de leeruitkomstenview
 
-- Klik op de leeruitkomst die je hebt gekoppeld aan de bewijsfeedback
-  
-  ![portflow_bewijsfeedback_klik_leeruitkomst.png](C:\Users\annet.boog\WebstormProjects\semester4\kennisbank.wiki\portflow_bewijsfeedback_klik_leeruitkomst.png)
+
+
+![portflow_bewijsfeedback_klik_leeruitkomst.png](portflow_bewijsfeedback_klik_leeruitkomst.png)
 
 - De Leeruikomst opent
 
@@ -168,7 +176,3 @@ De tekst bij het bewijs:
 - [ ] Teamcontract toegevoegd bij **Teambuilding**
 - [ ] Bewijsfeedback geschreven
 - [ ] Bewijsfeedback gekoppeld aan leeruitkomsten
-
----
-
-## Tip voor later
