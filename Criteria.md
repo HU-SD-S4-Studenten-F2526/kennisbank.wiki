@@ -33,8 +33,6 @@ Criteria vormen punten van feedback waarnaar gekeken wordt door (peer)assessors.
   - Feedback-overzicht laat een pad van groei zien
   - Feedback-overzicht bevat geen irrelevante data / one liners
 
-
-
 Teamcontract
 
 - De afspraken zijn **concreet en duidelijk geformuleerd**
@@ -67,8 +65,6 @@ Teamcontract
 - Is volledig (laat optionele waarden wel zien)
 - Gebruikt correcte datatypen
 - Gebruikt realistische waarden
-
-
 
 ## UML
 

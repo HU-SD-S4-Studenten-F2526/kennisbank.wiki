@@ -250,9 +250,115 @@ Story
 
 - De werksheet **Scrum Master – Begeleiden peerfeedbacksessie**
 
+- [De scrum guide over de scrum master](De scrum guide over de scrum master)
+
 - De gekozen Pull Request of commits in de Lingo-repository
 
 - Notities uit het teamoverleg (bijv. kwaliteitscriteria of afwegingen)
+
+---
+
+### Portfolio item – Lingo opdracht 5 & 6 - Beste implementatie kiezen
+
+#### Vorm:
+
+Teamactiviteit met individuele portfolioverantwoording.  
+Onderbouw met bewijs, zoals: link(s) naar PR’s, commit(s), screenshots van database-tabellen / SQL logging, testresultaten, en/of `.http`/Bruno requests.
+
+#### Wie:
+
+Het hele team voert de sessie uit.  
+De **Scrum Master** faciliteert het overleg **zelfstandig** (zonder cues/werksheet van de docent).
+
+#### Wat doe je:
+
+Je team houdt opnieuw een “beste implementatie kiezen”-sessie, maar nu voor:
+
+- **Opdracht 5: JPA & relationele persistentie**
+
+- **Opdracht 6: Controllers**
+
+Je:
+
+- vergelijkt meerdere individuele uitwerkingen;
+
+- stelt samen **kwaliteitscriteria** op (of hergebruikt en verbetert criteria uit les 3);
+
+- bespreekt verschillen in aanpak, keuzes en trade-offs;
+
+- kiest per opdracht (of per deelstap) de beste implementatie óf combineert onderdelen tot één teamoplossing;
+
+- bepaalt hoe je blijft valideren dat het werkt (tests, runnen van app, databasecontrole, HTTP-tests).
+
+De **Scrum Master**:
+
+- bewaakt structuur en tijd;
+
+- zorgt dat iedereen aan bod komt;
+
+- houdt het gesprek bij **criteria en bewijs** (niet “wie heeft gelijk”);
+
+- zorgt dat er een duidelijke conclusie en vervolgactie uitkomt.
+
+#### Wat is het resultaat:
+
+- Een onderbouwde teamkeuze voor de beste implementatie(s) van:
+  
+  - de JPA-mapping (Attempt/Feedback/Round/LingoTrainer, inclusief annotaties en cascade/ownership-keuzes);
+  
+  - de controller-aanpak (routing, annotaties, statuscodes, tests/validatie).
+
+- Eén concrete vervolgstap, zoals:
+  
+  - een PR met de gekozen/gebundelde oplossing;
+  
+  - een plan wie wat integreert en hoe jullie dat blijven testen/valideren.
+
+
+
+Beschrijf in je portfolio (kort maar concreet):
+
+- **Kwaliteitscriteria** die jullie gebruikten (bijv. correctheid mapping, leesbaarheid in DB, geen onnodige tabellen, cascade/orphanRemoval correct, REST-conform, testbaarheid, duidelijke statuscodes).
+
+- **Bewijs dat jullie keuze klopt**, bijvoorbeeld:
+  
+  - bij JPA: tabellen/kolommen kloppen, enums leesbaar, geen join-table waar je die niet wil, objectgraf laadt goed;
+  
+  - bij Controllers: endpoint werkt, pad/method/statuscode klopt, tests (of `.http`/Bruno) dekken happy + edge cases.
+
+- **Jouw bijdrage** (wat heb jij ingebracht: analyse, argumenten, verbeteringen, integratie, tests, debugging).
+
+- **Wat je geleerd hebt** over:
+  
+  - JPA mapping keuzes (embedded/value object, one-to-many ownership, cascade, enumerated/converter);
+  
+  - REST/controller ontwerp en valideren via tests.
+
+Aanvullend voor de **Scrum Master** (mag in hetzelfde item):
+
+- Neem een korte reflectie op over het zelfstandig faciliteren, bijvoorbeeld met 2–4 vragen:
+  
+  - Hoe zorgde ik dat criteria leidend bleven?
+  
+  - Waar liep het gesprek vast en hoe heb ik dat losgetrokken?
+  
+  - Welke afspraak hebben we gemaakt om tot een beslissing te komen?
+  
+  - Wat neem ik mee naar de volgende sessie?
+
+#### Portfolio activiteit:
+
+Story
+
+#### Inspiratie:
+
+- Opdrachtomschrijving **[JPA & relationele persistentie**](Lingo-Opdrachten-4-tm-6-Implementatie#opdracht-2---jpa--relationele-persistentie-sheep) (Attempt/Feedback/Round/LingoTrainer volgorde + reflectievragen).
+
+- Opdrachtomschrijving [**Controllers**](Lingo-Opdrachten-4-tm-6-Implementatie#opdracht-3---controllers-horse) (REST, endpoints, statuscodes, testen via Bruno/.http).
+
+- Jullie PR’s/commits + testoutput + database/SQL logging.
+
+- Kennisbankpagina’s: **JPA-en-Hibernate** en **HTTP & Rest**.
 
 ---
 

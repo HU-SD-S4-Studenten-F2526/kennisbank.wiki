@@ -300,8 +300,6 @@ Je werkt **stap voor stap**, net als bij TDD:
 > 
 >  *Je moet kunnen uitleggen waarom de mapping correct is*
 
-
-
 Je kunt hier je kennis ophalen: [JPA-en-Hibernate](JPA-en-Hibernate).
 
 ---
@@ -455,8 +453,6 @@ public class LingoTrainer {
 
 ---
 
-
-
 ## Opdracht 3 - Controllers :horse:
 
 In deze opdracht pas je S3 voorkennis toe over:
@@ -465,13 +461,9 @@ In deze opdracht pas je S3 voorkennis toe over:
 
 - Testen van je controller
 
-
-
 Mocht deze kennis weggezakt zijn dan kun je dat ophalen op deze kennisbank:
 
 :books: [HTTP & Rest](HTTP-&-Rest)
-
-
 
 De applicatie moet nog via HTTP te benaderen zijn. De LingoController bestaat al, maar er ontbreken annotaties waardoor deze nog niet via HTTP te benaderen is.
 
@@ -536,7 +528,3 @@ Herhaal stap 2 t/m 5 totdat de implementatie klaar is. Schrijf zo bijvoorbeeld e
 - Wat als ik ID's opgeef die niet bestaan?
 
 - Wat als ik foutieve bodies/params meegeef? 
-
-
-
-

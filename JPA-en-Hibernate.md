@@ -109,7 +109,6 @@ public class Game {
     @OneToMany
     private List<Round> rounds = new ArrayList<>();
 }
-
 ```
 
 ### Many-to-Many
@@ -121,7 +120,6 @@ public class Transfer {
     @ManyToMany
     private List<Category> categories;
 }
-
 ```
 
 Let op:
@@ -140,7 +138,6 @@ In plaats van zelf databasecode te schrijven, werken we met **repositories**.
 public interface ChipsRepository
         extends JpaRepository<Chips, Long> {
 }
-
 ```
 
 Spring genereert automatisch methodes zoals:
@@ -164,7 +161,6 @@ Voor **nieuwe entities** gebruik je altijd `save()`.
 ```java
 Chips chips = new Chips(100);
 chipsRepository.save(chips);
-
 ```
 
 Wat hier gebeurt:
@@ -194,7 +190,6 @@ Dit heet **dirty checking**.
 ```java
 Chips chips = chipsRepository.findById(id)
         .orElseThrow();
-
 ```
 
 - Dit object wordt nu door JPA **gevolgd**
@@ -223,7 +218,6 @@ public void deposit(Long id, Long amount) {
     Chips chips = chipsRepository.findById(id).orElseThrow();
     chips.deposit(amount);
 }
-
 ```
 
 Bij het einde van de transactie:
@@ -379,7 +373,6 @@ public class MarksConverter
                 .toList();
     }
 }
-
 ```
 
 Wat hier gebeurt:
@@ -409,7 +402,6 @@ public class Feedback {
 
     protected Feedback() {}
 }
-
 ```
 
 ➡️ Resultaat:
