@@ -117,14 +117,13 @@ Het document laat zien dat het team feedback kan ontvangen, beoordelen en verwer
 #### Inspiratie
 
 - [Theorie: Teamcontract ](Teamcontract)
-- Agile team working agreements  
 - Peer feedback tijdens de les  
-- Lesmateriaal S4 over samenwerking en retrospectives  
 - Eigen ervaringen en eerdere teamprojecten  
+- 
 
 ---
 
-### Portfolio Item - Peerfeedback: Lingo Refinement
+### Portfolio Item - Peerfeedback: Lingo Specificaties
 
 #### Vorm:
 
@@ -136,14 +135,14 @@ Studenten binnen het projectteam, waarbij iedere student een eigen individuele u
 
 #### Wat doe je:
 
-Binnen het team wordt peerfeedback gegeven en ontvangen op de uitwerkingen van Lingo opdracht 1 t/m 3.  
+Binnen het team wordt peerfeedback gegeven en ontvangen op de uitwerkingen van [Lingo opdracht 1 t/m 3](Lingo-Opdrachten-Peer-Review-1-tm-3).  
 De verschillende oplossingen worden vergeleken aan de hand van vastgestelde kwaliteitscriteria. Per ronde kiest het team de beste uitwerking en onderbouwt gezamenlijk waarom deze oplossing het sterkst is.  
 De opgehaalde feedback wordt besproken en gebruikt om de gekozen oplossing verder te verfijnen.
 
 #### Wat is het resultaat:
 
 Een gezamenlijk verbeterde Lingo-uitwerking waarin sterke elementen uit individuele oplossingen zijn samengebracht.  
-Daarnaast is er concrete feedback beschikbaar die wordt gebruikt om bijbehorende portfolio items (requirements en domein) aan te scherpen en beter te onderbouwen.
+Daarnaast is er concrete feedback beschikbaar die wordt gebruikt dit portfolio item (requirements en domein) aan te scherpen en beter te onderbouwen.
 
 #### Portfolio activiteit:
 
@@ -151,11 +150,113 @@ Story
 
 #### Inspiratie:
 
+- [Specificaties-opstellen](Specificaties-opstellen)
+
+- [Rijk-Domeinmodel](Rijk-Domeinmodel)
+
+- [Lingo-Opdrachten-1-tm-3-Specificaties](Lingo-Opdrachten-1-tm-3-Specificaties)
+
+- [Lingo-Opdrachten-Peer-Review-1-tm-3](Lingo-Opdrachten-Peer-Review-1-tm-3)
+
 - Peerfeedback en groepsdiscussies tijdens de les
 
 - Pull Requests en reviewcomments op GitHub
 
 - Gehanteerde kwaliteitscriteria en leeruitkomsten
+
+---
+
+### Portfolio item – Beste implementatie kiezen (Scrum & Kwaliteit)
+
+#### Vorm:
+
+Teamactiviteit met individuele verantwoording in het portfolio.  
+Onderbouwd met concrete voorbeelden (bijv. link naar Pull Request, commit(s), codefragmenten of notities uit het overleg).
+
+#### Wie:
+
+Het hele team neemt deel aan deze activiteit.  
+De **Scrum Master** heeft hierin een aanvullende, faciliterende rol.
+
+#### Wat doe je:
+
+Als team vergelijk je meerdere uitwerkingen van **opdracht 4** en bepaal je gezamenlijk welke implementatie (of combinatie van implementaties) het beste aansluit bij jullie kwaliteitscriteria.
+
+Je:
+
+- bespreekt expliciet wat jullie verstaan onder **goede unit tests** en **begrijpelijke, onderhoudbare code**;
+
+- vergelijkt de verschillende oplossingen aan de hand van deze criteria;
+
+- maakt samen een onderbouwde keuze voor de beste implementatie.
+
+De **Scrum Master**:
+
+- begeleidt het gesprek en bewaakt het proces;
+
+- stuurt op het gebruik van kwaliteitscriteria (niet op inhoudelijke oplossingen);
+
+- zorgt dat iedereen wordt gehoord en dat het team tot een gezamenlijke keuze komt.
+
+### Wat is het resultaat:
+
+- Een **gezamenlijk gekozen domeinimplementatie** die voldoet aan de door het team vastgestelde kwaliteitscriteria.
+
+- Een duidelijke onderbouwing *waarom* deze implementatie is gekozen.
+
+- Eén concrete vervolgactie, bijvoorbeeld:
+  
+  - het samenvoegen van elementen uit meerdere oplossingen;
+  
+  - het aanmaken of accepteren van één Pull Request met de gekozen implementatie.
+
+Voor de **Scrum Master**:
+
+- Inzicht in hoe het begeleiden van zo’n kwaliteitsgesprek bijdraagt aan betere teamkeuzes.
+
+- Bewustwording van de eigen rol als facilitator in plaats van inhoudelijk beslisser.
+
+In je portfolio beschrijf je:
+
+- **Welke kwaliteitscriteria** jullie als team hebben gebruikt voor goede tests en code.
+
+- **Hoe deze criteria zijn toegepast** bij het vergelijken van de oplossingen.
+
+- **Welke keuze is gemaakt** en waarom dit volgens jullie de beste implementatie is.
+
+- **Wat jouw bijdrage was** aan dit proces.
+
+Aanvullend voor de **Scrum Master**:
+
+- Reflecteer op je rol tijdens het begeleiden van het overleg.
+
+- Je kunt hierbij (een selectie van) de volgende reflectievragen opnemen:
+  
+  - Waar hielp het om expliciet terug te gaan naar kwaliteitscriteria?
+  
+  - Wanneer moest ik het gesprek bijsturen en waarom?
+  
+  - Wat deed deze aanpak met de samenwerking en besluitvorming in het team?
+  
+  - Wat zou ik een volgende keer anders doen als Scrum Master 
+
+#### Portfolio activiteit:
+
+Story
+
+#### Inspiratie:
+
+- [Lingo-Opdrachten-4-tm-6-Implementatie#opdracht-1--unit-testen--domein-](Lingo-Opdrachten-4-tm-6-Implementatie#opdracht-1--unit-testen--domein-)
+
+- De werksheet **Scrum Master – Begeleiden peerfeedbacksessie**
+
+- De gekozen Pull Request of commits in de Lingo-repository
+
+- Notities uit het teamoverleg (bijv. kwaliteitscriteria of afwegingen)
+
+---
+
+
 
 ## Visie/scope, Scrum Artefacts en Scrum Events
 

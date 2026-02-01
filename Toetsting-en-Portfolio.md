@@ -84,8 +84,6 @@ Tijdens het werken aan beroepsproducten doorloop je een vaste set aan activiteit
 - **Team- en zelfontwikkeling**  
   Activiteiten gericht op professioneel functioneren, zoals teamcontracten, coaching en reflectie op samenwerking.
 
-
-
 Hier vind je meer informatie over de activiteiten: [Activiteiten-en-Leeruikomsten](Activiteiten-en-Leeruikomsten)
 
 ### 2.1 Activiteiten vastleggen in je portfolio
@@ -243,8 +241,6 @@ OF:
 - gebruikers die je applicatie testen
 
 👉 **Beroepsproducten moeten voldoen aan kwaliteitscriteria.**
-
-
 
 Je vind de door ons opgestelde kwaliteitscriteria hier: [Criteria](Criteria)
 

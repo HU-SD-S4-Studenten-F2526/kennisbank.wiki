@@ -6,21 +6,23 @@ De code compileert, maar is **bewust onvolledig** gemaakt.
 In de codebase zitten **gaten**: methodes waarvan de implementatie ontbreekt.  
 Deze gaten ga je **stap voor stap** aanvullen.
 
-Dat doen we verdeeld over **drie opdrachten**:
+Dat doen we verdeeld over **drie opdrachten**.
+
+Bij het maken van de opdrachten heb je de [Lingo specificaties](Lingo) nodig.
 
 ---
 
 ## Overzicht van de opdrachten
 
-### Opdracht 1 – Unit testen & domein
+### :cow: Opdracht 1 – Unit testen & domein
 
 Je werkt aan de **domeinlaag** van het spel (zoals `Feedback`, `Round` en `Game`).
 
-- Je leert gedrag af te leiden uit spelregels
+- Je leidt gedrag af uit spelregels
 - Je schrijft **unit tests vóór de implementatie**
 - Je vult de gaten **test-driven**
 
-### Opdracht 2 – JPA
+### :sheep: Opdracht 2 – JPA
 
 Je breidt de codebase uit met **persistency**:
 
@@ -28,7 +30,7 @@ Je breidt de codebase uit met **persistency**:
 - Entities en repositories
 - Opslaan en ophalen van speldata
 
-### Opdracht 3 – Controllers
+### :horse: Opdracht 3 – Controllers
 
 Je ontsluit de applicatie via HTTP:
 
@@ -53,12 +55,26 @@ Later vergelijken jullie in het team de oplossingen en kiezen jullie gezamenlijk
 Maak een branch vanaf `main` met de naam:
 
 ```text
-<jouw-naam>-lingo-opdracht
+<jouw-naam>-lingo-opdracht-<nr>
 ```
 
-## Gaten in de codebase
+---
 
-In **alle opdrachten** geldt:
+## Opdracht 1 – Unit testen & domein :cow:
+
+### Doel
+
+In deze opdracht leer je:
+
+- domeingedrag af te leiden uit spelregels
+
+- unit tests te schrijven als **specificatie**
+
+- ontbrekende implementaties test-driven te vullen
+
+### Gaten in de codebase
+
+Voor deze opdracht geldt:
 
 - In meerdere klassen ontbreekt implementatie
 
@@ -68,9 +84,13 @@ In **alle opdrachten** geldt:
 
 Voorbeeld:
 
-`private static List<Mark> generateMarks(String solution, Attempt attempt) {    // TODO: implement generateMarks    return new ArrayList<>(); }`
+```java
+private static List<Mark> generateMarks(String solution, Attempt attempt) 
+    { // TODO: implement generateMarks return new ArrayList<>(); 
+}
+```
 
-### Alle TODO’s bekijken in IntelliJ
+#### Alle TODO’s bekijken in IntelliJ
 
 IntelliJ heeft een handige functie om **alle TODO’s in het project** te zien:
 
@@ -86,21 +106,7 @@ IntelliJ heeft een handige functie om **alle TODO’s in het project** te zien:
 
 Zo krijg je een overzicht van **alle plekken waar werk te doen is**.
 
----
-
-## Opdracht 1 – Unit testen & domein 🧪
-
-### Doel
-
-In deze opdracht leer je:
-
-- domeingedrag af te leiden uit spelregels
-
-- unit tests te schrijven als **specificatie**
-
-- ontbrekende implementaties test-driven te vullen
-
-## 🔽 Volgorde van werken (belangrijk)
+### 🔽 Volgorde van werken (belangrijk)
 
 Je werkt in deze volgorde:
 
@@ -116,7 +122,7 @@ Je gaat **niet door** naar een volgende klasse zolang:
 
 - je niet begrijpt waarom de tests slagen
 
-## Stap 1 – Feedback
+### Stap 1 – Feedback
 
 In de klasse `Feedback` ontbreekt de implementatie van:
 
@@ -135,9 +141,7 @@ De spelregels van Lingo vind je hier:
 
 ---
 
----
-
-## Idee achter TTD
+### Idee achter TTD
 
 Heel beknopt: Het idee achter TTD is om eerst een (falende) test te schrijven, en vervolgens pas de implementatie. In de praktijk blijkt vaak dat testen een nagedachte is en daarmee ook vergeten wordt. Door eerst je test te schrijven ga je ook beter nadenken over de testbaarheid van je oplossing. Binnen TTD ga je als volgt te werk:
 
@@ -149,7 +153,7 @@ Heel beknopt: Het idee achter TTD is om eerst een (falende) test te schrijven, e
 
 - Herhaal totdat de functionaliteit naar behoren werkt
 
-## Werkwijze – Test Driven (stap voor stap)
+### Werkwijze – Test Driven (stap voor stap)
 
 Voor de eerste **twee tests** volg je **exact** deze stappen.
 
@@ -258,7 +262,7 @@ Alles is **groen**
 
 ---
 
-## Wat doe je hierna?
+### Wat doe je hierna?
 
 Nu ga je **zelfstandig** verder met testen voor `Feedback`.
 
@@ -276,30 +280,33 @@ Pas **daarna** ga je verder met:
 
 - `Round`
 
-- `Game`# 
+- `Game` 
 
-Opdracht 2 - JPA & relationele persistentie
+--- 
+
+## Opdracht 2 - JPA & relationele persistentie :sheep:
 
 ### Doel
 
-In deze opdracht leer je:
+In deze opdracht pas je S3 kennis toe over:
 
 - hoe domeinobjecten worden opgeslagen met **JPA**
 - hoe **relaties** (@OneToMany, @Embedded, @Enumerated) werken
-- hoe je database-structuur **afleidt uit je domein**
 - waarom bepaalde annotaties **nodig** zijn (en andere niet)
 
 Je werkt **stap voor stap**, net als bij TDD:
 
 >  Elke stap moet werken voordat je doorgaat
 > 
-> 
 >  *Je moet kunnen uitleggen waarom de mapping correct is*
-> 
+
+
+
+Je kunt hier je kennis ophalen: [JPA-en-Hibernate](JPA-en-Hibernate).
 
 ---
 
-## 🔽 Volgorde van werken (belangrijk)
+### 🔽 Volgorde van werken (belangrijk)
 
 Je werkt in **exact deze volgorde**:
 
@@ -316,14 +323,16 @@ Je gaat **niet door** naar een volgende klasse zolang:
 
 ---
 
-## Randvoorwaarden
+### Randvoorwaarden
 
 - Gebruik **Hibernate + JPA**
-- Gebruik een **in-memory database** (H2)
+
+Optioneel:
+
 - Zet spring.jpa.hibernate.ddl-auto=create-drop
 - Zet SQL logging aan (show-sql=true)
 
-## Stap 1 – Attempt als Value Object
+### Stap 1 – Attempt als Value Object
 
 **Context:**
 
@@ -333,7 +342,6 @@ Je gaat **niet door** naar een volgende klasse zolang:
 public record Attempt(String attempt, boolean isValid) {
 
 }
-
 ```
 
 **Opdracht:**
@@ -353,7 +361,7 @@ public record Attempt(String attempt, boolean isValid) {
 
 ---
 
-## Stap 2 – Feedback als Entity
+### Stap 2 – Feedback als Entity
 
 **Context:**
 
@@ -363,16 +371,15 @@ public class Feedback {
    private List<Mark> marks;
    private Long id;
 }
-
 ```
 
 **Opdracht:**
 
 1. Maak Feedback correct persistent.
 2. Zorg dat:
-    - `Mark` leesbaar in de database staat
-    - De volgorde van `marks` behouden blijft
-    - Er **geen extra entity voor Mark** ontstaat
+   - `Mark` leesbaar in de database staat
+   - De volgorde van `marks` behouden blijft
+   - Er **geen extra entity voor Mark** ontstaat
 
 **Hint:**
 
@@ -386,7 +393,7 @@ public class Feedback {
 
 ---
 
-## Stap 3 – Round & One-To-Many
+### Stap 3 – Round & One-To-Many
 
 **Context:**
 
@@ -394,16 +401,15 @@ public class Feedback {
 public class Round {
    private List<Feedback> attempts;
 }
-
 ```
 
 **Opdracht:**
 
 1. Map de relatie tussen Round en Feedback
 2. Zorg dat:
-    - Feedback niet kan bestaan zonder Round
-    - Verwijderen van Round ook Feedback verwijdert
-    - De database **geen join-tabel** gebruikt
+   - Feedback niet kan bestaan zonder Round
+   - Verwijderen van Round ook Feedback verwijdert
+   - De database **geen join-tabel** gebruikt
 
 **Hint:**
 
@@ -417,7 +423,7 @@ public class Round {
 
 ---
 
-## Stap 4 – LingoTrainer & Aggregates
+### Stap 4 – LingoTrainer & Aggregates
 
 **Context:**
 
@@ -426,42 +432,48 @@ public class LingoTrainer {
    private List<Round> rounds;
    private GameStatus status;
 }
-
 ```
 
 **Opdracht:**
 
 1. Map LingoTrainer als **root entity**
 2. Zorg dat:
-    - Alle rounds automatisch mee worden opgeslagen
-    - De status leesbaar in de database staat
-    - De objectstructuur intact blijft bij laden
+   - Alle rounds automatisch mee worden opgeslagen
+   - De status leesbaar in de database staat
+   - De objectstructuur intact blijft bij laden
 
 **Hint:**
 
 - Denk aan **Aggregate Design** en **cascade rules**.
 - Enum leesbaarheid = `@Enumerated(EnumType.STRING)`
 
-**Test:**
-
-- Schrijf een simpele repository test om te controleren dat alles correct wordt opgeslagen en geladen.
-
 **Reflectievragen (laat een paar open):**
 
 1. Waarom is Attempt geen Entity?
 2. Wat zou er misgaan zonder cascading?
 3. Welke klasse is de aggregate root en waarom?
-4. Welke klasse is de aggregate root en waarom?
 
-## Opdracht 3 - Controllers
+---
 
-In deze opdracht leer je:
 
-- REST toepassen
+
+## Opdracht 3 - Controllers :horse:
+
+In deze opdracht pas je S3 voorkennis toe over:
+
+- REST 
 
 - Testen van je controller
 
-De applicatie moet nog via HTTP te benaderen zijn. De LingoController bestaat al, maar ontbreekt nog van annotaties waardoor deze nog niet via HTTP te benaderen is.
+
+
+Mocht deze kennis weggezakt zijn dan kun je dat ophalen op deze kennisbank:
+
+:books: [HTTP & Rest](HTTP-&-Rest)
+
+
+
+De applicatie moet nog via HTTP te benaderen zijn. De LingoController bestaat al, maar er ontbreken annotaties waardoor deze nog niet via HTTP te benaderen is.
 
 ### Stap 1: Begin met controller
 
@@ -519,12 +531,12 @@ Implementeer:
 
 Voer de test uit, corrigeer waar nodig
 
-
-
 Herhaal stap 2 t/m 5 totdat de implementatie klaar is. Schrijf zo bijvoorbeeld eerst de test voor afwijkende situaties als:
 
 - Wat als ik ID's opgeef die niet bestaan?
 
 - Wat als ik foutieve bodies/params meegeef? 
+
+
 
 

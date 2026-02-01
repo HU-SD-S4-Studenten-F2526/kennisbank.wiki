@@ -1,11 +1,11 @@
 # TLDR: dit moet je voorbereid hebben:
 
-- [ ] :white_check_mark:Opdracht 1&2 onder branch `[jouw-naam]-gherkin`:
+- [ ] Opdracht 1&2 onder branch `[jouw-naam]-gherkin`:
   - `/docs/requirements.md` met daarin alle functionele eisen
   - `src/test/resources/features/trainer.feature` met 2 requirements met goede dekking uitgewerkt
-- [ ] :white_check_mark:Opdracht 3: branch `[jouw-naam]-domein`Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md` met toelichting
-- [ ] :ledger:Portfolio item **introductieweek - requirements**
-- [ ] :ledger:Portfolio item **introductieweek - domein**
+- [ ] Opdracht 3: branch `[jouw-naam]-domein`Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md` met toelichting
+- [ ] Portfolio item **introductieweek - requirements**
+- [ ] Portfolio item **introductieweek - domein**
 
 # Introductieweek – Lingo 🎯
 
@@ -14,7 +14,7 @@ In de introductieweek checken we waar je staat ten opzichte van de in **Semester
 
 Je vindt de spelregels en technische specificaties hier:
 
-👉 **[[[Lingo Specificaties](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Lingo-Opdrachten-Specificaties/Lingo)](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Lingo-Opdrachten-Specificaties/Lingo)](Lingo)**
+👉 **[Lingo Specificaties](Lingo)**
 
 Weet je niet meer hoe Lingo precies werkt?  
 Bekijk dan deze aflevering:  

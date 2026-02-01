@@ -33,6 +33,20 @@ Criteria vormen punten van feedback waarnaar gekeken wordt door (peer)assessors.
   - Feedback-overzicht laat een pad van groei zien
   - Feedback-overzicht bevat geen irrelevante data / one liners
 
+
+
+Teamcontract
+
+- De afspraken zijn **concreet en duidelijk geformuleerd**
+- Je kunt vaststellen of iemand zich aan de afspraak houdt
+- De afspraken beschrijven **gedrag**, geen intenties of gevoelens
+- Het document is **bruikbaar bij conflicten of problemen**
+- Het contract is **gezamenlijk opgesteld**
+- Het contract wordt **regelmatig geëvalueerd en aangepast**
+- De afspraken passen bij dit vak, dit team en deze context
+
+---
+
 ## REST
 
 - URL beschrijft een resource
@@ -54,13 +68,7 @@ Criteria vormen punten van feedback waarnaar gekeken wordt door (peer)assessors.
 - Gebruikt correcte datatypen
 - Gebruikt realistische waarden
 
-### Feedback
 
-- Concreet waarneembaar
-- Wat de consequentie is
-- Benoemt aan welke criteria het niet voldoet en waarom, eventueel met verbetervoorstel
-- Gebasseerd op criteria
-- Benoem ook positieve punten
 
 ## UML
 
@@ -84,9 +92,75 @@ Voor specifieke UML-soorten, zie hieronder.
 - Hoeft niet volledig te zijn  
   - Afhankelijk van de context hoeven (private) methods/attributes niet per se weergegeven te worden
 
+---
+
 ### ORM
 
-- TODO: annotaties
+Entity-definitie
+
+- Elke entity is expliciet gemarkeerd met `@Entity`.
+
+- Elke entity heeft **exact één** veld met `@Id`.
+
+- ID-generatie (`@GeneratedValue`) is bewust gekozen en consistent toegepast.
+
+- Entities hebben een **lege (protected) constructor** voor JPA.
+
+- Velden die niet persistent zijn, zijn gemarkeerd met `@Transient`.
+
+Relaties & mapping
+
+- Relaties (`@OneToMany`, `@ManyToOne`, etc.) zijn **bewust gekozen**, niet “automatisch”.
+
+- `@JoinColumn` wordt expliciet gebruikt waar een foreign key logisch is.
+
+- Bidirectionele relaties worden **vermeden en alleen gebruikt als ze echt nodig zijn**.
+
+- `mappedBy` is correct toegepast bij bidirectionele relaties.
+
+- Cascades (`CascadeType.*`) zijn bewust gekozen en niet standaard `ALL` zonder reden.
+
+- Collecties zijn bij voorkeur `List` of `Set`, afhankelijk van semantiek (volgorde / uniciteit).
+
+Enums & value types
+
+- Value objects worden **niet onnodig als entity gemodelleerd**.
+
+- Enums worden opgeslagen met `@Enumerated(EnumType.STRING)`.
+
+- `EnumType.ORDINAL` wordt vermeden tenzij expliciet beargumenteerd.
+
+- Value objects zonder identiteit worden **niet** als entity gemodelleerd.
+
+- Voor complexe attributen is bewust gekozen tussen:
+  
+  - `@ElementCollection`
+  
+  - `AttributeConverter`
+  
+  - aparte entity
+
+Repositories
+
+- Repositories extenden `JpaRepository` en bevatten **geen businesslogica**.
+
+- Custom query-methodes zijn duidelijk benoemd en goed leesbaar.
+
+- Er wordt geen onnodige `save()` aangeroepen bij updates van bestaande entities.
+
+- Repositories worden alleen gebruikt voor **ophalen en opslaan**, niet voor proceslogica.
+
+Transacties
+
+- Wijzigingen aan entities gebeuren binnen een `@Transactional` context.
+
+- Er wordt vertrouwd op **dirty checking** in plaats van handmatige updates.
+
+- Transacties zijn logisch afgebakend (bij voorkeur op service-niveau).
+
+- Er is geen database-logica in controllers.
+
+---
 
 ### Domein
 
@@ -221,12 +295,4 @@ Onafhankelijkheid van infrastructuur
 - De decorator wordt ergens in de code gebruikt
 - De decorator heeft meerwaarde (zijn er redenen om de functionaliteiten los te koppelen / zijn er meerdere configuraties die gebruikt zijn? / etc?)
 
-## Teamcontract
-
-- De afspraken zijn **concreet en duidelijk geformuleerd**
-- Je kunt vaststellen of iemand zich aan de afspraak houdt
-- De afspraken beschrijven **gedrag**, geen intenties of gevoelens
-- Het document is **bruikbaar bij conflicten of problemen**
-- Het contract is **gezamenlijk opgesteld**
-- Het contract wordt **regelmatig geëvalueerd en aangepast**
-- De afspraken passen bij dit vak, dit team en deze context
+## 
