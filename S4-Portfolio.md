@@ -166,7 +166,7 @@ Story
 
 ---
 
-### Portfolio item – Beste implementatie kiezen (Scrum & Kwaliteit)
+### Portfolio item – Lingo opdracht 4 - Beste implementatie kiezen
 
 #### Vorm:
 
@@ -255,8 +255,6 @@ Story
 - Notities uit het teamoverleg (bijv. kwaliteitscriteria of afwegingen)
 
 ---
-
-
 
 ## Visie/scope, Scrum Artefacts en Scrum Events
 
