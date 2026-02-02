@@ -54,10 +54,10 @@ Het **teamcontract** hoort bij de activiteit **Team- en zelfontwikkeling** en wo
 
 Een collectie heeft **twee weergaves**:
 
-- Activiteiten-weergave
-- Overzichtsweergave
+- Bewijsweergave
+- Activiteiten
 
-👉 **Wij werken vanuit de activiteiten-weergave**
+👉 **Wij werken vanuit de activiteiten**
 
 ---
 
@@ -139,6 +139,26 @@ Klik nu op de drie puntjes rechte en koppel de juiste leeruitkomsten.
 
 ## Deel 8 -Manieren om feedback van de docent te krijgen
 
+#### Portfolio delen met docenten
+
+Om feedback te kunnen krijgen in Portflow, moet je docenten (en anderen waarvan je feedback wilt), toegang geven tot je portfolio.
+
+**Geef je docenten toegang via de volgende stappen:**
+
+- Ga in Portflow naar "Mijn portfolio"
+
+- Ga naar je S4 collectie.
+
+- Klik op "Deel"
+  
+  
+
+![Workshop-eerste-portfolio-item-portfolio-delen.png](Workshop-eerste-portfolio-item-portfolio-delen.png)
+
+- Voeg je docent toe
+
+
+
 #### Optie 1 – Schriftelijke feedback
 
 - Vraag feedback aan via Portflow
@@ -156,8 +176,6 @@ Klik nu op de drie puntjes rechte en koppel de juiste leeruitkomsten.
 ![portflow_feedbackdocent_zelf_opschrijven.png](portflow_feedbackdocent_zelf_opschrijven.png)
 
 ## Deel 9 - Bepalen waar je staat adhv de leeruitkomstenview
-
-
 
 ![portflow_bewijsfeedback_klik_leeruitkomst.png](portflow_bewijsfeedback_klik_leeruitkomst.png)
 

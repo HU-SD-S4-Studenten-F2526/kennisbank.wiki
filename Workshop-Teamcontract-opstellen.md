@@ -125,5 +125,3 @@ Het teamcontract is een **levend document**:
 
 Een goed teamcontract voorkomt gedoe  
 en maakt samenwerken een stuk leuker 😉
-
-
