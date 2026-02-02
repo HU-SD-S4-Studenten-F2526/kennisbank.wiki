@@ -150,7 +150,7 @@ Bekijk eerst:
 
 📁 Maak in je startproject:
 
-`src/test/resources/features/trainer.feature`
+`src/test/resources/features/lingo.feature`
 
 ✅ Check [de criteria op de kennisbank](Criteria#gherkin)
 
