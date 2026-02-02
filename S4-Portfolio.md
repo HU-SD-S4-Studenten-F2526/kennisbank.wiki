@@ -2,11 +2,12 @@
 
 ### Introductieweek
 
-| Portfolio item                                                                                 | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-| ---------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Het Teamcontract](S4-Portfolio#portfolio-item--teamcontract)                                  |     |     |     |     |     |     |     |     |
-| [Peerfeedback - Lingo refinement](S4-Portfolio#portfolio-item---peerfeedback-lingo-refinement) |     |     |     |     |     |     |     |     |
-| [Lingo implementatie]()                                                                        |     |     |     |     |     |     |     |     |
+| Portfolio item                                                                                                          | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| ----------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Het Teamcontract](#portfolio-item--teamcontract)                                                                       |     |     |     |     |     |     |     |     |
+| [Peerfeedback - Lingo specificaties](#portfolio-item---peerfeedback-lingo-specificaties)                                |     |     |     |     |     |     |     |     |
+| [Lingo opdracht 4 - Beste implementatie kiezen](#portfolio-item---peerfeedback-lingo-specificaties)                     |     |     |     |     |     |     |     |     |
+| [Lingo opdracht 5 en 6 - Beste implementatie kiezen](#portfolio-item--lingo-opdracht-5--6---beste-implementatie-kiezen) |     |     |     |     |     |     |     |     |
 
 ### Visie/scope, Scrum Artefacts en Scrum Events
 
@@ -313,8 +314,6 @@ De **Scrum Master**:
   - een PR met de gekozen/gebundelde oplossing;
   
   - een plan wie wat integreert en hoe jullie dat blijven testen/valideren.
-
-
 
 Beschrijf in je portfolio (kort maar concreet):
 
