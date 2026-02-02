@@ -204,7 +204,7 @@ Maak een **Pull Request** van branch `[jouw-naam]-gherkin`.
 
 #### Stap 4 – Leeruitkomsten controleren (onder *Bewijsdetails*)
 
-1. Bekijk de leeruitkomsten via **Leeruitkomsten-en-Rubriek**
+1. Bekijk de leeruitkomsten via **[Leeruitkomsten-en-Rubriek](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Leeruitkomsten-en-Rubriek)**
 
 2. Beantwoord voor jezelf de vraag:  
    **Bij welke leeruitkomst(en) horen Lingo opdracht 1 & 2?**
@@ -464,7 +464,7 @@ Maak een **Pull Request** van branch `[jouw-naam]-domein`.
 
 #### Stap 4 – Leeruitkomsten controleren (onder *Bewijsdetails*)
 
-1. Bekijk de leeruitkomsten via **Leeruitkomsten-en-Rubriek**
+1. Bekijk de leeruitkomsten via **[Leeruitkomsten-en-Rubriek](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Leeruitkomsten-en-Rubriek)**
 
 2. Beantwoord voor jezelf de vraag:  
    **Bij welke leeruitkomst(en) hoort deze domeinopdracht?**
