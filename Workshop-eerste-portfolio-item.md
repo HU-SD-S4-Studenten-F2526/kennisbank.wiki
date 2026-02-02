@@ -150,14 +150,10 @@ Om feedback te kunnen krijgen in Portflow, moet je docenten (en anderen waarvan 
 - Ga naar je S4 collectie.
 
 - Klik op "Deel"
-  
-  
 
 ![Workshop-eerste-portfolio-item-portfolio-delen.png](Workshop-eerste-portfolio-item-portfolio-delen.png)
 
 - Voeg je docent toe
-
-
 
 #### Optie 1 – Schriftelijke feedback
 
@@ -191,6 +187,6 @@ Om feedback te kunnen krijgen in Portflow, moet je docenten (en anderen waarvan 
 
 - [ ] S4-collectie toegevoegd
 - [ ] Activiteiten-weergave gebruikt
-- [ ] Teamcontract toegevoegd bij **Teambuilding**
+- [ ] Teamcontract toegevoegd bij **Team- en zelfontwikkeling**
 - [ ] Bewijsfeedback geschreven
 - [ ] Bewijsfeedback gekoppeld aan leeruitkomsten
