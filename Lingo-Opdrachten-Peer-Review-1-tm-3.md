@@ -211,9 +211,9 @@ bij.
 
 1. Open het portfolio item in **Portflow**
 
-2. Ga naar het **vrije tekstveld**
+2. Ga naar de **Nieuwe versie toevoegen**
 
-3. Werk de tekst bij door:
+3. Werk de tekst bij door (laat de eerste versie dus staan):
    
    - te verwijzen naar de **feedback die je hebt gekregen**;
    
