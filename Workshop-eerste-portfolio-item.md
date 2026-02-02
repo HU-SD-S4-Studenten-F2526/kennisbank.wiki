@@ -124,7 +124,7 @@ Bepaal onder welke leeruitkomst(en) het portfolio item valt.
 
 <br>
 
-Klik nu op de drie puntjes rechte en koppel de juiste leeruitkomsten.
+Klik nu op de drie puntjes rechts en koppel de juiste leeruitkomsten.
 
 ![portflow_bewijsfeedback.png](portflow_bewijsfeedback.png)
 
