@@ -1,8 +1,8 @@
 # TLDR: dit moet je voorbereid hebben:
 
 - [ ] Opdracht 1&2 onder branch `[jouw-naam]-gherkin`:
-  - `/docs/requirements.md` met daarin alle functionele eisen
-  - `src/test/resources/features/trainer.feature` met 2 requirements met goede dekking uitgewerkt
+  - Maak `/docs/requirements.md` aan met daarin alle functionele eisen
+  - Maak `src/test/resources/features/lingo.feature` aan met 2 requirements met goede dekking uitgewerkt
 - [ ] Opdracht 3: branch `[jouw-naam]-domein`Een **klassendiagram** (UML) van het Lingo-domein `/docs/domeinmodel.md` met toelichting
 - [ ] Portfolio item **introductieweek - requirements**
 - [ ] Portfolio item **introductieweek - domein**
