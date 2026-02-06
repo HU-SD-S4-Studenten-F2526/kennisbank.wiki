@@ -4,6 +4,7 @@
 
 Na deze workshop kan de student:
 
+- Met het team werken aan de GitHub-classroom
 - De **S4-collectie** correct toevoegen in Portflow
 - Begrijpen hoe Portflow werkt met **activiteiten**
 - Het **teamcontract** op de juiste plek in het portfolio vastleggen
@@ -20,7 +21,11 @@ Het **teamcontract** hoort bij de activiteit **Team- en zelfontwikkeling** en wo
 
 ## Deel 1 – Voorbereiding
 
-### Stap 1: Ga naar Portflow
+### Stap 1: accepteer de classroom:
+
+https://classroom.github.com/a/yFSXxm83
+
+### Stap 2: Ga naar Portflow
 
 1. Open Canvas
 2. Klik links in het menu op **Portflow**
