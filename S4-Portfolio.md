@@ -116,6 +116,7 @@ Waar nodig wordt het contract aangepast aan de actuele situatie van het team.
 
 Een actueel en bruikbaar teamcontract waarin duidelijke, concrete en toetsbare afspraken zijn vastgelegd.  
 Het document laat zien dat het team feedback kan ontvangen, beoordelen en verwerken, en ondersteunt effectieve samenwerking gedurende het vak.
+Deze is vastgelegd in een PR in de classroom repo
 
 #### Inspiratie
 
