@@ -101,6 +101,8 @@ Een **ander projectteam** voert een peer review uit op het teamcontract.
 
 #### Wat doe je
 
+Accepteer de team classroom: https://classroom.github.com/a/yFSXxm83
+
 Het team stelt aan het begin van het vak een teamcontract op met concrete samenwerkingsafspraken.  
 Deze afspraken beschrijven observeerbaar gedrag rondom communicatie, inzet, planning, samenwerking en het omgaan met problemen.  
 
@@ -114,6 +116,7 @@ Waar nodig wordt het contract aangepast aan de actuele situatie van het team.
 
 Een actueel en bruikbaar teamcontract waarin duidelijke, concrete en toetsbare afspraken zijn vastgelegd.  
 Het document laat zien dat het team feedback kan ontvangen, beoordelen en verwerken, en ondersteunt effectieve samenwerking gedurende het vak.
+Deze is vastgelegd in een PR in de classroom repo
 
 #### Inspiratie
 

@@ -4,6 +4,7 @@
 
 Na deze workshop kan de student:
 
+- Met het team werken aan de GitHub-classroom
 - De **S4-collectie** correct toevoegen in Portflow
 - Begrijpen hoe Portflow werkt met **activiteiten**
 - Het **teamcontract** op de juiste plek in het portfolio vastleggen
@@ -20,7 +21,12 @@ Het **teamcontract** hoort bij de activiteit **Team- en zelfontwikkeling** en wo
 
 ## Deel 1 – Voorbereiding
 
-### Stap 1: Ga naar Portflow
+### Stap 1: accepteer de classroom en maak een PR:
+
+- https://classroom.github.com/a/yFSXxm83
+- Maak een Pull Request met jullie Teamcontract
+
+### Stap 2: Ga naar Portflow
 
 1. Open Canvas
 2. Klik links in het menu op **Portflow**
@@ -150,14 +156,10 @@ Om feedback te kunnen krijgen in Portflow, moet je docenten (en anderen waarvan 
 - Ga naar je S4 collectie.
 
 - Klik op "Deel"
-  
-  
 
 ![Workshop-eerste-portfolio-item-portfolio-delen.png](Workshop-eerste-portfolio-item-portfolio-delen.png)
 
 - Voeg je docent toe
-
-
 
 #### Optie 1 – Schriftelijke feedback
 
@@ -191,6 +193,6 @@ Om feedback te kunnen krijgen in Portflow, moet je docenten (en anderen waarvan 
 
 - [ ] S4-collectie toegevoegd
 - [ ] Activiteiten-weergave gebruikt
-- [ ] Teamcontract toegevoegd bij **Teambuilding**
+- [ ] Teamcontract toegevoegd bij **Team- en zelfontwikkeling**
 - [ ] Bewijsfeedback geschreven
 - [ ] Bewijsfeedback gekoppeld aan leeruitkomsten
