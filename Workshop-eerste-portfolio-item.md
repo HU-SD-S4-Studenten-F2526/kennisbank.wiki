@@ -21,9 +21,9 @@ Het **teamcontract** hoort bij de activiteit **Team- en zelfontwikkeling** en wo
 
 ## Deel 1 – Voorbereiding
 
-### Stap 1: accepteer de classroom en maak een PR:
+### Stap 1: accepteer de classroom (indien nog niet gedaan) en maak een PR:
 
-- https://classroom.github.com/a/yFSXxm83
+- In de les zou je deze al aangemaakt moeten hebben, zo niet: https://classroom.github.com/a/yFSXxm83
 - Maak een Pull Request met jullie Teamcontract
 
 ### Stap 2: Ga naar Portflow
