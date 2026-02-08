@@ -107,7 +107,8 @@ Het team stelt aan het begin van het vak een teamcontract op met concrete samenw
 Deze afspraken beschrijven observeerbaar gedrag rondom communicatie, inzet, planning, samenwerking en het omgaan met problemen.  
 
 Tijdens de les laat het team het teamcontract **peer reviewen door een ander team**.  
-De ontvangen feedback wordt besproken en, waar relevant, verwerkt in het teamcontract.  
+De ontvangen feedback wordt besproken en, waar relevant, verwerkt in het teamcontract.
+Bewaar de feedback ook, deze zul je ook moeten toevoegen aan je portfolio, hoe dit werkt staat uitgelegd in de eerste workshop.  
 
 Het team gebruikt en evalueert het teamcontract actief tijdens retrospectives, bij teamcoaching en wanneer afspraken niet worden nagekomen.  
 Waar nodig wordt het contract aangepast aan de actuele situatie van het team.
