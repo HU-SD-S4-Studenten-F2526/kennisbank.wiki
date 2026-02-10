@@ -118,7 +118,6 @@ java -version
 
 ```bash
 mvn -version
-
 ```
 
 - Node-versie
@@ -136,8 +135,6 @@ npm -v
 - Welke tools verwacht je dat **niet standaard** aanwezig zijn in een CI build environment?
 
 - Wat zou er mis kunnen gaan als versies verschillen tussen teamleden?
-
-
 
 ## Deel 2 – Teamopdracht: omgevingen inventariseren
 
@@ -174,8 +171,8 @@ Wat heeft dit onderdeel nodig om te **kunnen draaien en bouwen**?
   - configuratiebestanden
   
   - services (bijv. database, API)
-
- Baseer je antwoord op:
+  
+  Baseer je antwoord op:
 
 - `README`
 
@@ -228,8 +225,6 @@ Beantwoord:
 Als er **geen expliciet verschil** is:
 
 - noteer dat ook
-
-
 
 **Bonus opdracht:**
 
