@@ -433,28 +433,23 @@ Maak een **Pull Request** van branch `[jouw-naam]-domein`.
 
 3. Zet de weergave op **“Activiteiten”**
 
-4. Zoek de activiteit ****`Sprint 1 - Story <xx>: <naam story>`****
+4. klikt op "Nieuwe activiteit plannen".
 
-Dit is onze placeholder voor de  "story" activiteit.
+5. Geef de activiteit de naam: `introductieweek – domein`
 
----
+6. Koppel leeruitkomst 6: Realiseren
 
-#### Stap 2 – Voeg bewijs toe
+![Activiteit-Story-Maken-Update-nieuwe-activiteit-maken-2.png](C:\Users\annet.boog\semester4\kennisbank.wiki\Activiteit-Story-Maken-Update-nieuwe-activiteit-maken-2.png)
 
-1. Klik op **“Voeg bewijs toe”**
+#### Stap 2 – Inhoud van het bewijs
 
-2. Kies **“Vrije tekst”**
+1. Er is nu een nieuwe activiteit aangemaakt in Portflow.
 
-3. Geef het bewijs de naam:  
-   **`introductieweek – domein`**
+2. Klik daar op "Bewijs toevoegen" en kies voor "Vrije tekst".
 
----
+3. Copy/paste **de link naar je Pull Request** van **Lingo opdracht 3** naar het vrije teksveld
 
-#### Stap 3 – Inhoud van het bewijs
-
-1. Copy/paste **de link naar je Pull Request** van **Lingo opdracht 3**
-
-2. Beschrijf kort:
+4. Beschrijf kort:
    
    - hoe je het domeinmodel hebt opgezet;
    

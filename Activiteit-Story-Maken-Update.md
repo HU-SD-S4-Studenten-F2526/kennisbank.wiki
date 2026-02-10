@@ -1,14 +1,10 @@
 ## Story activiteit toevoegen aan Portflow
 
-
-
 Op de portfolio items pagina geven wij aan wat de **portfolio activiteit** is. Hiermee bedoelen we de activiteit in portflow.
 
 **Bij alle activiteiten maak je een nieuwe versie van het vrije tekstveld dat je voor deze activiteit hebt aangemaakt, behalve voor de activiteit "Story".**
 
 Voor deze activiteit doe je het volgende:
-
-
 
 ![Activiteit-Story-Maken-Update-nieuwe-activiteit-maken.png](C:\Users\annet.boog\semester4\kennisbank.wiki\Activiteit-Story-Maken-Update-nieuwe-activiteit-maken.png)
 
@@ -18,9 +14,15 @@ Voor deze activiteit doe je het volgende:
    
    ![Activiteit-Story-Maken-Update-nieuwe-activiteit-maken-2.png](C:\Users\annet.boog\semester4\kennisbank.wiki\Activiteit-Story-Maken-Update-nieuwe-activiteit-maken-2.png)
 
-3. Koppel de activiteit ook aan de juiste leeruitkomst
+3. Koppel de activiteit ook aan de juiste leeruitkomst.
 
-4. In het vrije tekstveld, plak je een link naar de PR op Github. Ook kun je daar beknopt aangeven wat je hebt gedaan.
+4. Er is nu een nieuwe activiteit aangemaakt onder "Activiteiten":
+   
+   ![Activiteit-Story-Maken-Update-nieuwe-activiteit-maken-5.png](C:\Users\annet.boog\semester4\kennisbank.wiki\Activiteit-Story-Maken-Update-nieuwe-activiteit-maken-5.png)
+
+5. Klik op: "Voeg bewijs toe" en kies voor "Vrije tekst".
+
+6. In het vrije tekstveld, plak je een link naar de PR op Github. Ook kun je daar beknopt aangeven wat je hebt gedaan.
 
 ## Feedback ontvangen
 
@@ -35,9 +37,3 @@ Vervolgens doorloop je de volgende stappen:
 2. Vraag aan je docent om de feedback te bevestigen door op "Verzoek om validatie van opmerking te klikken":
    
    ![Activiteit-Story-Maken-Update-nieuwe-activiteit-maken-4.png](C:\Users\annet.boog\semester4\kennisbank.wiki\Activiteit-Story-Maken-Update-nieuwe-activiteit-maken-4.png)
-
-
-
-
-
-
