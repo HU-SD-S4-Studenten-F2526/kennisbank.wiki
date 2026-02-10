@@ -433,7 +433,11 @@ Maak een **Pull Request** van branch `[jouw-naam]-domein`.
 
 3. Zet de weergave op **“Activiteiten”**
 
-4. Zoek de activiteit **Story**
+4. Zoek de activiteit ****Sprint 1 - Story <xx>: <naam story>****
+
+Dit is onze placeholder voor de  "story" activiteit.
+
+
 
 ---
 
