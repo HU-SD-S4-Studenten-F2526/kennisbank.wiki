@@ -16,8 +16,8 @@ Aan het einde van deze workshop heeft het team:
 
 ## Stap 0 – Voorbereiding (technisch, 5 min)
 
-1. Clone de **classroom repository**  
-   *(link volgt)*
+1. Clone de **classroom repository** https://classroom.github.com/a/yFSXxm83
+
 
 2. Maak in je repository een nieuwe branch: feature/teamcontract
 

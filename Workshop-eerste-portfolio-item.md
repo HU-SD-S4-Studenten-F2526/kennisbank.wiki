@@ -21,10 +21,10 @@ Het **teamcontract** hoort bij de activiteit **Team- en zelfontwikkeling** en wo
 
 ## Deel 1 – Voorbereiding
 
-### Stap 1: accepteer de classroom en maak een PR:
+### Stap 1: accepteer de classroom (indien nog niet gedaan) en maak een PR:
 
-- https://classroom.github.com/a/yFSXxm83
-- Maak een Pull Request met jullie Teamcontract
+- In de les zou je deze al aangemaakt moeten hebben, zo niet: https://classroom.github.com/a/yFSXxm83
+- Maak een Pull Request met jullie Teamcontract, merge deze nog niet naar main
 
 ### Stap 2: Ga naar Portflow
 
@@ -189,10 +189,19 @@ Om feedback te kunnen krijgen in Portflow, moet je docenten (en anderen waarvan 
 
 ---
 
+
+## Deel 10 - Voeg peerreview als bewijsfeedback toe
+
+Voeg nu de peerreview-feedback die je hebt gekregen uit de les toe als bewijsfeedback. Vraag vervolgens om bevestiging van de studiegenoot of je deze goed hebt bewoord. Tenzij je linkt naar GitHub in een PR waar de review staat, dan staat het daar genoteerd, hoef je ook geen bevestiging van het andere team.
+
+---
+
+
 ### Check jezelf
 
 - [ ] S4-collectie toegevoegd
 - [ ] Activiteiten-weergave gebruikt
 - [ ] Teamcontract toegevoegd bij **Team- en zelfontwikkeling**
-- [ ] Bewijsfeedback geschreven
+- [ ] Bewijsfeedback (eigen reflectie) geschreven
+- [ ] Bewijsfeedback (peerreview) toegevoegd en voorzien van bevestiging peer
 - [ ] Bewijsfeedback gekoppeld aan leeruitkomsten
