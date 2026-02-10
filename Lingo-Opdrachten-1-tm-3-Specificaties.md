@@ -473,33 +473,17 @@ Dit is onze placeholder voor de  "story" activiteit.
 
 3. Controleer welke leeruitkomst nu gekoppeld is onder **Bewijsdetails**
 
-4. Sta stil bij de inhoud:
-   
-   - Klopt deze koppeling inhoudelijk?
-
-5. Zo niet:
-   
-   - **Pas de gekoppelde leeruitkomst(en) aan**
-
 ---
 
 #### Stap 5 – Bewijstekst versterken
 
-Maak expliciet **wat dit domeinmodel laat zien over jouw niveau**.
+Maak kort expliciet **waarom voldoet jouw bewijs aan de criteria voor een domeinmodel?**.
 
 Gebruik opnieuw de kernvraag:
 
 > *“Wat moet een docent hier zien om te begrijpen  
 > dat ik deze leeruitkomst daadwerkelijk aantoond?”*
 
-Denk bijvoorbeeld aan:
-
-- kwaliteit en consistentie van het domeinmodel;
-
-- scherpte van begrippen;
-
-- relatie tussen domein en requirements;
-
-- gemaakte keuzes en afwegingen.
+De criteria vind je hier: [Criteria · HU-SD-S4-Studenten-F2526/kennisbank Wiki · GitHub](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Criteria#klasse-diagram)
 
 ---
