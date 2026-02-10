@@ -14,7 +14,7 @@ Bij het maken van de opdrachten heb je de [Lingo specificaties](Lingo) nodig.
 
 ## Overzicht van de opdrachten
 
-### :cow: Opdracht 1 – Unit testen & domein
+### :cow: Opdracht 4 – Unit testen & domein
 
 Je werkt aan de **domeinlaag** van het spel (zoals `Feedback`, `Round` en `Game`).
 
@@ -22,7 +22,7 @@ Je werkt aan de **domeinlaag** van het spel (zoals `Feedback`, `Round` en `Game`
 - Je schrijft **unit tests vóór de implementatie**
 - Je vult de gaten **test-driven**
 
-### :sheep: Opdracht 2 – JPA
+### :sheep: Opdracht 5 – JPA
 
 Je breidt de codebase uit met **persistency**:
 
@@ -30,7 +30,7 @@ Je breidt de codebase uit met **persistency**:
 - Entities en repositories
 - Opslaan en ophalen van speldata
 
-### :horse: Opdracht 3 – Controllers
+### :horse: Opdracht 6 – Controllers
 
 Je ontsluit de applicatie via HTTP:
 
@@ -60,7 +60,7 @@ Maak een branch vanaf `main` met de naam:
 
 ---
 
-## Opdracht 1 – Unit testen & domein :cow:
+## Opdracht 4 – Unit testen & domein :cow:
 
 ### Doel
 
@@ -284,7 +284,7 @@ Pas **daarna** ga je verder met:
 
 --- 
 
-## Opdracht 2 - JPA & relationele persistentie :sheep:
+## Opdracht 5 - JPA & relationele persistentie :sheep:
 
 ### Doel
 
@@ -453,7 +453,7 @@ public class LingoTrainer {
 
 ---
 
-## Opdracht 3 - Controllers :horse:
+## Opdracht 6 - Controllers :horse:
 
 In deze opdracht pas je S3 voorkennis toe over:
 
