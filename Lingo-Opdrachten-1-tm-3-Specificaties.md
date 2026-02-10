@@ -437,8 +437,6 @@ Maak een **Pull Request** van branch `[jouw-naam]-domein`.
 
 Dit is onze placeholder voor de  "story" activiteit.
 
-
-
 ---
 
 #### Stap 2 – Voeg bewijs toe
