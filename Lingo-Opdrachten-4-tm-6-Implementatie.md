@@ -10,6 +10,14 @@ Dat doen we verdeeld over **drie opdrachten**.
 
 Bij het maken van de opdrachten heb je de [Lingo specificaties](Lingo) nodig.
 
+
+
+> **Let op: voor deze opdrachten hebben jullie een nieuwe classroom nodig:** https://classroom.github.com/a/Nq1OJASu
+
+
+
+Deze classroom bevat de implementatie van Lingo! met gaten. Deze gaan jullie opvullen in de komende opdrachten.
+
 ---
 
 ## Overzicht van de opdrachten
