@@ -208,7 +208,7 @@ Oplossing hiervoor is het gebruik van het `ci` Spring-profiel
 `
 Voeg dit ook toe aan je `maven.yml`
 
-In het startproject is al een configuratie aanwezig zodat bij het profiel ci:
+In het startproject is al een configuratie aanwezig, zodat bij het profiel ci:
 
 * een in-memory database wordt gebruikt
 * testdata automatisch geladen wordt
@@ -219,7 +219,7 @@ Zie: `application-ci.properties`.
 
 YAML is gevoelig voor spaties en inspringing.
 * Eén spatie te veel of te weinig = fout
-* GitHub Actions geeft meestal een foutmelding met regelnummers→ kijk daar goed naar
+* GitHub Actions geeft meestal een foutmelding met regelnummers → kijk daar goed naar
 
 ## Resultaat controleren
 
@@ -264,7 +264,7 @@ Lees dit artikel en beantwoord voor jezelf:
 ## Workflow inrichten
 Maak (of voeg toe aan) een workflow onder:
 
-.github/workflows/
+`.github/workflows/`
 
 Kies en onderbouw je keuze tussen:
 * een aparte workflow maken voor front-end
@@ -279,7 +279,7 @@ Heb je (nog) geen tests?
 * documenteer dit expliciet in je README
 * zorg er wél voor dat de build faalt als er iets misgaat
 
-## Koppeling met de README front-end en back-end
+## Koppeling met de` README` front-end en back-end
 
 Controleer na het opzetten van je pipeline:
 * Komt elke CI-stap terug in de README?
