@@ -200,6 +200,35 @@ Net als bij de back-end willen we ook voor de front-end automatisch controleren 
 
 Ook dit doen we met GitHub Actions.
 
+## Tests en CI: let op het Spring-profiel
+Als je mvn test of mvn verify draait in CI, kan het zijn dat tests falen terwijl ze lokaal wel slagen. Omdat in GitHub Actions geen PostgreSQL-database draait.
+
+Oplossing hiervoor is het gebruik van het `ci` Spring-profiel
+`mvn -B verify -Dspring.profiles.active=ci
+`
+Voeg dit ook toe aan je `maven.yml`
+
+In het startproject is al een configuratie aanwezig zodat bij het profiel ci:
+
+* een in-memory database wordt gebruikt
+* testdata automatisch geladen wordt
+
+Zie: `application-ci.properties`.
+
+## YAML: veelgemaakte fouten
+
+YAML is gevoelig voor spaties en inspringing.
+* Eén spatie te veel of te weinig = fout
+* GitHub Actions geeft meestal een foutmelding met regelnummers→ kijk daar goed naar
+
+## Resultaat controleren
+
+Na het pushen van je workflow:
+
+* Ga in GitHub naar je repository
+* Klik op Actions
+* Bekijk of je workflow slaagt of faalt
+
 ## Wat moet de front-end CI-pipeline doen?
 
 Gebruik opnieuw je README als uitgangspunt.
