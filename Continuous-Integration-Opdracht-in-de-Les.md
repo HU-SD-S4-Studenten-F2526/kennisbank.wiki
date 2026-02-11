@@ -143,3 +143,47 @@ Zo niet → maak het explicieter.
 - Klaar om als basis te dienen voor een **CI pipeline**
 
 > 🧪 *Later maakt een ander team een CI pipeline op basis van jullie README.*
+
+# Zet Continuous Integration (CI) op met GitHub Actions
+In de README heb je vastgelegd hoe het project gebouwd en getest moet worden.
+Nu gaan we dat automatiseren met een continuous integration (CI) pipeline.
+
+Het doel:
+Elke wijziging in de repository wordt automatisch gecontroleerd, zodat we snel zien of de code nog build en of de tests slagen.
+
+### Wat is Continuous Integration?
+
+Continuous integration betekent dat je regelmatig code integreert (commit, push, pull request) en automatisch feedback krijgt over de kwaliteit van die code.
+
+We gebruiken hiervoor GitHub Actions: een tool van GitHub waarmee je workflows kunt draaien bij bijvoorbeeld:
+
+* een push naar main / master
+* een pull request
+
+Bekijk deze video voor een korte introductie:
+https://www.youtube.com/watch?v=cP0I9w2coGU
+
+## Wat moet onze CI-pipeline doen?
+
+### 1. Maak een GitHub Actions workflow
+Gebruik je README als leidraad.
+Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
+
+1. De repository clonen
+2. Het project bouwen (incl. dependencies)
+3. De tests uitvoeren
+4. Falen als build of tests falen
+
+Deze stappen mogen niet falen, wanneer dat wel gebeurd kan de code niet mergen om dat het nog niet "goed genoeg" is.
+
+## GitHub Actions workflow aanmaken
+Maak in de root van je project de volgende structuur aan:
+
+`.github/`
+`└── workflows/`
+    `└── maven.yml`
+
+### 2. Gebruik het Maven-voorbeeld van GitHub
+Deze use case komt zo vaak voor dat GitHub er een standaardvoorbeeld voor heeft:
+
+🔗 https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-java-with-maven
