@@ -165,7 +165,6 @@ https://www.youtube.com/watch?v=cP0I9w2coGU
 
 ## Wat moet onze CI-pipeline doen?
 
-### 1. Maak een GitHub Actions workflow
 Gebruik je README als leidraad.
 Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
 
@@ -176,7 +175,8 @@ Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
 
 Deze stappen mogen niet falen, wanneer dat wel gebeurd kan de code niet mergen om dat het nog niet "goed genoeg" is.
 
-## GitHub Actions workflow aanmaken
+## GitHub Actions workflow aanmaken back-end
+### 1. Maak een GitHub Actions workflow 
 Maak in de root van je project de volgende structuur aan:
 
 `.github/`
@@ -187,3 +187,42 @@ Maak in de root van je project de volgende structuur aan:
 Deze use case komt zo vaak voor dat GitHub er een standaardvoorbeeld voor heeft:
 
 🔗 https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-java-with-maven
+
+Kies een Java-versie die past bij jouw project
+(check je pom.xml en je lokale ontwikkelomgeving).
+
+## GitHub Actions workflow aanmaken front-end
+Net als bij de back-end willen we ook voor de front-end automatisch controleren of:
+
+* dependencies correct installeren
+* de applicatie build
+* tests (indien aanwezig) slagen
+
+Ook dit doen we met GitHub Actions.
+
+## Wat moet de front-end CI-pipeline doen?
+
+Gebruik opnieuw je README als uitgangspunt.
+
+Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
+
+1. De repository clonen
+2. Node.js installeren
+3. Dependencies installeren (npm install of npm ci)
+4. De front-end build uitvoeren
+5. (Optioneel) front-end tests draaien
+6. Falen als één van deze stappen faalt
+
+Welke exacte commando’s je gebruikt, hangt af van:
+
+* het framework (React, Vue, Angular, etc.)
+* de scripts in je package.json
+
+🔗 https://medium.com/@revanthkumarpatha/a-beginners-guide-to-setting-up-a-ci-pipeline-for-frontend-projects-bbc425d5bab9
+
+Lees dit artikel en beantwoord voor jezelf:
+
+* Welke stappen komen steeds terug in een front-end CI-pipeline?
+* Welke Node.js-versie wordt gebruikt en waarom?
+* Welke npm-commando’s zijn geschikt voor CI?
+* Wat is het verschil tussen lokaal builden en builden in CI?
