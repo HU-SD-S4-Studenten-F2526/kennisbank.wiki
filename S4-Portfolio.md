@@ -493,7 +493,15 @@ Opdrachtgever en team
 
 #### Wat doe je:
 
+Met je team voorbereid een interview afnemen met de opdrachtgever
+
 #### Wat is het resultaat:
+
+- Duidelijkheid over functionele / non-funcitonele wensen
+
+- Aannames getoetst
+
+- Risico's besproken
 
 #### Portfolio activiteit:
 
