@@ -2,10 +2,13 @@
 
 ## Theorie
 
-[Continuous Integration (CI)](https://www.servicenow.com/nl/products/devops/what-is-continuous-integration.html) is een manier waarbij ontwikkelteams regelmatig kleine en beheersbare toevoegingen toevoegen in plaats van in één keer een grote wijzigingen.
+[Continuous Integration (CI)](https://www.servicenow.com/nl/products/devops/what-is-continuous-integration.html) is een manier waarbij ontwikkelteams regelmatig kleine en beheersbare toevoegingen toevoegen in plaats van in één keer een grote wijzigingen. 
+
 Deze veranderingen worden naar een centrale plaats gebracht, elke wijzing wordt hier gecontroleerd door geautomatiseerde tests en builds.
+
 Zo zie je snel of iets stuk gaat en weet je zeker dat het project ook werkt buiten jouw eigen laptop. Dat is belangrijk, omdat een CI-pipeline niet draait op jouw lokale machine, maar in de cloud.
- [Continuous Delivery (CD)](https://www.servicenow.com/nl/products/it-operations-management/what-is-continous-delivery.html) sluit aan op CI. Waar CI controleert of de code correct bouwt en getest is, zorgt CD ervoor dat de goedgekeurde code automatisch wordt uitgerold naar bijvoorbeeld een test of productieomgeving.
+
+[Continuous Delivery (CD)](https://www.servicenow.com/nl/products/it-operations-management/what-is-continous-delivery.html) sluit aan op CI. Waar CI controleert of de code correct bouwt en getest is, zorgt CD ervoor dat de goedgekeurde code automatisch wordt uitgerold naar bijvoorbeeld een test of productieomgeving.
 In deze voorbereidingsopdracht ligt de focus vooral op CI. CD komt later in het traject nog aan bod.
 
 ## Context
