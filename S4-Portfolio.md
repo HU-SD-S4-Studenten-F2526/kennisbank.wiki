@@ -485,7 +485,11 @@ Story
 
 #### Vorm:
 
+Interactief gesprek
+
 #### Wie:
+
+Opdrachtgever en team
 
 #### Wat doe je:
 
@@ -493,9 +497,11 @@ Story
 
 #### Portfolio activiteit:
 
+Refinement
+
 #### Inspiratie:
 
-<a id="dp-portfolio-item-user-stories-met-requirements-in-de-vorm-van-gherkin"></a>
+[Voorbereiding-Interview-en-Gesprekken-met-de-Odrachtgever](Voorbereiding-Interview-en-Gesprekken-met-de-Odrachtgever)
 
 ### Portfolio Item \- user stories met requirements in de vorm van gherkin
 

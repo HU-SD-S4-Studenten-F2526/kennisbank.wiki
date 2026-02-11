@@ -211,6 +211,28 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Regelmatig geëvalueerd
 - Past bij vak, team en context
 
+### Interview met opdrachtgever
+
+- Voorbereid:
+  
+  - er is een structuur
+  
+  - je let op professionele houding en uitstrailing (kleding, teamopstelling)
+  
+  - taakverdeling
+
+- Bevat vragen over:
+  
+  - zowel functionals en non-functionals
+  
+  - technische randvoorwaarden
+  
+  - projectrandvoorwaarden
+  
+  - organisatorische context
+
+- Heldere en volledige documentatie (denk aan notulen, bevestigingsmails, etc.)
+
 ---
 
 ## 4. Overdrachts- en intake documenten
