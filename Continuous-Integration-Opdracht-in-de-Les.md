@@ -163,7 +163,7 @@ We gebruiken hiervoor GitHub Actions: een tool van GitHub waarmee je workflows k
 Bekijk deze video voor een korte introductie:
 https://www.youtube.com/watch?v=cP0I9w2coGU
 
-## Wat moet onze CI-pipeline doen?
+## Wat moet onze CI-pipeline doen back-end?
 
 Gebruik je README als leidraad.
 Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
@@ -175,7 +175,7 @@ Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
 
 Deze stappen mogen niet falen, wanneer dat wel gebeurd kan de code niet mergen om dat het nog niet "goed genoeg" is.
 
-## GitHub Actions workflow aanmaken back-end
+## GitHub Actions workflow aanmaken 
 ### 1. Maak een GitHub Actions workflow 
 Maak in de root van je project de volgende structuur aan:
 
