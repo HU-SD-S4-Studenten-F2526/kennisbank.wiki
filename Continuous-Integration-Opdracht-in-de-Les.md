@@ -230,8 +230,11 @@ Na het pushen van je workflow:
 * Bekijk of je workflow slaagt of faalt
 
 ## Wat moet de front-end CI-pipeline doen?
-
-Gebruik opnieuw je README als uitgangspunt.
+Net als bij de back-end willen we ook voor de front-end automatisch controleren of:
+* dependencies correct installeren
+* de applicatie succesvol build
+* tests (indien aanwezig) slagen
+Ook dit doen we met GitHub Actions. Gebruik opnieuw je README als uitgangspunt. de stappen die je daar hebt beschreven, moeten nu automatisch uitgevoerd worden in CI.
 
 Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
 
@@ -245,7 +248,9 @@ Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
 Welke exacte commando’s je gebruikt, hangt af van:
 
 * het framework (React, Vue, Angular, etc.)
-* de scripts in je package.json
+* de scripts in je `package.json`
+
+Gebruik het onderstaande artikel als startpunt:
 
 🔗 https://medium.com/@revanthkumarpatha/a-beginners-guide-to-setting-up-a-ci-pipeline-for-frontend-projects-bbc425d5bab9
 
@@ -255,3 +260,32 @@ Lees dit artikel en beantwoord voor jezelf:
 * Welke Node.js-versie wordt gebruikt en waarom?
 * Welke npm-commando’s zijn geschikt voor CI?
 * Wat is het verschil tussen lokaal builden en builden in CI?
+
+## Workflow inrichten
+Maak (of voeg toe aan) een workflow onder:
+
+.github/workflows/
+
+Kies en onderbouw je keuze tussen:
+* een aparte workflow maken voor front-end
+* of front-end en back-end combineren in één workflow
+
+## Tests in front-end CI
+Heb je front-end tests?
+* zorg dat ze headless kunnen draaien
+* zorg dat ze automatisch falen bij fouten
+
+Heb je (nog) geen tests?
+* documenteer dit expliciet in je README
+* zorg er wél voor dat de build faalt als er iets misgaat
+
+## Koppeling met de README front-end en back-end
+
+Controleer na het opzetten van je pipeline:
+* Komt elke CI-stap terug in de README?
+* Kan iemand anders begrijpen wat CI doet en waarom?
+* Is duidelijk welke stap niet mag falen?
+
+➡️ De README beschrijft wat moet gebeuren
+➡️ De CI-pipeline voert dit automatisch uit
+
