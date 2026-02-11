@@ -279,7 +279,7 @@ Heb je (nog) geen tests?
 * documenteer dit expliciet in je README
 * zorg er wél voor dat de build faalt als er iets misgaat
 
-## Koppeling met de` README` front-end en back-end
+## Koppeling met de README front-end en back-end
 
 Controleer na het opzetten van je pipeline:
 * Komt elke CI-stap terug in de README?
