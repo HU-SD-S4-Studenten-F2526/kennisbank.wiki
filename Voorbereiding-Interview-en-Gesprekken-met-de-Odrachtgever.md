@@ -84,7 +84,7 @@ Taakverdeling tijdens het gesprek Maak vooraf duidelijke afspraken over: 
 | Professionele presentatie           | De voorbereiding toont aandacht voor houding, communicatie, kleding en teamopstelling (fysiek of online).                                                                                               |
 | Heldere en volledige documentatie   | De voorbereiding is overzichtelijk, foutloos en professioneel vastgelegd, zodat deze direct inzetbaar is tijdens het gesprek.                                                                           |
 
-Achtergrondinformatie: Vraagtypen in een gesprek met een opdrachtgever 
+## Achtergrondinformatie: Vraagtypen in een gesprek met een opdrachtgever
 
 ### Open vragen
 

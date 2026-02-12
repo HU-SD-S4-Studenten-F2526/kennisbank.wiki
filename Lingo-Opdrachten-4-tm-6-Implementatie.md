@@ -10,11 +10,7 @@ Dat doen we verdeeld over **drie opdrachten**.
 
 Bij het maken van de opdrachten heb je de [Lingo specificaties](Lingo) nodig.
 
-
-
 > **Let op: voor deze opdrachten hebben jullie een nieuwe classroom nodig:** https://classroom.github.com/a/Nq1OJASu
-
-
 
 Deze classroom bevat de implementatie van Lingo! met gaten. Deze gaan jullie opvullen in de komende opdrachten.
 
@@ -300,32 +296,13 @@ In deze opdracht pas je S3 kennis toe over:
 
 - hoe domeinobjecten worden opgeslagen met **JPA**
 - hoe **relaties** (@OneToMany, @Embedded, @Enumerated) werken
-- waarom bepaalde annotaties **nodig** zijn (en andere niet)
+- waarom bepaalde annotaties **nodig** zijn (en andere niet)*
 
 Je werkt **stap voor stap**, net als bij TDD:
 
->  Elke stap moet werken voordat je doorgaat
-> 
->  *Je moet kunnen uitleggen waarom de mapping correct is*
-
 Je kunt hier je kennis ophalen: [JPA-en-Hibernate](JPA-en-Hibernate).
 
----
 
-### 🔽 Volgorde van werken (belangrijk)
-
-Je werkt in **exact deze volgorde**:
-
-1. Attempt (value object)
-2. Feedback
-3. Round
-4. LingoTrainer
-
-Je gaat **niet door** naar een volgende klasse zolang:
-
-- de applicatie niet start met JPA
-- de database tabellen niet correct worden aangemaakt
-- je niet begrijpt hoe de mapping eruitziet
 
 ---
 

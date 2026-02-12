@@ -4,10 +4,10 @@
 
 | Portfolio item                                                                                                          | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
 | ----------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Het Teamcontract](#portfolio-item--teamcontract)                                                                       |     |     |     |     |     |     |     |     |
-| [Peerfeedback - Lingo specificaties](#portfolio-item---peerfeedback-lingo-specificaties)                                |     |     |     |     |     |     |     |     |
-| [Lingo opdracht 4 - Beste implementatie kiezen](#portfolio-item---peerfeedback-lingo-specificaties)                     |     |     |     |     |     |     |     |     |
-| [Lingo opdracht 5 en 6 - Beste implementatie kiezen](#portfolio-item--lingo-opdracht-5--6---beste-implementatie-kiezen) |     |     |     |     |     |     |     |     |
+| [Het Teamcontract](#portfolio-item--teamcontract)                                                                       |     | X   | X   |     |     |     |     |     |
+| [Peerfeedback - Lingo specificaties](#portfolio-item---peerfeedback-lingo-specificaties)                                |     |     | X   |     |     | X   |     |     |
+| [Lingo opdracht 4 - Beste implementatie kiezen](#portfolio-item---peerfeedback-lingo-specificaties)                     |     |     | X   |     |     | X   |     |     |
+| [Lingo opdracht 5 en 6 - Beste implementatie kiezen](#portfolio-item--lingo-opdracht-5--6---beste-implementatie-kiezen) |     |     | X   |     |     | X   |     |     |
 
 ### Visie/scope, Scrum Artefacts en Scrum Events
 
@@ -20,8 +20,8 @@
 | [Portfolio Item \- feedback geven en ontvangen op gemaakte stories](#dp-portfolio-item-feedback-geven-en-ontvangen-op-gemaakte-stories)               |     |     |     |     |     |     |     |     |
 | [Portfolio Item \- feedback van de opdrachtgever op visie/scope verwerken](#dp-portfolio-item-feedback-van-de-opdrachtgever-op-visie-scope-verwerken) |     |     |     |     |     |     |     |     |
 | [Portfolio Item \- Analyse met knelpunten en epics die geprioriseerd zijn](#dp-portfolio-item-analyse-met-knelpunten-en-epics-die-geprioriseerd-zijn) |     |     |     |     |     |     |     |     |
-| [Portfolio Item \- interview met de opdrachtgever](#dp-portfolio-item-interview-met-de-opdrachtgever)                                                 |     |     |     |     |     |     |     |     |
-| [Portfolio Item \- user stories met requirements in de vorm van gherkin](#dp-portfolio-item-user-stories-met-requirements-in-de-vorm-van-gherkin)     |     |     |     |     |     |     |     |     |
+| [Portfolio Item \- interview met de opdrachtgever](#dp-portfolio-item-interview-met-de-opdrachtgever)                                                 |     |     | X   |     |     | X   |     |     |
+| [Portfolio Item \- user stories met requirements in de vorm van gherkin](#dp-portfolio-item-user-stories-met-requirements-in-de-vorm-van-gherkin)     |     |     | X   |     |     | X   |     |     |
 | [Portfolio Item \- de refinement meeting](#dp-portfolio-item-de-refinement-meeting)                                                                   |     |     |     |     |     |     |     |     |
 
 ### Overdrachts\- en intake documenten
