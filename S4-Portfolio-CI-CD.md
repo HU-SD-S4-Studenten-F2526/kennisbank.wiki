@@ -2,8 +2,8 @@
 
 | Portfolio item                                                                                                                                  | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
 | ----------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Portfolio Item - CI/CD strategie voor je project](#portfolio-item---portfolio-item---cicd-strategie-voor-je-project)                           |     | X   |     |     | X   |     | X   |     |
-| Portfolio Item - CI/CD implementatie                                                                                                            |     |     |     |     |     |     | X   |     |
+| [Portfolio Item - CI/CD strategie voor je project](#portfolio-item---cicd-strategie-voor-je-project)                                            |     | X   |     |     | X   |     | X   |     |
+| [Portfolio Item - CI/CD implementatie](S4-Portfolio-CI-CD#portfolio-item---cicd-implementatie-github-actions)                                   |     |     |     |     |     |     | X   |     |
 | [Portfolio Item - de deployment op Azure](#dp-portfolio-item-de-deployment-op-azure)                                                            |     |     |     |     |     |     | X   |     |
 | [Portfolio Item - automatische clean code check frontend](#dp-portfolio-item-automatische-clean-code-check-frontend)                            |     |     |     |     |     |     |     |     |
 | [Portfolio Item - Automatische gegenereerde testrapport(en)](#dp-portfolio-item-automatische-gegenereerde-testrapport-en)                       |     |     |     |     |     |     |     |     |
@@ -13,7 +13,7 @@
 | [Portfolio Item - Automatische check op clean code backend](#dp-portfolio-item-automatische-check-op-clean-code-backend)                        |     |     |     |     |     |     |     |     |
 | [Portfolio Item - statische architectuur analyse]()                                                                                             |     |     |     |     |     |     |     |     |
 
-## Portfolio Item - Portfolio Item - CI/CD strategie voor je project
+## Portfolio Item - CI/CD strategie voor je project
 
 #### Vorm:
 
@@ -225,21 +225,41 @@ Story
 
 #### Inspiratie:
 
-
-
 ----
 
 ## Portfolio Item - de deployment op Azure
 
 #### Vorm:
 
+Een werkende deployment van jullie applicatie naar Microsoft Azure, gekoppeld aan jullie CD-pipeline in GitHub Actions.
+
+Het doel is dat de applicatie bereikbaar is via een publieke URL. 
+
 #### Wie:
+
+Jijzelf en je projectteam.
 
 #### Wat doe je:
 
+- Richt een Azure resource in.
+
+- Configureer deployment vanuit GitHub Actions.
+
+- Zorg dat:
+  
+  - De applicatie succesvol wordt gedeployed.
+  
+  - De applicatie start zonder runtime errors.
+  
+  - Environment variables correct zijn ingesteld.
+
 #### Wat is het resultaat:
 
+Een werkende deployment op Azure. Je opdrachtgever kan deze omgeving gebruiken om jullie applicatie te testen.
+
 #### Portfolio activiteit:
+
+Story
 
 #### Inspiratie:
 

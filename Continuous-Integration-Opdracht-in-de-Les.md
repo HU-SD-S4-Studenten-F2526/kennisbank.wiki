@@ -38,7 +38,7 @@ Aan het einde van deze opdracht hebben jullie samen:
 
 ---
 
-### Stap 1 – Vergelijk jullie uitwerkingen (±10 min)
+### Stap 1 – Vergelijk jullie uitwerkingen
 
 Bespreek samen:
 
@@ -54,7 +54,7 @@ Doel: één **gezamenlijk beeld** krijgen van dit onderdeel.
 
 ---
 
-### Stap 2 – Maak afspraken: wat móét in de README? (±5 min)
+### Stap 2 – Maak afspraken: wat móét in de README?
 
 De README moet minimaal antwoord geven op:
 
@@ -100,7 +100,7 @@ De README moet minimaal antwoord geven op:
 
 ---
 
-### Stap 3 – Schrijf de README samen (±15 min)
+### Stap 3 – Schrijf de README samen
 
 - Werk samen aan **één README**
 
@@ -116,7 +116,7 @@ De README moet minimaal antwoord geven op:
 
 ---
 
-### Stap 4 – Check: is dit overdraagbaar? (±5 min)
+### Stap 4 – Check: is dit overdraagbaar?
 
 Loop samen deze check door:
 
