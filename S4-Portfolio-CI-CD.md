@@ -2,7 +2,7 @@
 
 | Portfolio item                                                                                                                                  | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
 | ----------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Portfolio Item - CI/CD strategie voor je project                                                                                                |     | X   |     |     | X   |     | X   |     |
+| [Portfolio Item - CI/CD strategie voor je project](#portfolio-item---portfolio-item---cicd-strategie-voor-je-project)                           |     | X   |     |     | X   |     | X   |     |
 | Portfolio Item - CI/CD implementatie                                                                                                            |     |     |     |     |     |     | X   |     |
 | [Portfolio Item - de deployment op Azure](#dp-portfolio-item-de-deployment-op-azure)                                                            |     |     |     |     |     |     | X   |     |
 | [Portfolio Item - automatische clean code check frontend](#dp-portfolio-item-automatische-clean-code-check-frontend)                            |     |     |     |     |     |     |     |     |
@@ -107,6 +107,128 @@ Story
 
 ---
 
+## Portfolio-item - CI/CD Implementatie (GitHub Actions)
+
+#### Vorm:
+
+Een werkende implementatie van één of meerdere CI/CD pipelines in GitHub Actions, gebaseerd op jullie eerder opgestelde CI/CD-ontwerpdocument.
+
+De nadruk ligt op:
+
+- Correcte technische inrichting
+
+- Automatische kwaliteitsbewaking
+
+- Werkende deployment (indien van toepassing)
+
+- Traceerbaarheid in jullie repository
+
+#### Wie:
+
+Jijzelf en je projectteam.
+
+Jullie zijn gezamenlijk verantwoordelijk voor:
+
+- De technische werking van de pipelines
+
+- De gemaakte keuzes in de configuratie
+
+- Het oplossen van build- en deployfouten
+
+#### Wat doe je:
+
+**Implementeren CI**
+
+Jullie realiseren in GitHub Actions een pipeline die:
+
+- Automatisch triggert op de gekozen events (bijv. PR, push naar `main`)
+
+- De applicatie bouwt
+
+- Geautomatiseerde tests uitvoert
+
+- Quality checks draait (bijv. linting, coverage, security scan)
+
+- Failt wanneer kwaliteitscriteria niet worden gehaald
+
+De CI-pipeline moet:
+
+- `main` beschermen tegen broken builds
+
+- Direct feedback geven bij fouten
+
+- Volledig reproduceerbaar zijn
+
+**Implementeren CD**
+
+Indien opgenomen in jullie ontwerp:
+
+De pipeline:
+
+- Deployt automatisch naar test- of stagingomgeving
+
+- Eventueel met een handmatige goedkeuringsstap
+
+- Of deployt automatisch naar productie (indien gekozen)
+
+Beschrijf kort in jullie portfolio:
+
+- Naar welke omgeving wordt gedeployed?
+
+- Wanneer gebeurt dat automatisch?
+
+- Welke voorwaarden moeten eerst slagen?
+
+**Technische inrichting**
+
+De repository bevat:
+
+- Eén of meerdere `.yml` bestanden in `.github/workflows/`
+
+- Heldere naamgeving van workflows
+
+- Logische scheiding tussen build/test/deploy
+
+De pipeline moet aantoonbaar:
+
+- Slagen bij correcte code
+
+- Falen bij defecte code
+
+- Inzicht geven in logs en foutmeldingen
+
+**Wat is het resultaat**
+
+In jullie portfolio:
+
+- Een korte beschrijving van:
+  
+  - Hoe jullie CI is ingericht
+  
+  - Hoe jullie CD is ingericht
+  
+  - Welke triggers zijn geïmplementeerd
+
+- Link(s) naar de workflow-bestanden
+
+- Screenshots of bewijs van:
+  
+  - Geslaagde build
+  
+  - Gefaalde build
+  
+  - (Indien van toepassing) succesvolle deployment
+
+#### Portfolio activiteit
+
+Story
+
+#### Inspiratie:
+
+
+
+----
+
 ## Portfolio Item - de deployment op Azure
 
 #### Vorm:
@@ -120,6 +242,8 @@ Story
 #### Portfolio activiteit:
 
 #### Inspiratie:
+
+---
 
 ### Portfolio Item - automatische clean code check frontend
 
@@ -135,6 +259,8 @@ Story
 
 #### Inspiratie:
 
+---
+
 ### Portfolio Item - Automatische gegenereerde testrapport(en)
 
 #### Vorm:
@@ -148,6 +274,8 @@ Story
 #### Portfolio activiteit:
 
 #### Inspiratie:
+
+---
 
 ### Portfolio Item - end-to-end testen: cucumber + playwright
 
@@ -163,6 +291,8 @@ Story
 
 #### Inspiratie:
 
+---
+
 ### Portfolio Item - Datapunt: coveragetool met ingestelde thresholds (FE)
 
 #### Vorm:
@@ -176,6 +306,8 @@ Story
 #### Portfolio activiteit:
 
 #### Inspiratie:
+
+---
 
 ### Portfolio Item - coveragetool met ingestelde thresholds (BE)
 
@@ -191,6 +323,8 @@ Story
 
 #### Inspiratie:
 
+---
+
 ### Portfolio Item - Automatische check op clean code backend
 
 #### Vorm:
@@ -204,6 +338,8 @@ Story
 #### Portfolio activiteit:
 
 #### Inspiratie:
+
+---
 
 ### Portfolio Item - statische architectuur analyse
 
