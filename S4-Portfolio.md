@@ -64,6 +64,8 @@
 
 | Portfolio item                                                                                                                                                      | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Portfolio Item - CI/CD strategie voor je project                                                                                                                    |     | X   |     |     |     |     | X   |     |
+| Portfolio Item - CI/CD implementatie                                                                                                                                |     |     |     |     |     |     | X   |     |
 | [Portfolio Item \- automatische clean code check frontend](#dp-portfolio-item-automatische-clean-code-check-frontend)                                               |     |     |     |     |     |     |     |     |
 | [Portfolio Item \- Automatische gegenereerde testrapport\(en\)](#dp-portfolio-item-automatische-gegenereerde-testrapport-en)                                        |     |     |     |     |     |     |     |     |
 | [Portfolio Item \- end\-to\-end testen: cucumber \+ playwright](#dp-portfolio-item-end-to-end-testen-cucumber-playwright)                                           |     |     |     |     |     |     |     |     |

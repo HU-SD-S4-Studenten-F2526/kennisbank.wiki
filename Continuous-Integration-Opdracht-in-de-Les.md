@@ -1,8 +1,10 @@
-# Van inventarisatie naar README
+# Het opzetten van Continuous Integration
+
+### Deel 1: Het maken van een README
 
 ### Werkvorm
 
-- Ga zitten bij studenten die **hetzelfde onderdeel** hebben onderzocht:
+- Ga zitten bij studenten die hetzelfde onderdeel hebben onderzocht:
   
   - Lingo frontend
   
@@ -12,7 +14,7 @@
   
   - Project backend
 
-Jullie vormen nu een **expertgroep** voor dit onderdeel.
+Jullie vormen nu een expertgroep voor dit onderdeel.
 
 ---
 
@@ -144,14 +146,11 @@ Zo niet → maak het explicieter.
 
 > 🧪 *Later maakt een ander team een CI pipeline op basis van jullie README.*
 
-# Zet Continuous Integration (CI) op met GitHub Actions
-In de README heb je vastgelegd hoe het project gebouwd en getest moet worden.
-Nu gaan we dat automatiseren met een continuous integration (CI) pipeline.
+---
 
-Het doel:
-Elke wijziging in de repository wordt automatisch gecontroleerd, zodat we snel zien of de code nog build en of de tests slagen.
+# Deel 2: Zet Continuous Integration (CI) op met GitHub Actions
 
-### Wat is Continuous Integration?
+### Wat is GitHub Actions?
 
 Continuous integration betekent dat je regelmatig code integreert (commit, push, pull request) en automatisch feedback krijgt over de kwaliteit van die code.
 
@@ -160,95 +159,70 @@ We gebruiken hiervoor GitHub Actions: een tool van GitHub waarmee je workflows k
 * een push naar main / master
 * een pull request
 
-Bekijk deze video voor een korte introductie:
-https://www.youtube.com/watch?v=cP0I9w2coGU
+Dit deel bestaat uit twee delen:
 
-## Wat moet onze CI-pipeline doen back-end?
+1. Individueel oefenen met Lingo
 
-Gebruik je README als leidraad.
-Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
+2. Met je team werken aan een CI strategie en implementatie voor je project. Dit is een portfolio item.
+
+## 
+
+### Stap 1 (Individueel): je eigen pipeline bouwen voor Lingo
+
+Je leert het meeste door zelf te oefenen met het bouwen van een pipeline. Met GitHub actions is het mogelijk om meerdere pipelines naast elkaar te draaien. Je kunt dus individueel oefenen met het Lingo project van jouw team.
+
+Kies frontend, backend of als je jezelf wil uitdagen, allebei.
+
+We geven hieronder aanwijzingen waar je zelf mee aan de slag kan.
+
+#### Pipeline algemeen:
+
+Gebruik de README die door het expert team is gemaakt als leidraad.
+
+Test hierbij ook of deze duidelijk en correct is. Geef feedback als dat niet het geval blijkt.
+
+We willen een GitHub Actions pipeline maken die het volgende doet:
 
 1. De repository clonen
 2. Het project bouwen (incl. dependencies)
 3. De tests uitvoeren
 4. Falen als build of tests falen
 
-Deze stappen mogen niet falen, wanneer dat wel gebeurd kan de code niet mergen om dat het nog niet "goed genoeg" is.
+### 
 
-## GitHub Actions workflow aanmaken 
-### 1. Maak een GitHub Actions workflow 
+#### 1.1 De pipeline yaml maken
+
 Maak in de root van je project de volgende structuur aan:
 
-`.github/`
-`└── workflows/`
-    `└── maven.yml`
+`.github/` 
 
-### 2. Gebruik het Maven-voorbeeld van GitHub
+`└── workflows/
+
+` `└── <jouw naam>-pipeline.yml`
+
+#### 1.2 Leer hoe een GitHub actions workflow in elkaar zit:
+
+Bestudeer deze documentatie om te leren hoe een workflow in elkaat zit:
+
+https://docs.github.com/en/actions/tutorials/create-an-example-workflow
+
+In je eigen pipeline kun je de volgende drie onderdelen alvast overnemen:
+
+```yaml
+name: learn-github-actions
+run-name: ${{ github.actor }} is learning GitHub Actions
+on: [push]
+```
+
+#### 1.3 Kies om te oefenen met frontend of backend en implementeer je pipeline. Aanwijzingen:
+
+**backend**
+
 Deze use case komt zo vaak voor dat GitHub er een standaardvoorbeeld voor heeft:
 
 🔗 https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-java-with-maven
 
-Kies een Java-versie die past bij jouw project
-(check je pom.xml en je lokale ontwikkelomgeving).
-
-## GitHub Actions workflow aanmaken front-end
-Net als bij de back-end willen we ook voor de front-end automatisch controleren of:
-
-* dependencies correct installeren
-* de applicatie build
-* tests (indien aanwezig) slagen
-
-Ook dit doen we met GitHub Actions.
-
-## Tests en CI: let op het Spring-profiel
-Als je mvn test of mvn verify draait in CI, kan het zijn dat tests falen terwijl ze lokaal wel slagen. Omdat in GitHub Actions geen PostgreSQL-database draait.
-
-Oplossing hiervoor is het gebruik van het `ci` Spring-profiel
-`mvn -B verify -Dspring.profiles.active=ci
-`
-Voeg dit ook toe aan je `maven.yml`
-
-In het startproject is al een configuratie aanwezig, zodat bij het profiel ci:
-
-* een in-memory database wordt gebruikt
-* testdata automatisch geladen wordt
-
-Zie: `application-ci.properties`.
-
-## YAML: veelgemaakte fouten
-
-YAML is gevoelig voor spaties en inspringing.
-* Eén spatie te veel of te weinig = fout
-* GitHub Actions geeft meestal een foutmelding met regelnummers → kijk daar goed naar
-
-## Resultaat controleren
-
-Na het pushen van je workflow:
-
-* Ga in GitHub naar je repository
-* Klik op Actions
-* Bekijk of je workflow slaagt of faalt
-
-## Wat moet de front-end CI-pipeline doen?
-Net als bij de back-end willen we ook voor de front-end automatisch controleren of:
-* dependencies correct installeren
-* de applicatie succesvol build
-* tests (indien aanwezig) slagen
-Ook dit doen we met GitHub Actions. Gebruik opnieuw je README als uitgangspunt. de stappen die je daar hebt beschreven, moeten nu automatisch uitgevoerd worden in CI.
-
-Wanneer iemand een commit pusht of een pull request opent, moet GitHub Actions:
-
-1. De repository clonen
-2. Node.js installeren
-3. Dependencies installeren (npm install of npm ci)
-4. De front-end build uitvoeren
-5. (Optioneel) front-end tests draaien
-6. Falen als één van deze stappen faalt
-
-Welke exacte commando’s je gebruikt, hangt af van:
-
-* het framework (React, Vue, Angular, etc.)
-* de scripts in je `package.json`
+**Frontend**
 
 Gebruik het onderstaande artikel als startpunt:
 
@@ -256,36 +230,110 @@ Gebruik het onderstaande artikel als startpunt:
 
 Lees dit artikel en beantwoord voor jezelf:
 
-* Welke stappen komen steeds terug in een front-end CI-pipeline?
-* Welke Node.js-versie wordt gebruikt en waarom?
-* Welke npm-commando’s zijn geschikt voor CI?
-* Wat is het verschil tussen lokaal builden en builden in CI?
+- Welke stappen komen steeds terug in een front-end CI-pipeline?
+- Welke Node.js-versie wordt gebruikt en waarom?
+- Welke npm-commando’s zijn geschikt voor CI?
+- Wat is het verschil tussen lokaal builden en builden in CI?
 
-## Workflow inrichten
-Maak (of voeg toe aan) een workflow onder:
+#### 1.4 Test je pipeline
 
-`.github/workflows/`
+Na het pushen van je workflow:
 
-Kies en onderbouw je keuze tussen:
-* een aparte workflow maken voor front-end
-* of front-end en back-end combineren in één workflow
+- Ga in GitHub naar je repository
+- Klik op Actions
+- Bekijk of je workflow slaagt of faalt
 
-## Tests in front-end CI
-Heb je front-end tests?
-* zorg dat ze headless kunnen draaien
-* zorg dat ze automatisch falen bij fouten
+****
 
-Heb je (nog) geen tests?
-* documenteer dit expliciet in je README
-* zorg er wél voor dat de build faalt als er iets misgaat
+## Stap 2: Portfolio item (Met je team)
 
-## Koppeling met de README front-end en back-end
+## CI strategie voor jullie project
 
-Controleer na het opzetten van je pipeline:
-* Komt elke CI-stap terug in de README?
-* Kan iemand anders begrijpen wat CI doet en waarom?
-* Is duidelijk welke stap niet mag falen?
+**Vorm van de opdracht**
 
-➡️ De README beschrijft wat moet gebeuren
-➡️ De CI-pipeline voert dit automatisch uit
+Een geschreven architectuur document waarin je de CI/CD architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
 
+We beginnen met CI. Later breiden we dit document uit naar CD.
+
+**Wie werken er mee**
+
+Jijzelf en je projectteam. Jullie zijn gezamelijk verantwoordelijk voor de keuzes die jullie maken voor CI/CD.
+
+**Wat ga je doen**
+
+Je behandelt met je team de volgende kwesties:
+
+1. Draai je frontend en backend in een gezamelijke pipeline of twee aparte pipelines?
+
+Formuleer samen een onderbouwd antwoord op de volgende vragen:
+
+- Kun je frontend wijzigen zonder backend te raken?
+
+- Wat gebeurt er als alleen één van de twee faalt?
+
+- Wil je gerichte feedback per onderdeel?
+
+- Wat betekent dit voor schaalbaarheid en onderhoudbaarheid?
+
+Beschrijf:
+
+- Jullie keuze
+
+- Minimaal 2–3 inhoudelijke argumenten waarom deze keuze logisch is
+2. Wanneer moet Ci draaien?
+
+Er zijn meerdere logische momenten waarop CI kan starten, bijvoorbeeld:
+
+- bij iedere push op een feature branch
+
+- bij het openen of updaten van een Pull Request
+
+- bij merge (push) naar main
+
+- een combinatie van bovenstaande
+
+Bespreek samen:
+
+- Wanneer willen jullie feedback krijgen?
+
+- Wat willen jullie beschermen (bijvoorbeeld main)?
+
+- Wanneer is feedback te laat?
+
+- Wanneer draait een pipeline onnodig vaak?
+
+Formuleer een onderbouwd antwoord op:
+
+- Op welke triggers laten jullie CI draaien?
+
+- Waarom is dat passend binnen GitHub Flow?
+
+Na het beantwoorden van deze vragen, schrijf je de gekozen strategie uit. Plaats deze bij de documentatie voor jullie project op zo een manier dat hij makkelijk te vinden is.
+
+In dit ontwerp schrijf je bijvoorbeeld de volgende punten op:
+
+- Onze CI wordt getriggerd bij …
+
+- Frontend en backend draaien …
+
+- Het doel hiervan is …
+
+- Het risico dat wij hiermee beperken is …
+
+Zorg dat jullie ontwerp helder en controleerbaar is.
+
+**Wat is het resultaat**
+
+Een kort ontwerpdocument waarin staat:
+
+- Jullie keuze voor frontend/backend samen of apart
+
+- Jullie gekozen triggers
+
+- De onderbouwing van deze keuzes
+
+- Een concrete beschrijving van hoe jullie CI wordt ingericht
+
+Dit document vormt de basis voor het daadwerkelijk bouwen van jullie pipelines.
+
+**Werk dit document bij gedurende het verloop van het semester**.

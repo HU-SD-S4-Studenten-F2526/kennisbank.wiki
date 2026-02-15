@@ -166,8 +166,6 @@ Je levert een professioneel voorbereidingsdocument op dat geschikt is om daadwer
 
 Het document vormt tevens bewijs in je portfolio voor professioneel communiceren, samenwerken en projectmatig werken in een ICTomgeving. 
 
-
-
 ## Deel 2
 
 **Vorm van de opdracht** 
@@ -205,8 +203,6 @@ Nadat het rollenspel in de les plaatsvond, reflecteer je op deel 1 van de opdr
 **Wat is het resultaat** 
 
 Een onderbouwing van de aanpassingen die je maakt (of niet maakt) in jullie voorbereiding voor het opdrachtgeversgesprek én de verbeterde versie van jullie voorbereiding. 
-
-
 
 ## Deel 3
 

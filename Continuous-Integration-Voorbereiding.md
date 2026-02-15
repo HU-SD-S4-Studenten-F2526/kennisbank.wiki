@@ -1,24 +1,63 @@
 # Voorbereidingsopdracht – CI & Omgevingen
 
-## Theorie
+## CI/CD in het kort
 
-[Continuous Integration (CI)](https://www.servicenow.com/nl/products/devops/what-is-continuous-integration.html) is een manier waarbij ontwikkelteams regelmatig kleine en beheersbare toevoegingen toevoegen in plaats van in één keer een grote wijzigingen. 
+De komende lesen gaan we leren over en werken aan Continuous Integration, Continuous Delivery en Continuous Deploymen. 
 
-Deze veranderingen worden naar een centrale plaats gebracht, elke wijzing wordt hier gecontroleerd door geautomatiseerde tests en builds.
+[Continuous Integration (CI)](https://www.servicenow.com/nl/products/devops/what-is-continuous-integration.html) is een manier waarbij ontwikkelteams regelmatig kleine en beheersbare toevoegingen toevoegen in plaats van in één keer een grote wijzigingen.
 
-Zo zie je snel of iets stuk gaat en weet je zeker dat het project ook werkt buiten jouw eigen laptop. Dat is belangrijk, omdat een CI-pipeline niet draait op jouw lokale machine, maar in de cloud.
+Deze veranderingen worden naar een centrale plaats gebracht, elke wijzing wordt hier gecontroleerd door geautomatiseerde tests en builds. Zo zie je snel of iets stuk gaat en weet je zeker dat het project ook werkt buiten jouw eigen laptop. Dat is belangrijk, omdat een CI-pipeline niet draait op jouw lokale machine, maar in de cloud.
 
-[Continuous Delivery (CD)](https://www.servicenow.com/nl/products/it-operations-management/what-is-continous-delivery.html) sluit aan op CI. Waar CI controleert of de code correct bouwt en getest is, zorgt CD ervoor dat de goedgekeurde code automatisch wordt uitgerold naar bijvoorbeeld een test of productieomgeving.
+[Continuous Delivery (CD)](https://www.servicenow.com/nl/products/it-operations-management/what-is-continous-delivery.html) sluit aan op CI. Waar CI controleert of de code correct bouwt en getest is, zorgt CD ervoor dat de goedgekeurde code automatisch wordt uitgerold naar een test- of stagingomgeving. Continuous Deployment gaat nog een stapje verder. Bij deze strategie, worden nieuwe wijzigingen meteen gedeployed op productie.
+
+
 In deze voorbereidingsopdracht ligt de focus vooral op CI. CD komt later in het traject nog aan bod.
 
-## Context
+## CI/CD in semester 4
+
+Van ieder team verwachten we een of meerdere werkende CI/CD pipeline(s) en een onderbouwde CI/CD strategie. Gedurende Semester4, zullen we jullie mogelijkheden bieden om de pipeline uit te breiden met kwaliteitschecks. 
+
+Je werkt daarmee gedurende het hele semester aan het aantonen van **leeruikomst 7**:
+
+> **De student borgt iteratief dat de programmacode conform ontwerp is en continu voldoet aan kwaliteitsnormen die passend zijn voor het systeem. De student integreert en publiceert in teamverband continu een webapplicatie op een (cloud)platform. De student past een iteratief ontwikkelproces toe om in teamverband stap voor stap een product of oplossing te verbeteren op basis van feedback en evaluatie van eerdere versies.**
+
+De komende lessen werken we in het bijzonder met deze indicatoren van leeruitkomst 7:
+
+- **CI/CD is aantoonbaar teammatig ingericht:** pipeline stages (build/test/package/deploy), met zichtbare runs per PR/merge.  
+- **Continu integreren gebeurt echt:** kleine commits, frequente merges, conflicts opgelost, main regelmatig bijgehaald; bewijs via Git history/PR-ritme.
+
+Zie ook: [Leeruikomst 7](Leeruitkomsten-en-Rubriek#leeruitkomst-7--devops)
+
+
+
+In de eerste twee lessen van Quality management werken we in de volgende stappen toe naar jullie eerste versie van CI/CD:
+
+1. We inventariseren de omgeving die nodig is om je project te draaien.
+
+2. We maken README's  die de basis vormen voor CI.
+
+3. Iedereen krijgt de kans om individueel te oefenen met het bouwen van een CI pipeline.
+
+4. We ontwerpen en implementeren met het projectteam een Continuous Integration strategie.
+
+5. We breiden de Continuous Integration uit  naar Continuous Delivery of Continuous Deployment.
+
+
+
+**De rol van de Lingo oefencodebase:**
+
+Omdat niet iedereen tegelijk kan werken aan de pipeline voor jullie project, bieden we de mogelijkheid om individueel te oefenen met het Lingo project. Dit is niet verplicht maar we raden het je wel aan. Door zelf te oefenen, ben je beter in staat om de implementatie van iemand anders de beoordelen, verschillende mogelijkheden te overwegen en bereid je je voor op de *proeve van bekwaamheid* aan het einde van de Quality Management specialisatie.
+
+
+
+## Voorbereiding voor de les
 
 In de komende les werken we aan **Continuous Integration**.  
 Daarbij is één vraag cruciaal:
 
 > *Wat heeft een project nodig om te kunnen bouwen en testen — los van jouw laptop?*
 
-Een CI pipeline draait namelijk **niet op jouw machine**, maar op een **schone omgeving** in de cloud.  
+Een CI pipeline draait namelijk niet op jouw machine, maar op een schone omgeving in de cloud.  
 Om een goede pipeline te kunnen maken, moet je eerst begrijpen:
 
 - wat jouw **lokale omgeving** is
@@ -46,7 +85,9 @@ Dat betekent dat we niet alleen kijken *of* de pipeline werkt, maar ook:
 
 Om dit goed bij te houden, start je **nu al** met een portfolio-item.
 
-### CI/CD als Story
+### 
+
+### Stap1: CI/CD als Story (met het team):
 
 Jullie werken als team aan de CI/CD pipeline.  
 Daarom behandelen we CI/CD ook als een **story** binnen Scrum.
@@ -63,11 +104,15 @@ Daarom behandelen we CI/CD ook als een **story** binnen Scrum.
   
   - verdelen binnen het team
 
+
+
 **Voor nu** maak je met je team:
 
 - **één CI/CD story** op jullie sprintboard
 
-### Portfolio-item aanmaken (individueel)
+### 
+
+### Stap 2:  Portfolio-item aanmaken (individueel)
 
 Iedere student maakt **zelf** een portfolio-item aan.
 
@@ -85,23 +130,17 @@ Voeg in dit portfolio-item een **vrij tekstveld** toe waarin je:
    
    - jouw onderzochte onderdeel (frontend/backend)
 
-2. Beschrijft:
+2. Bijhoudt:
    
-   - wat **jouw bijdrage** is aan de CI/CD pipeline
+   - wat je leert over CI/CD, omgevingen en build pipelines
    
-   - welke stappen jij hebt onderzocht, uitgewerkt of geïmplementeerd
-
-3. Bijhoudt:
-   
-   - wat je **leert** over CI/CD, omgevingen en build pipelines
-   
-   - welke **feedback** je krijgt (van teamgenoten of docenten)
+   - welke feedback je krijgt (van teamgenoten of docenten)
    
    - wat je met die feedback doet
 
 Dit portfolio-item groeit dus **mee** met het werk dat je aan CI/CD doet.
 
----
+
 
 ## Opdracht:
 
@@ -146,6 +185,8 @@ npm -v
 - Welke tools verwacht je dat **niet standaard** aanwezig zijn in een CI build environment?
 
 - Wat zou er mis kunnen gaan als versies verschillen tussen teamleden?
+
+## 
 
 ## Deel 2 – Teamopdracht: omgevingen inventariseren
 
@@ -195,7 +236,7 @@ Wat heeft dit onderdeel nodig om te **kunnen draaien en bouwen**?
 
 - documentatie in de repo
 
----
+
 
 ### 2. Testen
 
@@ -211,7 +252,7 @@ Hoe worden de **tests** uitgevoerd?
 
 Noteer de **exacte commando’s**.
 
----
+
 
 ### 3. Build: development vs production
 
@@ -237,6 +278,8 @@ Als er **geen expliciet verschil** is:
 
 - noteer dat ook
 
+
+
 **Bonus opdracht:**
 
-Als er voor jouw onderdeel geen verschil is tussen een *dev build* en een *prod build* zou onderzoek dan of het framework de mogelijkheid biedt om een verschil te maken. Wat is het voordeel?
+Als er voor jouw onderdeel geen verschil is tussen een *dev build* en een *prod build*, onderzoek dan of het framework de mogelijkheid biedt om een verschil te maken. Wat is het voordeel?
