@@ -251,7 +251,7 @@ Na het pushen van je workflow:
 
 **Vorm van de opdracht**
 
-Een geschreven architectuur document waarin je de CI/CD architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
+Een geschreven architectuurdocument waarin je de CI/CD architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
 
 We beginnen met CI. Later breiden we dit document uit naar CD.
 
