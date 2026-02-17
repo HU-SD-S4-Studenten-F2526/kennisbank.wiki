@@ -105,6 +105,14 @@ Story
 
 #### Inspiratie:
 
+QM - Les 1&2
+
+[Continuous Integration Opdracht in de Les ](Continuous-Integration-Opdracht-in-de-Les)
+
+[CI CD Theorie](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/CI-CD-Theorie)
+
+Het boek en de bijbehorende website [Continuous Delivery, Jez Humble en David Farley](https://continuousdelivery.com/)
+
 ---
 
 ## Portfolio-item - CI/CD Implementatie (GitHub Actions)

@@ -220,11 +220,11 @@ Beantwoord kort:
 
 Les 3
 
-[Product backlog refinement explained - scrum.org]([Product Backlog Refinement explained (1/3) | Scrum.org](https://www.scrum.org/resources/blog/product-backlog-refinement-explained-13?utm_source=google&utm_medium=adwords&utm_id=psmii&adgroup={groupid}&gad_source=1&gad_campaignid=21115698175&gbraid=0AAAAADyZLu9uTzlQJHkYuMIV4GXepJt8u&gclid=CjwKCAiAwNDMBhBfEiwAd7ti1IrrgwLphE56z_n2IouyL_CGL47Z68uT8stFvEDPWhhffvidK6tZVxoCOzYQAvD_BwE))
+[Product Backlog Refinement explained (1/3) | Scrum.org](https://www.scrum.org/resources/blog/product-backlog-refinement-explained-13?utm_source=google&utm_medium=adwords&utm_id=psmii&adgroup={groupid}&gad_source=1&gad_campaignid=21115698175&gbraid=0AAAAADyZLu9uTzlQJHkYuMIV4GXepJt8u&gclid=CjwKCAiAwNDMBhBfEiwAd7ti1IrrgwLphE56z_n2IouyL_CGL47Z68uT8stFvEDPWhhffvidK6tZVxoCOzYQAvD_BwE)
 
-[Een Definition of Ready]([Ready or Not? Demystifying the Definition of Ready in Scrum | Scrum.org](https://www.scrum.org/resources/blog/ready-or-not-demystifying-definition-ready-scrum?utm_source=google&utm_medium=adwords&utm_id=psmii&adgroup={groupid}&gad_source=1&gad_campaignid=20486179855&gbraid=0AAAAADyZLu9nw1B1DX5IAySEyPugy0sgx&gclid=CjwKCAiAwNDMBhBfEiwAd7ti1Abvq2QM2emBvGBC8qssAfCebjOMrzLTWLby4mFsw_BkmaO3y46ZGRoCp24QAvD_BwE))
+[Ready or Not? Demystifying the Definition of Ready in Scrum | Scrum.org](https://www.scrum.org/resources/blog/ready-or-not-demystifying-definition-ready-scrum?utm_source=google&utm_medium=adwords&utm_id=psmii&adgroup={groupid}&gad_source=1&gad_campaignid=20486179855&gbraid=0AAAAADyZLu9nw1B1DX5IAySEyPugy0sgx&gclid=CjwKCAiAwNDMBhBfEiwAd7ti1Abvq2QM2emBvGBC8qssAfCebjOMrzLTWLby4mFsw_BkmaO3y46ZGRoCp24QAvD_BwE))
 
-[INVEST]([INVEST in Good Stories, and SMART Tasks - XP123](https://xp123.com/invest-in-good-stories-and-smart-tasks/))
+[INVEST in Good Stories, and SMART Tasks - XP123](https://xp123.com/invest-in-good-stories-and-smart-tasks/))
 
 [GitHub issue template for your repository](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
 
@@ -358,3 +358,95 @@ Een screenshot van het scrumboard met een beknopte maar inhoudelijke toelichting
 | Transparantie in backlog en sprintgrens       | Het onderscheid tussen product backlog en sprint backlog is duidelijk zichtbaar. Niet-geselecteerde items blijven overzichtelijk en geprioriteerd in de backlog staan.                 |
 | Aandacht voor risico’s en onzekerheden        | Het team toont bewustzijn van mogelijke risico’s, afhankelijkheden of onzekerheden en houdt hier rekening mee in planning of buffer.                                                   |
 | Effectieve besluitvorming en teaminteractie   | De planningmeeting laat zien dat het team professioneel samenwerkt: discussies zijn inhoudelijk, besluitvorming is gestructureerd en dominante of stille rollen worden goed gemanaged. |
+
+---
+
+## 5. De Standup / Daily Scrum
+
+### Vorm van de opdracht
+
+Een professionele uitvoering van de **Daily Scrum (stand-up)** gedurende de sprint, met één korte reflectie per sprint in het portfolio waarin jullie de kwaliteit en ontwikkeling van jullie stand-ups beschrijven.
+
+De stand-up moet het **team helpen het Sprintdoel te behalen**. De meeting is er niet voor de docent en hoeft niet administratief bewezen te worden. Er worden geen notulen of verslagen per dag verwacht.
+
+Per sprint leveren jullie **één reflectie** op waarin jullie laten zien hoe jullie de stand-up inzetten als professioneel instrument.
+
+
+
+### Wie werken er mee
+
+Jijzelf en je projectteam (de Developers).  
+Jullie zijn gezamenlijk verantwoordelijk voor de kwaliteit, effectiviteit en professionaliteit van jullie stand-ups.
+
+
+
+### Wat ga je doen
+
+Jullie voeren gedurende iedere sprint **iedere werkdag een stand-up** uit.
+
+Deze stand-up is gebaseerd op de Daily Scrum uit het Scrum-framework:
+
+> *The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary, adjusting the upcoming planned work.*
+
+> *The Daily Scrum is a 15-minute event for the Developers of the Scrum Team. It is held at the same time and place every working day of the Sprint.*
+
+> *The Developers can select whatever structure and techniques they want, as long as the Daily Scrum focuses on progress toward the Sprint Goal and produces an actionable plan for the next day of work.*
+
+Concreet betekent dit dat jullie stand-up:
+
+- maximaal 15 minuten duurt
+
+- plaatsvindt op iedere werkdag
+
+- gericht is op voortgang richting het Sprintdoel
+
+- leidt tot een concreet plan voor de komende werkdag
+
+- belemmeringen zichtbaar maakt
+
+- bijdraagt aan zelforganisatie
+
+De Daily Scrum is niet het enige moment waarop jullie mogen bijsturen. Gedurende de dag mogen jullie altijd verder afstemmen of herplannen indien nodig.
+
+### Feedbackmoment
+
+Minimaal één keer per sprint organiseren jullie **gerichte feedback op jullie stand-up**.
+
+Dit kan feedback zijn van:
+
+- de docent
+
+- de SLB’er
+
+- een ander studententeam
+
+In sprint 2 voert ieder team een **klassikale stand-up** uit om expliciet feedback te verzamelen voor dit portfolio-item.
+
+De feedback gebruik je om jullie stand-up concreet te verbeteren.
+
+### Wat is het resultaat
+
+Per sprint staat in het portfolio een **korte reflectie (maximaal 1 pagina)** waarin jullie beschrijven:
+
+- Hoe jullie stand-up bijdroeg aan het behalen van het Sprintdoel
+
+- Wat goed werkte in jullie aanpak
+
+- Welke belemmeringen zichtbaar werden
+
+- Welke feedback jullie hebben ontvangen
+
+- Welke concrete verbeteractie jullie hebben ingezet
+
+- Wat het effect daarvan was
+
+Er worden **geen notulen, screenshots of aanwezigheidsbewijzen** verwacht.  
+
+
+| Kwaliteitscriterium        | Omschrijving                                                                                                              |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Focus op Sprintdoel        | De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates.       |
+| Actiegericht karakter      | De meeting leidt tot een concreet plan voor de komende werkdag en maakt zichtbaar hoe het Sprint Backlog wordt aangepast. |
+| Professionele samenwerking | Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar.                            |
+| Zelforganisatie            | Het team stuurt zichzelf bij zonder afhankelijk te zijn van externe sturing.                                              |
+| Feedback benutten          | Ontvangen feedback wordt concreet verwerkt in verbeteracties.                                                             |

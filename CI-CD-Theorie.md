@@ -27,8 +27,6 @@ wordt het:
 
 Maar een systeem dat bouwt en tests haalt, is nog niet automatisch productie-klaar. Daar begint Continuous Delivery.
 
-
-
 ## 2. Continuous Delivery
 
 Continuous Delivery betekent dat de software op elk moment in een staat verkeert waarin deze veilig naar productie kan worden gebracht. Het gaat dus niet alleen om werkende code, maar om een releasable systeem.
@@ -56,8 +54,6 @@ Continuous Delivery betekent dus:
 > We kunnen op elk moment releasen.  
 > Of we het doen, is een bewuste keuze.
 
-
-
 ## 3. DTAP binnen Continuous Delivery
 
 Veel organisaties werken met een DTAP-structuur: Development, Test, Acceptance en Production.
@@ -77,8 +73,6 @@ In een volwassen proces:
 Het doel is dat Production geen “speciale omgeving” meer is waarvoor aparte handelingen nodig zijn. Het moet simpelweg de volgende stap zijn in dezelfde keten.
 
 Dat verkleint het risico dat productie zich anders gedraagt dan de eerdere omgevingen.
-
-
 
 ## 4. Infrastructure as Code
 
@@ -110,7 +104,23 @@ Het voordeel daarvan is groot:
 
 Infrastructure as Code zorgt ervoor dat infrastructuur niet langer een handmatige en foutgevoelige activiteit is, maar onderdeel wordt van hetzelfde gecontroleerde proces als de software zelf.
 
+## 5. De “stop-the-line” mentaliteit
 
+Een essentieel cultureel element binnen CI en Continuous Delivery is de zogenaamde **stop-the-line mentaliteit**.
+
+Dit principe komt oorspronkelijk uit de Lean manufacturing. Het idee is eenvoudig: als er een probleem optreedt in de productielijn, wordt de lijn stilgelegd totdat het probleem is opgelost.
+
+Toegepast op software betekent dit:
+
+Als de build faalt of een test rood wordt, stopt het team met het ontwikkelen van nieuwe functionaliteit totdat de pipeline weer groen is.
+
+Dit klinkt streng, maar het voorkomt een belangrijk probleem: normalisatie van fouten. Wanneer teams gewend raken aan een kapotte build, verliezen ze vertrouwen in hun feedbackmechanisme. Nieuwe fouten worden moeilijker te herleiden, technische schuld groeit en de kwaliteit daalt.
+
+Een stop-the-line mentaliteit zegt:
+
+> Een kapotte pipeline is een noodsituatie.
+
+Het is geen bijzaak en geen taak voor “later”. Het herstellen van de betrouwbaarheid van het systeem heeft prioriteit boven nieuwe features. Dit vraagt discipline en gezamenlijke verantwoordelijkheid. Het betekent ook dat kwaliteit niet wordt gezien als een aparte fase, maar als een continue activiteit.
 
 ## 6. Continuous Deployment
 
@@ -135,8 +145,6 @@ Dit vereist een extreem hoog vertrouwen in:
 Continuous Deployment werkt vooral goed bij systemen waar kleine, frequente wijzigingen mogelijk zijn en waar snelle feedback van gebruikers belangrijk is.
 
 Het is niet altijd geschikt voor sterk gereguleerde omgevingen of systemen met formele goedkeuringsprocedures.
-
-
 
 ## 7. Samenvattend verschil
 
