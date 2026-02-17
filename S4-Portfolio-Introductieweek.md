@@ -1,11 +1,11 @@
 # De introductieweek
 
-| Portfolio item                                                                                                             | LU1<br>Onderzoekend | LU2<br>Organiserend | LU3<br>Interactief | LU4<br>Lerend | LU5<br>Architectuur | LU6<br>Realiseren | LU7<br>Devops | LU8<br>ISO |
-| -------------------------------------------------------------------------------------------------------------------------- | ------------------- | ------------------- | ------------------ | ------------- | ------------------- | ----------------- | ------------- | ---------- |
-| [1. Het Teamcontract](#portfolio-item--teamcontract)                                                                       |                     | X                   | X                  |               |                     |                   |               |            |
-| [2. Peerfeedback - Lingo specificaties](#portfolio-item---peerfeedback-lingo-specificaties)                                |                     |                     | X                  |               |                     | X                 |               |            |
-| [3. Lingo opdracht 4 - Beste implementatie kiezen](#portfolio-item---peerfeedback-lingo-specificaties)                     |                     |                     | X                  |               |                     | X                 |               |            |
-| [4. Lingo opdracht 5 en 6 - Beste implementatie kiezen](#portfolio-item--lingo-opdracht-5--6---beste-implementatie-kiezen) |                     |                     | X                  |               |                     | X                 |               |            |
+| Portfolio item                                                                                                | LU1<br>Onderzoekend | LU2<br>Organiserend | LU3<br>Interactief | LU4<br>Lerend | LU5<br>Architectuur | LU6<br>Realiseren | LU7<br>Devops | LU8<br>ISO |
+| ------------------------------------------------------------------------------------------------------------- | ------------------- | ------------------- | ------------------ | ------------- | ------------------- | ----------------- | ------------- | ---------- |
+| [1. Het Teamcontract](#1-teamcontract)                                                                        |                     | X                   | X                  |               |                     |                   |               |            |
+| [2. Peerfeedback - Lingo specificaties](#2-peerfeedback-lingo-specificaties)                                  |                     |                     | X                  |               |                     | X                 |               |            |
+| [3. Lingo opdracht 4 - Beste implementatie kiezen](#3-lingo-opdracht-4---beste-implementatie-kiezen)          |                     |                     | X                  |               |                     | X                 |               |            |
+| [4. Lingo opdracht 5 en 6 - Beste implementatie kiezen](k#4-lingo-opdracht-5--6---beste-implementatie-kiezen) |                     |                     | X                  |               |                     | X                 |               |            |
 
 ### 1. Teamcontract
 
