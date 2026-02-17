@@ -233,6 +233,34 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 - Heldere en volledige documentatie (denk aan notulen, bevestigingsmails, etc.)
 
+### Refinement meeting
+
+| Kwaliteitscriterium                                    | Omschrijving                                                                                                                                                                                                                  |
+| ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Heldere en professioneel geformuleerde backlog-items   | De backlog-items zijn eenduidig, concreet en begrijpelijk geformuleerd. User stories volgen een logische structuur, bugs zijn reproduceerbaar beschreven en technical debt-items maken duidelijk waarom verbetering nodig is. |
+| Duidelijk onderscheid tussen typen werk                | Er is zichtbaar onderscheid gemaakt tussen user stories, bugs, technical debt (en eventueel spikes). Het gekozen type past inhoudelijk bij het werk en is correct gelabeld en gestructureerd in GitHub.                       |
+| Concreet en toetsbaar geformuleerde acceptatiecriteria | Acceptatiecriteria zijn specifiek, controleerbaar en maken duidelijk wanneer een item “done” is. Ze voorkomen interpretatieverschillen tijdens de sprint.                                                                     |
+| Inhoudelijke diepgang tijdens refinement               | Discussies tijdens refinement gaan over scope, afhankelijkheden, risico’s en haalbaarheid. Er wordt zichtbaar nagedacht over wat het werk precies inhoudt en waar onduidelijkheden zitten.                                    |
+| Logische en navolgbare relatieve schatting             | De gekozen story points zijn consistent en onderbouwd. Uitschieters zijn besproken en leiden tot gedeeld begrip binnen het team. De schatting toont inzicht in relatieve complexiteit.                                        |
+| Samenhang en afhankelijkheden expliciet gemaakt        | Afhankelijkheden tussen stories zijn herkend en benoemd. De backlog toont logische volgordelijkheid en voorkomt dat onvoorbereid werk in de sprint terechtkomt.                                                               |
+| Professionele inrichting van GitHub backlog            | De backlog is overzichtelijk ingericht met duidelijke titels, labels, templates en structuur. Het geheel oogt als een professioneel werkbord dat direct uitvoerbaar is.                                                       |
+
+
+
+### Refinement meeting
+
+| Kwaliteitscriterium                           | Omschrijving                                                                                                                                                                           |
+| --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Duidelijk en betekenisvol sprintdoel          | Het sprintdoel beschrijft helder de beoogde waarde of het centrale thema van de sprint. Het is richtinggevend en meer dan een opsomming van losse stories.                             |
+| Realistische selectie op basis van capaciteit | De geselecteerde stories sluiten logisch aan bij de beschikbare capaciteit (velocity of onderbouwde inschatting). Er is zichtbaar nagedacht over haalbaarheid en eventuele buffer.     |
+| Logische samenhang tussen geselecteerde items | De gekozen sprint-items versterken elkaar en dragen gezamenlijk bij aan het sprintdoel. Afhankelijkheden zijn herkend en logisch geordend.                                             |
+| Bewuste afwegingen en onderbouwing van keuzes | Het team kan uitleggen waarom bepaalde stories wél en andere niet zijn opgenomen in de sprint. De keuzes zijn navolgbaar en professioneel beargumenteerd.                              |
+| Expliciete en gedragen sprintcommitment       | Het team heeft bewust een commitment uitgesproken. Er is zichtbaar aandacht geweest voor een confidence check en ieders stem is gehoord.                                               |
+| Professionele inrichting van het scrumboard   | Het GitHub-bord is overzichtelijk ingericht met duidelijke kolommen, correcte plaatsing van items en herkenbare sprintafbakening. Het bord is direct uitvoerbaar als werkinstrument.   |
+| Transparantie in backlog en sprintgrens       | Het onderscheid tussen product backlog en sprint backlog is duidelijk zichtbaar. Niet-geselecteerde items blijven overzichtelijk en geprioriteerd in de backlog staan.                 |
+| Aandacht voor risico’s en onzekerheden        | Het team toont bewustzijn van mogelijke risico’s, afhankelijkheden of onzekerheden en houdt hier rekening mee in planning of buffer.                                                   |
+| Effectieve besluitvorming en teaminteractie   | De planningmeeting laat zien dat het team professioneel samenwerkt: discussies zijn inhoudelijk, besluitvorming is gestructureerd en dominante of stille rollen worden goed gemanaged. |
+
 ---
 
 ## 4. Overdrachts- en intake documenten

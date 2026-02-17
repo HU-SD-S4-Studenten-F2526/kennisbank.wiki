@@ -4,13 +4,12 @@
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [1. interview met de opdrachtgever](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio#dp-portfolio-item-interview-met-de-opdrachtgever)                                       |     |     | X   |     |     | X   |     |     |
 | 2. Portfolioitem - Analyse en globale planning                                                                                                                                                       |     |     |     |     |     |     |     |     |
-| 3. User Stories                                                                                                                                                                                      |     |     |     |     |     |     |     |     |
+| 3. De Refinement Meeting                                                                                                                                                                             |     |     |     |     |     |     |     |     |
 | [4. Portfolio Item - De planning meeting](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio#dp-portfolio-item-de-planning-meeting)                                            |     |     |     |     |     |     |     |     |
 | 5. De Standup meeting                                                                                                                                                                                |     |     |     |     |     |     |     |     |
-| 6. De Refinement Meeting                                                                                                                                                                             |     |     |     |     |     |     |     |     |
-| [7. Portfolio Item - de Retro](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio#dp-portfolio-item-de-retro)                                                                  |     |     |     |     |     |     |     |     |
-| [8. Portfolio Item - de Review sessie](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio#dp-portfolio-item-de-review-sessie)                                                  |     |     |     |     |     |     |     |     |
-| [9. Portfolio Item - feedback geven op gemaakte stories](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio#dp-portfolio-item-feedback-geven-en-ontvangen-op-gemaakte-stories) |     |     |     |     |     |     |     |     |
+| [6. Portfolio Item - de Retro](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio#dp-portfolio-item-de-retro)                                                                  |     |     |     |     |     |     |     |     |
+| [7. Portfolio Item - de Review sessie](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio#dp-portfolio-item-de-review-sessie)                                                  |     |     |     |     |     |     |     |     |
+| [8. Portfolio Item - feedback geven op gemaakte stories](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio#dp-portfolio-item-feedback-geven-en-ontvangen-op-gemaakte-stories) |     |     |     |     |     |     |     |     |
 
 ## 1. interview met de opdrachtgever
 
@@ -44,7 +43,7 @@ Refinement
 
 ---
 
-## 2. Portfolioitem - Analyse en globale planning
+## 2. Analyse en globale planning
 
 ## Vorm van de opdracht
 
@@ -73,3 +72,289 @@ Na afronding van deze opdracht hebben jullie: 
 ## Wat is het resultaat
 
 Een document van maximaal 3 pagina’s, A4-formaat, waarin alle elementen verwerkt zijn. Het document kan gebruikt worden als bewijs voor de leeruitkomsten analyseren en organiserend vermogen.
+
+---
+
+## 3. De Refinement Meeting
+
+### Vorm van de opdracht
+
+Een zichtbaar verbeterde en professioneel ingerichte product backlog in GitHub, met toelichting in een vorm naar keuze.
+
+### Wie werken er mee
+
+Jijzelf en je projectteam (medestudenten). Jullie zijn gezamenlijk verantwoordelijk voor de kwaliteit van de refinement en de professionaliteit van de backlog.
+
+### Wat ga je doen
+
+Je voert als team een refinement uit op de items in jullie product backlog. Het doel is niet alleen schatten, maar vooral: **kwaliteit aanbrengen in jullie werkvoorraad**.
+
+Tijdens deze refinement:
+
+#### 1. Verbeter je de inhoud van stories
+
+- Controleer je of items helder, afgebakend en testbaar zijn.
+
+- Formuleer of verbeter je acceptatiecriteria.
+
+- Maak je afhankelijkheden expliciet.
+
+- Verduidelijk je onduidelijkheden door gerichte vragen te stellen.
+
+#### 2. Maak je onderscheid tussen verschillende soorten backlog-items
+
+Je denkt expliciet na over het type werk dat je toevoegt of verbetert:
+
+- **User stories** (functionaliteit vanuit gebruikersperspectief)
+
+- **Bugs** (fouten die hersteld moeten worden)
+
+- **Technical debt** (technische verbeteringen of refactorings)
+
+- Eventueel: spikes of onderzoekstaken
+
+Je zorgt dat:
+
+- Het type item duidelijk herkenbaar is (bijv. via labels).
+
+- Het juiste template wordt gebruikt in GitHub (bijv. bug template, story template).
+
+- De beschrijving past bij het soort werk.
+
+#### 3. Gebruik je passende templates in GitHub
+
+- Voor een **user story**: “Als … wil ik … zodat …”
+
+- Voor een **bug**: reproduceerbaar probleem + verwacht gedrag
+
+- Voor **technical debt**: waarom dit belangrijk is voor kwaliteit, onderhoudbaarheid of performance
+
+#### 4. Schat je relatief met planning poker
+
+- Gebruik een gezamenlijke baseline.
+
+- Werk met Fibonacci.
+
+- Licht uitschieters toe.
+
+- Kom tot een gedragen teaminschatting.
+
+Na afronding van deze opdracht hebben jullie:
+
+- Een opgeschoonde en gestructureerde backlog.
+
+- Duidelijk onderscheid tussen verschillende typen werk.
+
+- Professioneel geformuleerde backlog-items.
+
+- Relatieve schattingen per item.
+
+- Meer gedeeld begrip van aankomend werk.
+
+- Inzicht in hoe refinement bijdraagt aan voorspelbaarheid en kwaliteit.
+
+### Wat is het resultaat
+
+#### Verplicht onderdeel
+
+In het portfolio staat **minimaal één screenshot van jullie GitHub backlog**, waarop zichtbaar is:
+
+- Verschillende typen items (bijv. labels voor story, bug, technical debt)
+
+- Duidelijke titels en beschrijvingen
+
+- Story points of relatieve schattingen
+
+- Professionele inrichting
+
+#### Daarnaast kies je één van de volgende vormen:
+
+**Optie 1 – Document (maximaal 2 pagina’s)**  
+Beschrijf:
+
+- Wat jullie hebben verbeterd aan bestaande stories
+
+- Welke typen werk jullie onderscheiden
+
+- Hoe templates helpen bij kwaliteit
+
+- Twee voorbeelden van inhoudelijke verbeteringen
+
+- Wat jullie geleerd hebben over refinement
+
+**Optie 2 – Video (ongeveer 5 minuten)**  
+Laat jullie backlog zien en licht toe:
+
+- Hoe jullie onderscheid maken tussen story, bug en technical debt
+
+- Hoe jullie templates gebruiken
+
+- Welke verbeteringen zijn doorgevoerd
+
+- Wat planning poker heeft opgeleverd
+
+**Optie 3 – Screenshot + geschreven toelichting**  
+Toon de backlog en geef een beknopte maar inhoudelijke toelichting op:
+
+- De structuur en labels
+
+- De gekozen templates
+
+- De kwaliteit van acceptatiecriteria
+
+- De belangrijkste leerpunten
+
+#### Reflectie
+
+Beantwoord kort:
+
+- Wat maakt een backlog-item volgens jullie “refined genoeg”?
+
+- Wanneer is iets nog niet klaar voor de sprint?
+
+- Welke discussies waren inhoudelijk waardevol?
+
+- Waar zat de meeste onduidelijkheid?
+
+### Inspiratie
+
+Les 3
+
+[Product backlog refinement explained - scrum.org]([Product Backlog Refinement explained (1/3) | Scrum.org](https://www.scrum.org/resources/blog/product-backlog-refinement-explained-13?utm_source=google&utm_medium=adwords&utm_id=psmii&adgroup={groupid}&gad_source=1&gad_campaignid=21115698175&gbraid=0AAAAADyZLu9uTzlQJHkYuMIV4GXepJt8u&gclid=CjwKCAiAwNDMBhBfEiwAd7ti1IrrgwLphE56z_n2IouyL_CGL47Z68uT8stFvEDPWhhffvidK6tZVxoCOzYQAvD_BwE))
+
+[Een Definition of Ready]([Ready or Not? Demystifying the Definition of Ready in Scrum | Scrum.org](https://www.scrum.org/resources/blog/ready-or-not-demystifying-definition-ready-scrum?utm_source=google&utm_medium=adwords&utm_id=psmii&adgroup={groupid}&gad_source=1&gad_campaignid=20486179855&gbraid=0AAAAADyZLu9nw1B1DX5IAySEyPugy0sgx&gclid=CjwKCAiAwNDMBhBfEiwAd7ti1Abvq2QM2emBvGBC8qssAfCebjOMrzLTWLby4mFsw_BkmaO3y46ZGRoCp24QAvD_BwE))
+
+[INVEST]([INVEST in Good Stories, and SMART Tasks - XP123](https://xp123.com/invest-in-good-stories-and-smart-tasks/))
+
+[GitHub issue template for your repository](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
+
+### Criteria
+
+| Kwaliteitscriterium                                    | Omschrijving                                                                                                                                                                                                                  |
+| ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Heldere en professioneel geformuleerde backlog-items   | De backlog-items zijn eenduidig, concreet en begrijpelijk geformuleerd. User stories volgen een logische structuur, bugs zijn reproduceerbaar beschreven en technical debt-items maken duidelijk waarom verbetering nodig is. |
+| Duidelijk onderscheid tussen typen werk                | Er is zichtbaar onderscheid gemaakt tussen user stories, bugs, technical debt (en eventueel spikes). Het gekozen type past inhoudelijk bij het werk en is correct gelabeld en gestructureerd in GitHub.                       |
+| Concreet en toetsbaar geformuleerde acceptatiecriteria | Acceptatiecriteria zijn specifiek, controleerbaar en maken duidelijk wanneer een item “done” is. Ze voorkomen interpretatieverschillen tijdens de sprint.                                                                     |
+| Inhoudelijke diepgang tijdens refinement               | Discussies tijdens refinement gaan over scope, afhankelijkheden, risico’s en haalbaarheid. Er wordt zichtbaar nagedacht over wat het werk precies inhoudt en waar onduidelijkheden zitten.                                    |
+| Logische en navolgbare relatieve schatting             | De gekozen story points zijn consistent en onderbouwd. Uitschieters zijn besproken en leiden tot gedeeld begrip binnen het team. De schatting toont inzicht in relatieve complexiteit.                                        |
+| Samenhang en afhankelijkheden expliciet gemaakt        | Afhankelijkheden tussen stories zijn herkend en benoemd. De backlog toont logische volgordelijkheid en voorkomt dat onvoorbereid werk in de sprint terechtkomt.                                                               |
+| Professionele inrichting van GitHub backlog            | De backlog is overzichtelijk ingericht met duidelijke titels, labels, templates en structuur. Het geheel oogt als een professioneel werkbord dat direct uitvoerbaar is.                                                       |
+
+---
+
+## 4. Sprint Planning
+
+### Vorm van de opdracht
+
+Een visueel en onderbouwd sprintplan, vastgelegd in GitHub Projects, met aanvullende toelichting in een vorm naar keuze.
+
+### Wie werken er mee
+
+Jijzelf en je projectteam (medestudenten). Jullie zijn gezamenlijk verantwoordelijk voor het maken van realistische keuzes, de inrichting van het scrumboard en het uitspreken van een sprint commitment.
+
+### Wat ga je doen
+
+Op basis van de gerefinede en geschatte stories voer je een sprint planning uit.
+
+Tijdens deze planning:
+
+- Bepaal je hoeveel story points jullie aankunnen (op basis van eerdere sprint(s) of een onderbouwde inschatting).
+
+- Selecteer je stories tot ongeveer deze capaciteit.
+
+- Houd je bewust een kleine buffer voor onvoorzien werk.
+
+- Controleer je afhankelijkheden.
+
+- Formuleer je een concreet sprintdoel.
+
+- Doe je een expliciete confidence check: durft iedereen deze sprint aan?
+
+Vervolgens richt je jullie **GitHub scrumboard** in voor de nieuwe sprint:
+
+- Er is een duidelijke sprint-backlog.
+
+- De geselecteerde stories staan klaar voor uitvoering.
+
+- De benodigde kolommen (bijv. To do – In progress – Review – Done) zijn ingericht.
+
+- Stories zijn logisch geordend en voorzien van relevante informatie (bijv. story points, labels).
+
+- De sprint is duidelijk herkenbaar als afzonderlijke iteratie.
+
+Na afronding van deze opdracht hebben jullie:
+
+- Een realistische sprintplanning.
+
+- Een duidelijke sprint-backlog.
+
+- Een zichtbaar ingericht scrumboard in GitHub.
+
+- Een concreet sprintdoel.
+
+- Een gezamenlijk uitgesproken sprint commitment.
+
+### Wat is het resultaat
+
+#### Verplicht onderdeel
+
+In het portfolio staat **minimaal één screenshot van het GitHub scrumboard** waarop zichtbaar is:
+
+- De ingerichte lanes/kolommen
+
+- De geselecteerde sprint-items
+
+- De backlog voor de volgende sprint
+
+#### Daarnaast kies je met je team één van de volgende vormen:
+
+**Optie 1 – Document (maximaal 2 pagina’s)**  
+Een geschreven toelichting waarin jullie beschrijven:
+
+- Waarom deze stories zijn geselecteerd
+
+- Hoe jullie tot de puntentelling en selectie zijn gekomen
+
+- Wat het sprintdoel is
+
+- Hoe het besluitvormingsproces verliep
+
+- In hoeverre iedereen vertrouwen had in de commitment
+
+**Optie 2 – Video (ongeveer 5 minuten)**  
+Een opname waarin jullie:
+
+- Het scrumboard laten zien
+
+- De inrichting toelichten
+
+- De gemaakte keuzes onderbouwen
+
+- Het sprintdoel uitleggen
+
+- Reflecteren op het commitment
+
+**Optie 3 – Screenshot + geschreven toelichting**  
+Een screenshot van het scrumboard met een beknopte maar inhoudelijke toelichting op:
+
+- De inrichting van het bord
+
+- De selectie van stories
+
+- Het sprintdoel
+
+- De gemaakte keuzes en afwegingen
+
+### Criteria
+
+| Kwaliteitscriterium                           | Omschrijving                                                                                                                                                                           |
+| --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Duidelijk en betekenisvol sprintdoel          | Het sprintdoel beschrijft helder de beoogde waarde of het centrale thema van de sprint. Het is richtinggevend en meer dan een opsomming van losse stories.                             |
+| Realistische selectie op basis van capaciteit | De geselecteerde stories sluiten logisch aan bij de beschikbare capaciteit (velocity of onderbouwde inschatting). Er is zichtbaar nagedacht over haalbaarheid en eventuele buffer.     |
+| Logische samenhang tussen geselecteerde items | De gekozen sprint-items versterken elkaar en dragen gezamenlijk bij aan het sprintdoel. Afhankelijkheden zijn herkend en logisch geordend.                                             |
+| Bewuste afwegingen en onderbouwing van keuzes | Het team kan uitleggen waarom bepaalde stories wél en andere niet zijn opgenomen in de sprint. De keuzes zijn navolgbaar en professioneel beargumenteerd.                              |
+| Expliciete en gedragen sprintcommitment       | Het team heeft bewust een commitment uitgesproken. Er is zichtbaar aandacht geweest voor een confidence check en ieders stem is gehoord.                                               |
+| Professionele inrichting van het scrumboard   | Het GitHub-bord is overzichtelijk ingericht met duidelijke kolommen, correcte plaatsing van items en herkenbare sprintafbakening. Het bord is direct uitvoerbaar als werkinstrument.   |
+| Transparantie in backlog en sprintgrens       | Het onderscheid tussen product backlog en sprint backlog is duidelijk zichtbaar. Niet-geselecteerde items blijven overzichtelijk en geprioriteerd in de backlog staan.                 |
+| Aandacht voor risico’s en onzekerheden        | Het team toont bewustzijn van mogelijke risico’s, afhankelijkheden of onzekerheden en houdt hier rekening mee in planning of buffer.                                                   |
+| Effectieve besluitvorming en teaminteractie   | De planningmeeting laat zien dat het team professioneel samenwerkt: discussies zijn inhoudelijk, besluitvorming is gestructureerd en dominante of stille rollen worden goed gemanaged. |
