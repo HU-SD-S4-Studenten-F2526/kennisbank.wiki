@@ -100,6 +100,34 @@ De criteria worden gebruikt door studenten én beoordelaars.
   - When
   - Then
 
+
+
+### Unit testen
+
+**Testontwerp (inhoudelijk)**
+
+- **Volledige paddekking in gedrag:** happy path, alternatieve paden en foutpaden zijn expliciet getest.
+
+- **Equivalentieklassen & grenswaarden zijn zichtbaar gebruikt:** je laat (bijv. in een klein tabelletje) zien welke klassen je hebt gekozen en welke grenswaarden je test (net binnen/net buiten).
+
+- **Geen “over-testen”:** je test niet “alle waarden”, maar de **unieke gedragingen**.
+
+**Testkwaliteit (technisch)**
+
+- Elke test volgt **Arrange–Act–Assert (Hoare/3A’s)** en is klein en doelgericht.
+
+- Tests voldoen aantoonbaar aan **FIRSTT** (snel, geïsoleerd, herhaalbaar, self-validating, timely).
+
+- Je vermijdt duidelijke **test smells** (obscure tests, conditionele testlogica, assertion roulette, flaky tests).
+
+**Professionele werkwijze**
+
+- Werk is gekoppeld aan een **issue/story** en traceerbaar via **commits + PR**.
+
+- Je toont **feedback & verbetering**: wat was de feedback, wat heb je aangepast, en wat heb je geleerd.
+
+- Als jullie coverage checks hebben: je toont dat je wijziging de **coverage niet verlaagt**.
+
 ---
 
 ## 2. Architectuurdocument
@@ -244,8 +272,6 @@ De criteria worden gebruikt door studenten én beoordelaars.
 | Logische en navolgbare relatieve schatting             | De gekozen story points zijn consistent en onderbouwd. Uitschieters zijn besproken en leiden tot gedeeld begrip binnen het team. De schatting toont inzicht in relatieve complexiteit.                                        |
 | Samenhang en afhankelijkheden expliciet gemaakt        | Afhankelijkheden tussen stories zijn herkend en benoemd. De backlog toont logische volgordelijkheid en voorkomt dat onvoorbereid werk in de sprint terechtkomt.                                                               |
 | Professionele inrichting van GitHub backlog            | De backlog is overzichtelijk ingericht met duidelijke titels, labels, templates en structuur. Het geheel oogt als een professioneel werkbord dat direct uitvoerbaar is.                                                       |
-
-
 
 ### Refinement meeting
 

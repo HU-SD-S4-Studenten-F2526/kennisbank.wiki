@@ -111,8 +111,4 @@ Beantwoord met je team de volgende vragen:
 
 4. Is Continuous Deployment realistisch voor ons project?
 
-
-
 Verwerkt de antwoorden op je vragen in het je CI/CD strategie document dat hoort bij dit portfolio item: [S4 Portfolio CI CD · CI/CD Strategie.](S4-Portfolio-CI-CD#portfolio-item---cicd-strategie-voor-je-project)
-
-
