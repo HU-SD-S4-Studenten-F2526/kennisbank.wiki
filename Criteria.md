@@ -100,8 +100,6 @@ De criteria worden gebruikt door studenten én beoordelaars.
   - When
   - Then
 
-
-
 ### Unit testen
 
 **Testontwerp (inhoudelijk)**
@@ -119,6 +117,8 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Tests voldoen aantoonbaar aan **FIRSTT** (snel, geïsoleerd, herhaalbaar, self-validating, timely).
 
 - Je vermijdt duidelijke **test smells** (obscure tests, conditionele testlogica, assertion roulette, flaky tests).
+
+- Mocks zijn correct en bewust gebruikt.
 
 **Professionele werkwijze**
 

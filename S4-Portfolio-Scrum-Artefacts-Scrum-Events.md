@@ -371,14 +371,10 @@ De stand-up moet het **team helpen het Sprintdoel te behalen**. De meeting is er
 
 Per sprint leveren jullie **één reflectie** op waarin jullie laten zien hoe jullie de stand-up inzetten als professioneel instrument.
 
-
-
 ### Wie werken er mee
 
 Jijzelf en je projectteam (de Developers).  
 Jullie zijn gezamenlijk verantwoordelijk voor de kwaliteit, effectiviteit en professionaliteit van jullie stand-ups.
-
-
 
 ### Wat ga je doen
 
@@ -441,7 +437,6 @@ Per sprint staat in het portfolio een **korte reflectie (maximaal 1 pagina)** wa
 - Wat het effect daarvan was
 
 Er worden **geen notulen, screenshots of aanwezigheidsbewijzen** verwacht.  
-
 
 | Kwaliteitscriterium        | Omschrijving                                                                                                              |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------- |

@@ -4,6 +4,10 @@
 | --------------------- | ---------------- | ---------------- | --------------- | ---------- | ---------------- | -------------- | ---------- | ------- |
 | 1. Unit testen domein |                  |                  |                 |            |                  | X              |            |         |
 
+## 
+
+---
+
 ## 1. Unittesten domein
 
 ### Vorm van de opdracht
@@ -26,7 +30,7 @@ Een portfolio-item waarin je aantoont dat je domeinlogica in de backend test met
 
 Jijzelf en je projectteam (medestudenten). Jullie zijn gezamenlijk verantwoordelijk voor de kwaliteit van de codebase, maar in dit item laat jij vooral jouw eigen bijdrage en leerproces zien. 
 
-### Wat
+### Wat doe je
 
 Je kiest een **story/issue** waarin domeinlogica wordt geïmplementeerd of aangepast.
 
@@ -96,7 +100,23 @@ Een professioneel uitgewerkte story met unit tests waarin:
 
 - (Indien van toepassing) de coverage minimaal gelijk is gebleven.
 
-### 
+### Portfolio activiteit:
+
+Story
+
+### Inspiratie
+
+http://xunitpatterns.com/
+
+Quality Management les 3 en 4
+
+[Kennisbank: Testpaden, Equivalentieklassen en grenswaarden](Testpaden-Equivalentieklassen-en-grenswaarden)
+
+[Kennisbank: Line, branch en mutation coverage](Workshop-Line-Branch-Mutation-Coverage)
+
+[Testing General Rules Through Property-Based Tests - A. Rothuis](https://www.arothuis.nl/posts/property-based-testing-rock-paper-scissors/)
+
+
 
 ### Kwaliteitscriteria (waaraan moet dit item voldoen)
 
@@ -121,7 +141,11 @@ Een professioneel uitgewerkte story met unit tests waarin:
 - Werk is gekoppeld aan een **issue/story** en traceerbaar via **commits + PR**.
 
 - Je toont **feedback & verbetering**: wat was de feedback, wat heb je aangepast, en wat heb je geleerd.
-  
-  
 
 - Als jullie coverage checks hebben: je toont dat je wijziging de **coverage niet verlaagt**.
+
+
+
+---
+
+
