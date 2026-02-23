@@ -6,7 +6,7 @@
 | [2. Portfolioitem - Analyse en globale planning](#2-analyse-en-globale-planning)                                                                               |                  | X                | X               |            |                  | X              |            |         |
 | [3. De Refinement Meeting](#3-de-refinement-meeting)                                                                                                           |                  | X                | X               |            |                  | X              |            |         |
 | [4. Portfolio Item - De planning meeting](#4-sprint-planning)                                                                                                  |                  | X                | X               |            |                  |                |            |         |
-| 5. De Standup meeting                                                                                                                                          |                  | X                | X               |            |                  |                |            |         |
+| [5. De Standup meeting](#5-de-standup--daily-scrum)                                                                                                            |                  | X                | X               |            |                  |                |            |         |
 | [6. Portfolio Item - de Retro]()                                                                                                                               |                  |                  |                 | X          |                  |                | X          |         |
 | [7. Portfolio Item - de Review sessie]()                                                                                                                       |                  |                  | X               |            |                  |                | X          |         |
 | [8. Portfolio Item - feedback geven op gemaakte stories]()                                                                                                     |                  |                  |                 |            |                  |                |            |         |
@@ -365,11 +365,7 @@ Een screenshot van het scrumboard met een beknopte maar inhoudelijke toelichting
 
 ### Vorm van de opdracht
 
-Een professionele uitvoering van de **Daily Scrum (stand-up)** gedurende de sprint, met één korte reflectie per sprint in het portfolio waarin jullie de kwaliteit en ontwikkeling van jullie stand-ups beschrijven.
-
-De stand-up moet het **team helpen het Sprintdoel te behalen**. De meeting is er niet voor de docent en hoeft niet administratief bewezen te worden. Er worden geen notulen of verslagen per dag verwacht.
-
-Per sprint leveren jullie **één reflectie** op waarin jullie laten zien hoe jullie de stand-up inzetten als professioneel instrument.
+Per sprint lever je een keer een nieuwe versie van het vrije tekstveld onder de activiteit "Standup" op. Hier voeg je het feedbackformulier toe als attachment of beschrijf je welke feedback jouw team heeft gekregen op de standup. Ook verwoord je kort wat je van de feedback vond en ermee hebt gedaan.
 
 ### Wie werken er mee
 
@@ -390,7 +386,7 @@ Deze stand-up is gebaseerd op de Daily Scrum uit het Scrum-framework:
 
 Concreet betekent dit dat jullie stand-up:
 
-- maximaal 15 minuten duurt
+- maximaal 15 minuten duurt 
 
 - plaatsvindt op iedere werkdag
 
@@ -406,7 +402,7 @@ De Daily Scrum is niet het enige moment waarop jullie mogen bijsturen. Gedurende
 
 ### Feedbackmoment
 
-Minimaal één keer per sprint organiseren jullie **gerichte feedback op jullie stand-up**.
+Minimaal één keer per sprint organiseren jullie gerichte feedback op jullie stand-up.
 
 Dit kan feedback zijn van:
 
@@ -422,26 +418,30 @@ De feedback gebruik je om jullie stand-up concreet te verbeteren.
 
 ### Wat is het resultaat
 
-Per sprint staat in het portfolio een **korte reflectie (maximaal 1 pagina)** waarin jullie beschrijven:
+Je team heeft iedere werkdag een standup uitgevoerd.
 
-- Hoe jullie stand-up bijdroeg aan het behalen van het Sprintdoel
+Je hebt minimaal 1x per sprint feedback gekregen op een van deze standup.
 
-- Wat goed werkte in jullie aanpak
+Je voegt een korte reflectie op deze feedback toe aan je portfolio.
 
-- Welke belemmeringen zichtbaar werden
 
-- Welke feedback jullie hebben ontvangen
 
-- Welke concrete verbeteractie jullie hebben ingezet
+### Inspiratie
 
-- Wat het effect daarvan was
+[Scrum Guide | Scrum Guides](https://scrumguides.org/scrum-guide.html#daily-scrum)
 
-Er worden **geen notulen, screenshots of aanwezigheidsbewijzen** verwacht.  
+https://medium.com/no-more-cargo-cult-agile/how-elmo-can-we-useful-for-you-and-your-team-89ed3aad82be
 
-| Kwaliteitscriterium        | Omschrijving                                                                                                              |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Focus op Sprintdoel        | De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates.       |
-| Actiegericht karakter      | De meeting leidt tot een concreet plan voor de komende werkdag en maakt zichtbaar hoe het Sprint Backlog wordt aangepast. |
-| Professionele samenwerking | Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar.                            |
-| Zelforganisatie            | Het team stuurt zichzelf bij zonder afhankelijk te zijn van externe sturing.                                              |
-| Feedback benutten          | Ontvangen feedback wordt concreet verwerkt in verbeteracties.                                                             |
+
+
+
+
+### Criteria
+
+| Kwaliteitscriterium        | Omschrijving                                                                                                             |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Focus op Sprintdoel        | De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates.      |
+| Actiegericht karakter      | De meeting leidt tot een concreet plan voor de komende werkdag en maakt zichtbaar hoe de Sprint Backlog wordt aangepast. |
+| Professionele samenwerking | Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar.                           |
+| Zelforganisatie            | Het team stuurt zichzelf bij zonder afhankelijk te zijn van externe sturing.                                             |
+| Feedback benutten          | Ontvangen feedback wordt concreet verwerkt in verbeteracties.                                                            |
