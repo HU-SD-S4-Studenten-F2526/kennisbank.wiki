@@ -1,8 +1,9 @@
 # De Codebase
 
-| Portfolio item        | LU1 Onderzoekend | LU2 Organiserend | LU3 Interactief | LU4 Lerend | LU5 Architectuur | LU6 Realiseren | LU7 DevOps | LU8 ISO |
-| --------------------- | ---------------- | ---------------- | --------------- | ---------- | ---------------- | -------------- | ---------- | ------- |
-| 1. Unit testen domein |                  |                  |                 |            |                  | X              |            |         |
+| Portfolio item                                | LU1 Onderzoekend | LU2 Organiserend | LU3 Interactief | LU4 Lerend | LU5 Architectuur | LU6 Realiseren | LU7 DevOps | LU8 ISO |
+| --------------------------------------------- | ---------------- | ---------------- | --------------- | ---------- | ---------------- | -------------- | ---------- | ------- |
+| [1. Unit testen domein](#1-unittesten-domein) |                  |                  |                 |            |                  | X              |            |         |
+| 2. Unittesten Service laag                    |                  |                  |                 |            |                  | X              |            |         |
 
 ## 
 
@@ -116,8 +117,6 @@ Quality Management les 3 en 4
 
 [Testing General Rules Through Property-Based Tests - A. Rothuis](https://www.arothuis.nl/posts/property-based-testing-rock-paper-scissors/)
 
-
-
 ### Kwaliteitscriteria (waaraan moet dit item voldoen)
 
 **Testontwerp (inhoudelijk)**
@@ -144,8 +143,108 @@ Quality Management les 3 en 4
 
 - Als jullie coverage checks hebben: je toont dat je wijziging de **coverage niet verlaagt**.
 
-
-
 ---
 
+## Unittesten Service laag
 
+### Vorm van de opdracht
+
+Een portfolio-item waarin je aantoont dat je de **service-laag in de backend** test met unit tests, in volledige isolatie van externe afhankelijkheden.
+
+Je levert bewijs in de vorm van:
+
+- een **issue/story** waar je aan gewerkt hebt,
+
+- je **commit(s)** en **pull request**,
+
+- de **unit tests** die je hebt geschreven/verbeterd,
+
+- de **feedback** die je hebt gekregen en wat je daarmee hebt gedaan,
+
+- (indien aanwezig) bewijs dat je wijziging de **(branch) coverage niet omlaag brengt**.
+
+*(Kort en navolgbaar: iemand anders moet jouw redenering kunnen volgen zonder jouw project te kennen.)*
+
+### Wie werken er mee
+
+Jijzelf en je projectteam (medestudenten). Jullie zijn gezamenlijk verantwoordelijk voor de kwaliteit van de codebase, maar in dit item laat jij vooral jouw eigen bijdrage en leerproces zien.
+
+### Wat doe je
+
+Je kiest een **story/issue** waarin service-logica wordt geïmplementeerd of aangepast 
+
+#### 1. Analyseer je de service-logica
+
+Je kijkt niet alleen naar de code, maar naar het **gedrag van de methode**.
+
+- Welke afhankelijkheden worden aangeroepen?
+
+- Welke beslissingen zitten er in de code?
+
+- Welke testpaden zijn er?
+  
+  - happy path
+  
+  - alternatieve paden
+  
+  - foutpaden (exceptions)
+
+- Welke interacties moeten plaatsvinden met:
+  
+  - repository
+  
+  - andere services
+
+#### 2. Ontwerp je je unit tests bewust
+
+Bij service-tests betekent dat:
+
+- Elke unieke gedragsvariant wordt getest.
+
+- Elke exception-flow wordt getest.
+
+- Interacties met mocks worden geverifieerd (`verify()`).
+
+- Onnodige interacties worden uitgesloten (`verifyNoInteractions()` indien passend).
+
+Belangrijk:
+
+Je test:
+
+- Dat de service de juiste dependency-methodes aanroept.
+
+- Dat bij fouten de juiste exception wordt gegooid.
+
+- Dat het teruggegeven object logisch en consistent is.
+
+Je test niet:
+
+- De interne logica van domeinobjecten (die hebben hun eigen tests).
+
+- Frameworkgedrag (@Transactional, Spring, JPA).
+
+- De database.
+
+### Wat is het resultaat:
+
+Een professioneel uitgewerkte story met service-unit-tests waarin:
+
+- Alle relevante gedrags- en foutpaden aantoonbaar zijn afgedekt.
+
+- Interacties met dependencies correct zijn getest.
+
+- Mocks correct en bewust zijn gebruikt.
+
+- Tests voldoen aan de kwaliteitscriteria uit de les.
+
+- Feedback is verwerkt en je verbetering zichtbaar is.
+
+- (Indien van toepassing) de coverage minimaal gelijk is gebleven.
+
+### Portfolio activiteit:
+
+Story
+
+### Inspiratie
+
+Les 5 Quality Management

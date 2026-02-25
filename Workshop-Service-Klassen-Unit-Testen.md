@@ -2,17 +2,13 @@
 
 ## 1. Recap: Spring Dependency Injection en de Applicatielaag
 
-### 1.1 Spring en Dependency Injection
+### 1.1 Spring en Dependency Injection (Herhaling)
 
 In Spring maken we services aan door de klasse te annoteren met de @Service annotatie. Dit wordt automatisch gedaan voor onze repositories. We kunnen met dependency injection werken door de services (en opslagmechanismen) waarvan we afhankelijk zijn aan te geven in de constructor. Spring vindt dan automatisch welke services we bedoelen op basis van onze annotaties!
 Dependency injection kan je ook met domeinobjecten doen door de code waarvan een klasse afhankelijk is mee te geven. Als je dan afhankelijk bent van een interface, kan je middels polymorfisme de implementatie variëren (open closed principle en dependency inversion principle). 
 Spring gaat tijdens een opstarten van de applicatie door onze code op zoek naar @Component, @Service en @Bean. Dit heet de component scan en die wordt uitgevoerd omdat dat ingesteld is op onze LingoApplication-klasse via @SpringBootApplication. Spring kijkt voor de dependencies naar de constructor en de benodigde interfaces en kijkt of er Beans zijn geconfigureerd die aan die interface voldoen. Als alternatief kan je ook werken met de @Autowired annotatie op setters, constructor parameters of properties. Als we meerdere implementaties hebben van dezelfde interface (bijvoorbeeld omdat we een testimplementatie hebben), dan moeten we specifiek aangeven welke service we willen gebruiken. Dat kunnen we doen met de @Qualifier annotatie op zowel de service als binnen de constructor. Daarmee kwalificeren we om welke implementatieklasse het gaat door dit aan te geven boven elke @Service en vóór elke parameter in de constructor die de service gebruikt.
 
-
-
 Wil je meer weten, lees dant de Spring documentatie: [Introduction to the Spring IoC Container and Beans :: Spring Framework](https://docs.spring.io/spring-framework/reference/core/beans/introduction.html)
-
-
 
 ### 1.2 De Service en de Applicatielaag (Herhaling)
 
@@ -25,8 +21,6 @@ De typische flow van een service is, in algemene zin, als volgt:
 4. Domeinobject opslaan
 5. Relevante toestand teruggeven
    Services kunnen gebruik maken van opslagmechanismen uit de datalaag (via een interface) of van andere applicatie services in het systeem.
-
-
 
 ## 2. Unit testen van Service Klassen met Test Doubles
 
@@ -47,13 +41,9 @@ doubles, maar zijn in de strikte zin specifieke vormen van test doubles. Zie ook
 
 Door gebruik te maken van Java *interfaces* kunnen we onze eigen *test doubles* schrijven. Omdat dit aardig wat werkis, kunnen we ook een library gebruiken. De Mockito library is een mocking library die op basis van een klasse een *mock* of een *spy* kan genereren met behulp van Java’s Reflection API. 
 
-
-
 ### Unit testen met test doubles
 
 Als we kijken naar de FIRST-principles, willen we de service voor onze unit test zoveel mogelijk op zichzelf, geïsoleerd testen. Op die manier kunnen we namelijk gericht de logica van onze service testen, zonder afhankelijk te zijn van de toestand van onze opslag of andere services. We willen de volledige controle in onze test, maar wel testen met realistische data.
-
-
 
 #### Voorbeeld: WordServiceTest
 
@@ -61,15 +51,9 @@ Als we kijken naar de FIRST-principles, willen we de service voor onze unit test
 
 - Open het betstand: `src/test/java/nl/hu/s4/project/words/application/WordServiceTest.java`
 
-
-
 We zien hier de volgende test setup:
 
-
-
 ![Workshop-Service-Klassen-Unit-Testen-Word-Service.png](Workshop-Service-Klassen-Unit-Testen-Word-Service.png)
-
-
 
 - Als aanroeper (test driver) gebruiken we, zoals in elke test tot dusver, het JUnit 5 framework.
 
@@ -79,19 +63,13 @@ We zien hier de volgende test setup:
 
 - Deze mock geven we mee in de constructor van de service. Dat kan dankzij dependency injection.
 
-
-
 #### Hoe gebruiken we Mockito
 
 **Importeer Mockito** met een algemene static import, zodat je de statische Mockito.* methoden kunt gebruiken:
 
 `import static org.mockito.Mockito.*;`
 
-
-
 **Maak de dependency** die je wilt mocken aan met: `Mockito.mock()`. Voorbeeld: `WordRepository mockRepository = mock(WordRepository.class);`
-
-
 
 **Configureer de mock** door aan te geven wat hij moet teruggeven met `Mockito.when`. Je kunt hem bijvoorbeeld het woord appel laten teruggeven bij het argument "5" door het volgende te schrijven:
 
@@ -107,17 +85,11 @@ when(mockRepository.findRandomWordByLength(anyInt()))
         .thenReturn(Optional.of(new Word("appel")));
 ```
 
-
-
 ## 3. Unit testen voor de LingoService
-
-
 
 ![Workshop-Service-Klassen-Unit-Testen-testopstelling.png](Workshop-Service-Klassen-Unit-Testen-testopstelling.png)
 
 We gaan nu unit testen schrijven voor de LingoService. De eerste methode doen we voor. Implementeer de rest zelf.
-
-
 
 ```java
 public Progress startNewGame() {
@@ -126,7 +98,6 @@ public Progress startNewGame() {
     gameRepository.save(lingoTrainer);
     return mapToProgress(lingoTrainer);
 }
-
 ```
 
 ### Stap 1 Analyseer de methode
@@ -148,8 +119,6 @@ Er is maar **één pad**:
 - Happy flow
 
 Geen branching, geen exception in deze methode.
-
-
 
 ### Stap 2: Wat testen we wel en niet?
 
@@ -174,8 +143,6 @@ We testen het gedrag van de service. Niet het framwork of de werking van LingoTr
 - De interne logica van `LingoTrainer`
 
 - De volledige mapping van elk veld
-
-
 
 Stap 3: Test implementeren
 
@@ -225,10 +192,6 @@ class LingoServiceTest {
         assertEquals(1, result.roundNumber()); // afhankelijk van domeinlogica
     }
 }
-
-
 ```
 
 ### Doorloop nu zelf dezelfde stappen voor de andere methoden van de LingoService.
-
-

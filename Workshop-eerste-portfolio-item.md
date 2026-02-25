@@ -189,13 +189,11 @@ Om feedback te kunnen krijgen in Portflow, moet je docenten (en anderen waarvan 
 
 ---
 
-
 ## Deel 10 - Voeg peerreview als bewijsfeedback toe
 
 Voeg nu de peerreview-feedback die je hebt gekregen uit de les toe als bewijsfeedback. Vraag vervolgens om bevestiging van de studiegenoot of je deze goed hebt bewoord. Tenzij je linkt naar GitHub in een PR waar de review staat, dan staat het daar genoteerd, hoef je ook geen bevestiging van het andere team.
 
 ---
-
 
 ### Check jezelf
 

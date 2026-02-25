@@ -167,7 +167,7 @@ In het portfolio staat **minimaal één screenshot van jullie GitHub backlog**, 
 
 - Professionele inrichting
 
-#### Daarnaast kies je één van de volgende vormen:
+#### Als je sterk(er) bewijs wilt, kies je één van de volgende vormen:
 
 **Optie 1 – Document (maximaal 2 pagina’s)**  
 Beschrijf:
@@ -424,17 +424,11 @@ Je hebt minimaal 1x per sprint feedback gekregen op een van deze standup.
 
 Je voegt een korte reflectie op deze feedback toe aan je portfolio.
 
-
-
 ### Inspiratie
 
 [Scrum Guide | Scrum Guides](https://scrumguides.org/scrum-guide.html#daily-scrum)
 
 https://medium.com/no-more-cargo-cult-agile/how-elmo-can-we-useful-for-you-and-your-team-89ed3aad82be
-
-
-
-
 
 ### Criteria
 
