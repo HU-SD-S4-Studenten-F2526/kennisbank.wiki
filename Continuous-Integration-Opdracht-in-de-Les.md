@@ -206,13 +206,26 @@ Bestudeer deze documentatie om te leren hoe een workflow in elkaat zit:
 
 https://docs.github.com/en/actions/tutorials/create-an-example-workflow
 
-In je eigen pipeline kun je de volgende drie onderdelen alvast overnemen:
+In je eigen pipeline kun je de volgende onderdelen alvast overnemen:
 
 ```yaml
 name: learn-github-actions
 run-name: ${{ github.actor }} is learning GitHub Actions
 on: [push]
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo hello
+        run: echo "hello world"
+
 ```
+
+Zorg ervoor dat je deze pipeline laat uitvoeren:
+
+
+
+![Continuous-Integration-Opdracht-in-de-Les-pipeline.jpg](Continuous-Integration-Opdracht-in-de-Les-pipeline.jpg)
 
 #### 1.3 Kies om te oefenen met frontend of backend en implementeer je pipeline. Aanwijzingen:
 
