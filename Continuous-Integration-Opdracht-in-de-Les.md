@@ -4,18 +4,13 @@
 
 ### Werkvorm
 
-- Ga zitten bij studenten die hetzelfde onderdeel hebben onderzocht:
-  
-  - Lingo frontend
-  
-  - Lingo backend
+Eerst stel je readme's op voor zowel het project als Lingo
 
-  - Project frontend
-  
-  - Project backend
-  
+Oefen vervolgens individueel met een pipeline opzetten in Lingo
 
-Jullie vormen nu een expertgroep voor dit onderdeel.
+Maak vervolgens gezamenlijk een architectuurdocument waarin je de CI-principes vastlegt voor jullie project
+
+Maak vervolgens een CI-pipeline voor jullie project
 
 ---
 
@@ -33,7 +28,7 @@ Aan het einde van deze opdracht hebben jullie samen:
   
   - wat de **omgeving** nodig heeft
 
-- zó geschreven dat **andere studenten** hier straks een **CI pipeline** op kunnen baseren
+- zó geschreven dat **teamgenoten** hier straks een **CI pipeline** op kunnen baseren
 
 >  Schrijf alsof je dit overdraagt aan een team dat het project niet kent.
 
@@ -41,7 +36,7 @@ Aan het einde van deze opdracht hebben jullie samen:
 
 ### Stap 1 – Vergelijk jullie uitwerkingen
 
-Bespreek samen:
+Bespreek samen in paren samen:
 
 - Waar komen jullie antwoorden **overeen**?
 
@@ -141,7 +136,7 @@ Zo niet → maak het explicieter.
 
 - Eén README per onderdeel
 
-- Klaar om te delen met andere groepen
+- Klaar om te delen met teamleden
 
 - Klaar om als basis te dienen voor een **CI pipeline**
 
@@ -157,20 +152,20 @@ Continuous integration betekent dat je regelmatig code integreert (commit, push,
 
 We gebruiken hiervoor GitHub Actions: een tool van GitHub waarmee je workflows kunt draaien bij bijvoorbeeld:
 
-* een push naar main/master
+* een push naar main / master
 * een pull request
 
 Dit deel bestaat uit twee delen:
 
 1. Individueel oefenen met Lingo
 
-2. Met je team werken aan een CI-strategie en implementatie voor je project. Dit is een portfolio-item.
+2. Met je team werken aan een CI strategie en implementatie voor je project. Dit is een portfolio item.
 
 ## 
 
 ### Stap 1 (Individueel): je eigen pipeline bouwen voor Lingo
 
-Je leert het meeste door zelf te oefenen met het bouwen van een pipeline. Met GitHub Actions is het mogelijk om meerdere pipelines naast elkaar te draaien. Je kunt dus individueel oefenen met het Lingo-project van jouw team.
+Je leert het meeste door zelf te oefenen met het bouwen van een pipeline. Met GitHub actions is het mogelijk om meerdere pipelines naast elkaar te draaien. Je kunt dus individueel oefenen met het Lingo project van jouw team.
 
 Kies frontend, backend of als je jezelf wil uitdagen, allebei.
 
@@ -178,11 +173,11 @@ We geven hieronder aanwijzingen waar je zelf mee aan de slag kan.
 
 #### Pipeline algemeen:
 
-Gebruik de README die door het expertteam is gemaakt als leidraad.
+Gebruik de README die opgesteld is door diegenen die werkten aan Lingo.
 
 Test hierbij ook of deze duidelijk en correct is. Geef feedback als dat niet het geval blijkt.
 
-We willen een GitHub Actions-pipeline maken die het volgende doet:
+We willen een GitHub Actions pipeline maken die het volgende doet:
 
 1. De repository clonen
 2. Het project bouwen (incl. dependencies)
@@ -191,7 +186,7 @@ We willen een GitHub Actions-pipeline maken die het volgende doet:
 
 ### 
 
-#### 1.1 De pipeline-yaml maken
+#### 1.1 De pipeline yaml maken
 
 Maak in de root van je project de volgende structuur aan:
 
@@ -201,9 +196,9 @@ Maak in de root van je project de volgende structuur aan:
 
 ` `└── <jouw naam>-pipeline.yml`
 
-#### 1.2 Leer hoe een GitHub Actions-workflow in elkaar zit:
+#### 1.2 Leer hoe een GitHub actions workflow in elkaar zit:
 
-Bestudeer deze documentatie om te leren hoe een workflow in elkaar zit:
+Bestudeer deze documentatie om te leren hoe een workflow in elkaat zit:
 
 https://docs.github.com/en/actions/tutorials/create-an-example-workflow
 
@@ -219,12 +214,9 @@ jobs:
     steps:
       - name: Echo hello
         run: echo "hello world"
-
 ```
 
 Zorg ervoor dat je deze pipeline laat uitvoeren:
-
-
 
 ![Continuous-Integration-Opdracht-in-de-Les-pipeline.jpg](Continuous-Integration-Opdracht-in-de-Les-pipeline.jpg)
 
@@ -259,25 +251,25 @@ Na het pushen van je workflow:
 
 ****
 
-## Stap 2: Portfolio-item (met je team)
+## Stap 2: Portfolio item (Met je team)
 
-## CI-strategie voor jullie project
+## CI strategie voor jullie project
 
 **Vorm van de opdracht**
 
-Een geschreven architectuurdocument waarin je de CI/CD-architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
+Een geschreven architectuurdocument waarin je de CI/CD architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
 
 We beginnen met CI. Later breiden we dit document uit naar CD.
 
-**Wie werken eraan mee?**
+**Wie werken er mee**
 
-Jijzelf en je projectteam. Jullie zijn gezamenlijk verantwoordelijk voor de keuzes die jullie maken voor CI/CD.
+Jijzelf en je projectteam. Jullie zijn gezamelijk verantwoordelijk voor de keuzes die jullie maken voor CI/CD.
 
-**Wat ga je doen?**
+**Wat ga je doen**
 
 Je behandelt met je team de volgende kwesties:
 
-1. Draai je frontend en backend in een gezamenlijke pipeline of twee aparte pipelines?
+1. Draai je frontend en backend in een gezamelijke pipeline of twee aparte pipelines?
 
 Formuleer samen een onderbouwd antwoord op de volgende vragen:
 
@@ -294,7 +286,6 @@ Beschrijf:
 - Jullie keuze
 
 - Minimaal 2–3 inhoudelijke argumenten waarom deze keuze logisch is
-
 2. Wanneer moet Ci draaien?
 
 Er zijn meerdere logische momenten waarop CI kan starten, bijvoorbeeld:
