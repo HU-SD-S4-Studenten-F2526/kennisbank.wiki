@@ -129,7 +129,7 @@ Je zorgt dat:
 
 - Voor **technical debt**: waarom dit belangrijk is voor kwaliteit, onderhoudbaarheid of performance
 
-#### 4. Schat je relatief met planning poker
+#### 4. Geef de backlog items punten
 
 - Gebruik een gezamenlijke baseline.
 
@@ -152,6 +152,8 @@ Na afronding van deze opdracht hebben jullie:
 - Meer gedeeld begrip van aankomend werk.
 
 - Inzicht in hoe refinement bijdraagt aan voorspelbaarheid en kwaliteit.
+
+Als uit de schatting komt dat een backlog item te groot is om in te plannen, dan is dit een mooi moment om deze op te splitsen.
 
 ### Wat is het resultaat
 
@@ -230,15 +232,13 @@ Les 3
 
 ### Criteria
 
-| Kwaliteitscriterium                                    | Omschrijving                                                                                                                                                                                                                  |
-| ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Heldere en professioneel geformuleerde backlog-items   | De backlog-items zijn eenduidig, concreet en begrijpelijk geformuleerd. User stories volgen een logische structuur, bugs zijn reproduceerbaar beschreven en technical debt-items maken duidelijk waarom verbetering nodig is. |
-| Duidelijk onderscheid tussen typen werk                | Er is zichtbaar onderscheid gemaakt tussen user stories, bugs, technical debt (en eventueel spikes). Het gekozen type past inhoudelijk bij het werk en is correct gelabeld en gestructureerd in GitHub.                       |
-| Concreet en toetsbaar geformuleerde acceptatiecriteria | Acceptatiecriteria zijn specifiek, controleerbaar en maken duidelijk wanneer een item “done” is. Ze voorkomen interpretatieverschillen tijdens de sprint.                                                                     |
-| Inhoudelijke diepgang tijdens refinement               | Discussies tijdens refinement gaan over scope, afhankelijkheden, risico’s en haalbaarheid. Er wordt zichtbaar nagedacht over wat het werk precies inhoudt en waar onduidelijkheden zitten.                                    |
-| Logische en navolgbare relatieve schatting             | De gekozen story points zijn consistent en onderbouwd. Uitschieters zijn besproken en leiden tot gedeeld begrip binnen het team. De schatting toont inzicht in relatieve complexiteit.                                        |
-| Samenhang en afhankelijkheden expliciet gemaakt        | Afhankelijkheden tussen stories zijn herkend en benoemd. De backlog toont logische volgordelijkheid en voorkomt dat onvoorbereid werk in de sprint terechtkomt.                                                               |
-| Professionele inrichting van GitHub backlog            | De backlog is overzichtelijk ingericht met duidelijke titels, labels, templates en structuur. Het geheel oogt als een professioneel werkbord dat direct uitvoerbaar is.                                                       |
+| Kwaliteitscriterium                             | Omschrijving                                                                                                                                                                               |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Inhoudelijke diepgang tijdens refinement        | Discussies tijdens refinement gaan over scope, afhankelijkheden, risico’s en haalbaarheid. Er wordt zichtbaar nagedacht over wat het werk precies inhoudt en waar onduidelijkheden zitten. |
+| De teamleden komen voorbereid op refin          |                                                                                                                                                                                            |
+| Logische en navolgbare relatieve schatting      | De gekozen story points zijn consistent en onderbouwd. Uitschieters zijn besproken en leiden tot gedeeld begrip binnen het team. De schatting toont inzicht in relatieve complexiteit.     |
+| Samenhang en afhankelijkheden expliciet gemaakt | Afhankelijkheden tussen stories zijn herkend en benoemd. De backlog toont logische volgordelijkheid en voorkomt dat onvoorbereid werk in de sprint terechtkomt.                            |
+| Professionele inrichting van GitHub backlog     | De backlog is overzichtelijk ingericht met duidelijke titels, labels, templates en structuur. Het geheel oogt als een professioneel werkbord dat direct uitvoerbaar is.                    |
 
 ---
 

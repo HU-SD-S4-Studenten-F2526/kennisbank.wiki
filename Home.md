@@ -2,30 +2,30 @@
 
 Periode: **maandag 9 februari t/m zondag 12 juli**
 
-| Sprint | Week    | Thema                      |
-| ------ | ------- | -------------------------- |
-|        | 7 (1)   | Introductie                |
-|        | 8       | Vakantie                   |
-| 0      | 9 (2)   | Kennismaking opdrachtgever |
-| 1      | 10 (3)  | Quality Management         |
-|        | 11 (4)  |                            |
-| 2      | 12 (5)  |                            |
-|        | 13 (6)  | Architecture               |
-| 3      | 14 (7)  |                            |
-|        | 15 (8)  |                            |
-| 4      | 16 (9)  |                            |
-|        | 17 (10) | Carrièreweek               |
-|        | 18      | Vakantie                   |
-| 5      | 19 (11) | Advanced Coding            |
-|        | 20 (12) |                            |
-| 6      | 21 (13) |                            |
-|        | 22 (14) |                            |
-| 7      | 23 (15) | Spikes                     |
-|        | 24 (16) |                            |
-|        | 25 (17) |                            |
-|        | 26 (18) | Afronding                  |
-|        | 27 (19) | Verbetering                |
-|        | 28 (20) |                            |
+| Sprint | Week    | Start week      | Thema                      | Review             |
+| ------ | ------- | --------------- | -------------------------- | ------------------ |
+|        | 7 (1)   | 9 feb 2026      | Introductie                |                    |
+|        | 8       | 16 feb 2026     | ⚪ Vakantie                 |                    |
+| 0      | 9 (2)   | 23 feb 2026     | Kennismaking opdrachtgever |                    |
+| 1      | 10 (3)  | 2 mrt 2026      | 🟡 Quality Management      |                    |
+|        | 11 (4)  | 9 mrt 2026      | 🟡                         |                    |
+| 2      | 12 (5)  | **16 mrt 2026** | 🟡                         | 🟢 Review carousel |
+|        | 13 (6)  | 23 mrt 2026     | 🔵 Architecture            |                    |
+| 3      | 14 (7)  | **30 mrt 2026** | 🔵                         | 🟢 Review carousel |
+|        | 15 (8)  | 6 apr 2026      | 🔵                         |                    |
+| 4      | 16 (9)  | **13 apr 2026** | 🔵                         | 🟢 Review carousel |
+|        | 17 (10) | 20 apr 2026     | Carrièreweek               |                    |
+|        | 18      | 27 apr 2026     | ⚪ Vakantie                 |                    |
+| 5      | 19 (11) | **4 mei 2026**  | 🟣 Advanced Coding         | 🟢 Review carousel |
+|        | 20 (12) | 11 mei 2026     | 🟣                         |                    |
+| 6      | 21 (13) | **18 mei 2026** | 🟣                         | 🟢 Review carousel |
+|        | 22 (14) | 25 mei 2026     | 🟣                         |                    |
+| 7      | 23 (15) | **1 jun 2026**  | 🔶 Spikes                  | 🟢 Review carousel |
+|        | 24 (16) | 8 jun 2026      | 🔶                         |                    |
+|        | 25 (17) | **15 jun 2026** | 🔶                         | 🟢 Review carousel |
+|        | 26 (18) | 22 juni 2026    | Afronding                  |                    |
+|        | 27 (19) | 29 juni 2026    | Verbetering                |                    |
+|        | 28 (20) | 13 juli 2026    | Verbetering                |                    |
 
 ## Introductieweken
 
@@ -55,27 +55,33 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 ### Week 3 (maandag 2 maart t/m vrijdag 6 maart)
 
+#### Sprint 1
+
 | Les   | Datum            | Voorbereiden                                                                                   | In de les                                                                                                                                                                                                                          | Opmerking |
 | ----- | ---------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
 | Les 1 | maandag 2 maart  | [**Planning meeting(Portfolio)**](S4-Portfolio-Scrum-Artefacts-Scrum-Events#4-sprint-planning) | [Standup als Portfolio Item](S4-Portfolio-Scrum-Artefacts-Scrum-Events#5-de-standup--daily-scrum)<br>Feedback van de docent op de Analyse en de Planning.                                                                          |           |
 | Les 2 | dinsdag 3 maart  | [Continuous Integration](Continuous-Integration-Voorbereiding)                                 | [**CI strategie(Portfolio)**](Continuous-Integration-Opdracht-in-de-Les#stap-2-portfolio-item-met-je-team)<br>[**CI pipeline(s) implementeren(Portfolio)**](S4-Portfolio-CI-CD#portfolio-item---cicd-implementatie-github-actions) |           |
-| Les 3 | woensdag 4 maart | [CI/CD Theorie](CI-CD-Theorie)                                                                 | De deployment pipeline                                                                                                                                                                                                             |           |
-| Les 4 | vrijdag 6 maart  | Werk aan de deployment pipeline voor je project.                                               |                                                                                                                                                                                                                                    |           |
+| Les 3 | woensdag 4 maart | Werk aan je CI/CD strategie en implementatie.                                                  | De testpiramide<br>Unittesten:<br>- FIRST<br>- Test Smells                                                                                                                                                                         |           |
+| Les 4 | vrijdag 6 maart  | Werk aan de Continuous Itegration pipeline voor je project.                                    |                                                                                                                                                                                                                                    |           |
 
 ### Week 4 (maandag 9 maart t/m vrijdag 13 maart)
 
-| Les   | Datum             | Voorbereiden                                                                                                       | In de les                                                                                                                                                  | Opmerking                                                                                                                      |
-| ----- | ----------------- | ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| Les 1 | maandag 9 maart   | Werk aan je CI/CD strategie en implementatie.                                                                      | De testpiramide<br>Unittesten:<br>- FIRST<br>- Test Smells                                                                                                 |                                                                                                                                |
-| Les 2 | dinsdag 10 maart  | [Testpaden Equivalentieklassen en Grenswaarden(Theorie + Oefening)](Testpaden-Equivalentieklassen-en-grenswaarden) | Bespreken oefening Testpaden, Equivalentieklassen en Grenswaarden<br>[Workshop line, branch- en mutation coverage](Workshop-Line-Branch-Mutation-Coverage) | Je leer de theorie om te werken aan het portfolio item: **[Unit testen domein](S4-Portfolio-de-Codebase#1-unittesten-domein)** |
-| Les 3 | woensdag 11 maart | [Schrijf een of meerdere unittest(en) voor je domein.](S4-Portfolio-de-Codebase#1-unittesten-domein)               | Unit- en unit itegration testen: Testen met collaborators<br>[Workshop Service unittesten](Workshop-Service-Klassen-Unit-Testen)                           |                                                                                                                                |
-| Les 4 | vrijdag 13 maart  |                                                                                                                    |                                                                                                                                                            |                                                                                                                                |
+#### Sprint 1
+
+| Les   | Datum             | Voorbereiden                                                                                                       | In de les                                                                                                                                                                                                             | Opmerking                                                                                                                       |
+| ----- | ----------------- | ------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Les 1 | maandag 9 maart   | [Testpaden Equivalentieklassen en Grenswaarden(Theorie + Oefening)](Testpaden-Equivalentieklassen-en-grenswaarden) | Bespreken oefening Testpaden, Equivalentieklassen en Grenswaarden<br>[Workshop line, branch- en mutation coverage](Workshop-Line-Branch-Mutation-Coverage)                                                            | Je leert de theorie om te werken aan het portfolio item: **[Unit testen domein](S4-Portfolio-de-Codebase#1-unittesten-domein)** |
+| Les 2 | dinsdag 10 maart  | [Schrijf een of meerdere unittest(en) voor je domein.](S4-Portfolio-de-Codebase#1-unittesten-domein)               | Unit- en unit itegration testen: Testen met collaborators<br>[Workshop Service unittesten](Workshop-Service-Klassen-Unit-Testen)                                                                                      |                                                                                                                                 |
+| Les 3 | woensdag 11 maart |                                                                                                                    | End-to-end testen                                                                                                                                                                                                     |                                                                                                                                 |
+| Les 4 | vrijdag 13 maart  |                                                                                                                    | **Het testrapport** (Theorie)<br>[**Het testrapport voor deze sprint**](S4-Portfolio#portfolio-item---overdragen-van-quality-management) (Portfolio)<br>**Workshop testrapport automatisch genereren** (Oefening)<br> |                                                                                                                                 |
 
 ### Week 5 (maandag 16 maart t/m vrijdag 20 maart)
 
-| Les   | Datum             | Voorbereiden | In de les                                                                                                                                                                                                                                           | Opmerking |
-| ----- | ----------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
-| Les 1 | maandag 16 maart  |              | [**Planning Meeting**](S4-Portfolio#portfolio-item---de-planning-meeting) (Portfolio)<br>[**Review sessie**](S4-Portfolio#portfolio-item---de-review-sessie) (Portfolio)<br>[**Retrospective**](S4-Portfolio#portfolio-item---de-retro) (Portfolio) |           |
-| Les 2 | dinsdag 17 maart  |              | Voorlichting jaar 3: stage en INNO <br><br>[**Daily Standup**](S4-Portfolio#portfolio-item---de-klassikale-standup) (Portfolio)                                                                                                                     |           |
-| Les 3 | woensdag 18 maart |              | **Het testrapport** (Theorie)<br>[**Het testrapport voor deze sprint**](S4-Portfolio#portfolio-item---overdragen-van-quality-management) (Portfolio)<br>**Workshop testrapport automatisch genereren** (Oefening)<br>                               |           |
-| Les 4 | vrijdag 20 maart  |              | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio)                                                                                                                                                      |           |
+#### Sprint 2
+
+| Les   | Datum             | Voorbereiden                   | In de les                                                                                                                                                                                                                                           | Opmerking |
+| ----- | ----------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| Les 1 | maandag 16 maart  |                                | [**Planning Meeting**](S4-Portfolio#portfolio-item---de-planning-meeting) (Portfolio)<br>[**Review sessie**](S4-Portfolio#portfolio-item---de-review-sessie) (Portfolio)<br>[**Retrospective**](S4-Portfolio#portfolio-item---de-retro) (Portfolio) |           |
+| Les 2 | dinsdag 17 maart  |                                | Voorlichting jaar 3: stage en INNO <br><br>[**Daily Standup**](S4-Portfolio#portfolio-item---de-klassikale-standup) (Portfolio)                                                                                                                     |           |
+| Les 3 | woensdag 18 maart | [CI/CD theorie](CI-CD-Theorie) | CI/CD de deployment pipeline                                                                                                                                                                                                                        |           |
+| Les 4 | vrijdag 20 maart  |                                | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio)                                                                                                                                                      |           |
