@@ -10,9 +10,6 @@
   
   - Lingo backend
   
-  - Project frontend
-  
-  - Project backend
 
 Jullie vormen nu een expertgroep voor dit onderdeel.
 
