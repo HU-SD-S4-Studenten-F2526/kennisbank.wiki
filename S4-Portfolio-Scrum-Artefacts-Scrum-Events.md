@@ -429,10 +429,10 @@ https://medium.com/no-more-cargo-cult-agile/how-elmo-can-we-useful-for-you-and-y
 
 ### Criteria
 
-| Kwaliteitscriterium        | Omschrijving                                                                                                             |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Focus op Sprintdoel        | De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates.      |
-| Actiegericht karakter      | De meeting leidt tot een concreet plan voor de komende werkdag en maakt zichtbaar hoe de Sprint Backlog wordt aangepast. |
-| Professionele samenwerking | Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar.                           |
-| Zelforganisatie            | Het team stuurt zichzelf bij zonder afhankelijk te zijn van externe sturing.                                             |
-| Feedback benutten          | Ontvangen feedback wordt concreet verwerkt in verbeteracties.                                                            |
+| Kwaliteitscriterium        | Omschrijving                                                                                                                  |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Actiegericht karakter      | Iedereen is actief betrokken en doet mee                                                                                      |
+| Efficient                  | geen langdradige discussies, grotere problemen worden na de standup verder opgepakt                                           |
+| Structuur                  | Er is structuur in de standup                                                                                                 |
+| Professionele samenwerking | Positieve, bemoedigende sfeer. Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar. |
+| Focus op Sprintdoel        | De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates.           |
