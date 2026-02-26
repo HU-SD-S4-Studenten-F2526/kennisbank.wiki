@@ -129,7 +129,7 @@ Je zorgt dat:
 
 - Voor **technical debt**: waarom dit belangrijk is voor kwaliteit, onderhoudbaarheid of performance
 
-#### 4. Geef de backlog items punten
+#### 4. Schat je relatief met planning poker
 
 - Gebruik een gezamenlijke baseline.
 
@@ -152,8 +152,6 @@ Na afronding van deze opdracht hebben jullie:
 - Meer gedeeld begrip van aankomend werk.
 
 - Inzicht in hoe refinement bijdraagt aan voorspelbaarheid en kwaliteit.
-
-Als uit de schatting komt dat een backlog item te groot is om in te plannen, dan is dit een mooi moment om deze op te splitsen.
 
 ### Wat is het resultaat
 
@@ -232,13 +230,12 @@ Les 3
 
 ### Criteria
 
-| Kwaliteitscriterium                             | Omschrijving                                                                                                                                                                               |
-| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Inhoudelijke diepgang tijdens refinement        | Discussies tijdens refinement gaan over scope, afhankelijkheden, risico’s en haalbaarheid. Er wordt zichtbaar nagedacht over wat het werk precies inhoudt en waar onduidelijkheden zitten. |
-| De teamleden komen voorbereid op refin          |                                                                                                                                                                                            |
-| Logische en navolgbare relatieve schatting      | De gekozen story points zijn consistent en onderbouwd. Uitschieters zijn besproken en leiden tot gedeeld begrip binnen het team. De schatting toont inzicht in relatieve complexiteit.     |
-| Samenhang en afhankelijkheden expliciet gemaakt | Afhankelijkheden tussen stories zijn herkend en benoemd. De backlog toont logische volgordelijkheid en voorkomt dat onvoorbereid werk in de sprint terechtkomt.                            |
-| Professionele inrichting van GitHub backlog     | De backlog is overzichtelijk ingericht met duidelijke titels, labels, templates en structuur. Het geheel oogt als een professioneel werkbord dat direct uitvoerbaar is.                    |
+| Kwaliteitscriterium                                                              | Omschrijving                                                                                                                                                                                              |
+| -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Voorbereid                                                                       | Een goede refinement is voorbereid. Denk aan een vooropgestelde agenda, iedereen neemt vantevoren de items door om zo effectiever de refinement in te gaan                                                |
+| Inhoudelijke discussies                                                          | Er wordt inhoudelijk op het specifieke item gediscussieerd. Randzaken worden wel onthouden / geadministreerd, maar niet inhoudelijk bediscussieerd                                                        |
+| Getimeboxt                                                                       | Een refinement mag niet te lang duren                                                                                                                                                                     |
+| Uitkomst zijn items danwel DOR, danwel expliciet geparkeerd met duidelijk nawerk | Besproken items zijn danwel klaar om op te pakken (en dus gepokerd), anderzijds kan de conclusie zijn dat een item nog niet duidelijk genoeg is, in welk geval deze nog verder uitgewerkt dient te worden |
 
 ---
 
@@ -432,10 +429,10 @@ https://medium.com/no-more-cargo-cult-agile/how-elmo-can-we-useful-for-you-and-y
 
 ### Criteria
 
-| Kwaliteitscriterium        | Omschrijving                                                                                                             |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Focus op Sprintdoel        | De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates.      |
-| Actiegericht karakter      | De meeting leidt tot een concreet plan voor de komende werkdag en maakt zichtbaar hoe de Sprint Backlog wordt aangepast. |
-| Professionele samenwerking | Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar.                           |
-| Zelforganisatie            | Het team stuurt zichzelf bij zonder afhankelijk te zijn van externe sturing.                                             |
-| Feedback benutten          | Ontvangen feedback wordt concreet verwerkt in verbeteracties.                                                            |
+| Kwaliteitscriterium        | Omschrijving                                                                                                                  |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Actiegericht karakter      | Iedereen is actief betrokken en doet mee                                                                                      |
+| Efficient                  | geen langdradige discussies, grotere problemen worden na de standup verder opgepakt                                           |
+| Structuur                  | Er is structuur in de standup                                                                                                 |
+| Professionele samenwerking | Positieve, bemoedigende sfeer. Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar. |
+| Focus op Sprintdoel        | De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates.           |
