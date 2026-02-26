@@ -2,6 +2,31 @@
 
 Periode: **maandag 9 februari t/m zondag 12 juli**
 
+| Sprint | Week    | Thema                      |
+| ------ | ------- | -------------------------- |
+|        | 7 (1)   | Introductie                |
+|        | 8       | Vakantie                   |
+| 0      | 9 (2)   | Kennismaking opdrachtgever |
+| 1      | 10 (3)  | Quality Management         |
+|        | 11 (4)  |                            |
+| 2      | 12 (5)  |                            |
+|        | 13 (6)  | Architecture               |
+| 3      | 14 (7)  |                            |
+|        | 15 (8)  |                            |
+| 4      | 16 (9)  |                            |
+|        | 17 (10) | Carrièreweek               |
+|        | 18      | Vakantie                   |
+| 5      | 19 (11) | Advanced Coding            |
+|        | 20 (12) |                            |
+| 6      | 21 (13) |                            |
+|        | 22 (14) |                            |
+| 7      | 23 (15) | Spikes                     |
+|        | 24 (16) |                            |
+|        | 25 (17) |                            |
+|        | 26 (18) | Afronding                  |
+|        | 27 (19) | Verbetering                |
+|        | 28 (20) |                            |
+
 ## Introductieweken
 
 ### Week 1 (maandag 9 februari t/m vrijdag 13 februari)
