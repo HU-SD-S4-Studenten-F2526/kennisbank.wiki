@@ -436,3 +436,100 @@ https://medium.com/no-more-cargo-cult-agile/how-elmo-can-we-useful-for-you-and-y
 | Structuur                  | Er is structuur in de standup                                                                                                 |
 | Professionele samenwerking | Positieve, bemoedigende sfeer. Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar. |
 | Focus op Sprintdoel        | De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates.           |
+
+## 6. Portfolio Item – De Retro
+
+### Vorm van de opdracht
+
+Foto van het resultaat / de vorm en een overzicht van actiepunten. Betrek ook de punten opgenomen in het teamcontract.
+
+### Wie werken er mee
+
+Jijzelf en je projectteam (de volledige Scrum‑teamleden die deelnemen aan de sprint).
+
+### Wat ga je doen
+
+We gaan er van uit dat je al vaker een retro hebt gedaan, daarom lichten we niet het belang en nut van een retro toe. Enkel de vorm.
+
+
+
+Kies een leuke / interessante vorm, doe inspiratie op uit: https://www.funretrospectives.com/, of kijk eens naar lean coffee: [What is Lean Coffee? - an introduction to agenda-less meetings](https://agilecoffee.com/leancoffee/)
+
+### Wat is het resultaat
+
+In portflow:
+
+- Link naar de gekozen vorm
+
+- Foto van de uitgevoerde vorm
+
+- Een link naar de actiepunten in GitHub
+
+- Zeer waarschijnlijk: link naar een pr in het teamcontract
+
+In Github:
+
+- Actiepunten
+
+- Zeer waarschijnlijk: Aanpassing teamcontract
+
+### Criteria
+
+| Kwaliteitscriterium     | Omschrijving                                                         |
+| ----------------------- | -------------------------------------------------------------------- |
+| Kleine, haalbare acties | Verbeterpunten zijn realistisch en uitvoerbaar in de volgende sprint |
+| Zichtbare opvolging     | Er is aantoonbaar iets gedaan met de verbeteracties                  |
+| Interessante vorm       | Er is een interessante / nuttige vorm gekozen                        |
+
+## 7. Portfolio Item – De Review
+
+### Vorm van de opdracht
+
+Een duidelijke demonstratie van het opgeleverde sprint‑increment, mét toelichting op feedback en vervolgstappen. Ook een toelichting op de komende ingeplande sprint.
+
+### Wie werken er mee
+
+Het gehele Scrumteam en opdrachtgever.
+
+### Wat ga je doen
+
+Aan het einde van de sprint demonstreer je jullie opgeleverde werk.  
+Tijdens de review:
+
+#### 1. Laat je het increment zien
+
+– Een live demo van werkende functionaliteit  
+– Geen PowerPoint-overzicht, maar echt productgebruik  
+– Duidelijke koppeling met het sprintdoel  
+
+#### 2. Verzamel je feedback
+
+– Wat vindt de stakeholder van het resultaat?  
+– Sluit dit aan op verwachtingen en waarde?  
+– Welke nieuwe inzichten leiden tot aanpassingen aan de backlog?  
+
+#### 3. Kijk je vooruit
+
+– Wat betekent dit voor de volgende sprint?  
+– Moeten items worden hergeprioriteerd?  
+– Zijn er risico’s of afhankelijkheden die actueel zijn geworden?  
+
+Na afronding van deze opdracht hebben jullie:  
+– Bewijs van het getoonde increment  
+– Vastgelegde feedback  
+– Een korte toelichting op de impact van deze feedback op toekomstig werk  
+
+### Wat is het resultaat
+
+– Opdrachtgever-feedback is samengevat, met akkoord van de opdrachtgever
+– Image of toelichting wat de impact / verandering was op het ingeplande werk
+
+### Criteria
+
+| Kwaliteitscriterium                 | Omschrijving                                                                      |
+| ----------------------------------- | --------------------------------------------------------------------------------- |
+| Werkend increment                   | Er wordt echt werkende functionaliteit getoond, geen mock‑ups                     |
+| Duidelijke koppeling met sprintdoel | Het team toont dat het sprintdoel aantoonbaar is behaald of bespreekt waarom niet |
+| Actieve interactie met stakeholders | Feedback wordt actief opgehaald en besproken                                      |
+| Transparantie                       | Zowel successen als beperkingen worden eerlijk benoemd                            |
+| Impact op de backlog                | Het team laat zien wat er wordt aangepast naar aanleiding van feedback            |
