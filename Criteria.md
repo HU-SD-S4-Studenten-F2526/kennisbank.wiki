@@ -275,17 +275,16 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 ### Refinement meeting
 
-| Kwaliteitscriterium                           | Omschrijving                                                                                                                                                                           |
-| --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Duidelijk en betekenisvol sprintdoel          | Het sprintdoel beschrijft helder de beoogde waarde of het centrale thema van de sprint. Het is richtinggevend en meer dan een opsomming van losse stories.                             |
-| Realistische selectie op basis van capaciteit | De geselecteerde stories sluiten logisch aan bij de beschikbare capaciteit (velocity of onderbouwde inschatting). Er is zichtbaar nagedacht over haalbaarheid en eventuele buffer.     |
-| Logische samenhang tussen geselecteerde items | De gekozen sprint-items versterken elkaar en dragen gezamenlijk bij aan het sprintdoel. Afhankelijkheden zijn herkend en logisch geordend.                                             |
-| Bewuste afwegingen en onderbouwing van keuzes | Het team kan uitleggen waarom bepaalde stories wél en andere niet zijn opgenomen in de sprint. De keuzes zijn navolgbaar en professioneel beargumenteerd.                              |
-| Expliciete en gedragen sprintcommitment       | Het team heeft bewust een commitment uitgesproken. Er is zichtbaar aandacht geweest voor een confidence check en ieders stem is gehoord.                                               |
-| Professionele inrichting van het scrumboard   | Het GitHub-bord is overzichtelijk ingericht met duidelijke kolommen, correcte plaatsing van items en herkenbare sprintafbakening. Het bord is direct uitvoerbaar als werkinstrument.   |
-| Transparantie in backlog en sprintgrens       | Het onderscheid tussen product backlog en sprint backlog is duidelijk zichtbaar. Niet-geselecteerde items blijven overzichtelijk en geprioriteerd in de backlog staan.                 |
-| Aandacht voor risico’s en onzekerheden        | Het team toont bewustzijn van mogelijke risico’s, afhankelijkheden of onzekerheden en houdt hier rekening mee in planning of buffer.                                                   |
-| Effectieve besluitvorming en teaminteractie   | De planningmeeting laat zien dat het team professioneel samenwerkt: discussies zijn inhoudelijk, besluitvorming is gestructureerd en dominante of stille rollen worden goed gemanaged. |
+
+
+| Kwaliteitscriterium                                                              | Omschrijving                                                                                                                                                                                              |
+| -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Voorbereid                                                                       | Een goede refinement is voorbereid. Denk aan een vooropgestelde agenda, iedereen neemt vantevoren de items door om zo effectiever de refinement in te gaan                                                |
+| Inhoudelijke discussies                                                          | Er wordt inhoudelijk op het specifieke item gediscussieerd. Randzaken worden wel onthouden / geadministreerd, maar niet inhoudelijk bediscussieerd                                                        |
+| Getimeboxt                                                                       | Een refinement mag niet te lang duren                                                                                                                                                                     |
+| Uitkomst zijn items danwel DOR, danwel expliciet geparkeerd met duidelijk nawerk | Besproken items zijn danwel klaar om op te pakken (en dus gepokerd), anderzijds kan de conclusie zijn dat een item nog niet duidelijk genoeg is, in welk geval deze nog verder uitgewerkt dient te worden |
+
+
 
 ---
 
