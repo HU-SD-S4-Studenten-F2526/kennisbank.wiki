@@ -191,6 +191,9 @@ Voor de volgende opdracht neemt iedereen individueel binnen je projectteam een v
 
 - **Lingo backend**
 
+- **Project frontend**
+
+- **Project backend**
 
 Iedere student onderzoekt één onderdeel. We delen later de resultaten met de klas en met het team.
 
