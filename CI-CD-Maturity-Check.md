@@ -9,13 +9,13 @@ Scoor elk onderdeel van 0–5.
 
 ## 1. Continuous Integration Discipline
 
-- We mergen regelmatig naar main
+- We mergen regelmatig naar main (continuous delivery)
 
 - De build is meestal groen
 
-- Als de build faalt, krijgt dit direct prioriteit
+- Als de build faalt, krijgt dit direct prioriteit (“stop-the-line” mentaliteit)
 
-- We werken niet langdurig op losse branches
+- We werken niet langdurig op losse branches (short lived)
 
 Score: ___ / 5
 
@@ -26,7 +26,7 @@ Wat is hier onze zwakste plek?
 
 ## 2. Teststrategie
 
-- We hebben unit tests
+- We hebben unittests
 
 - We hebben integratietests
 
@@ -42,7 +42,7 @@ Waar vertrouwen we onze tests nog niet?
 
 ---
 
-## 3. Deployment Automatisering
+## 3. Deploymentautomatisering
 
 - Deployment naar testomgeving is automatisch
 
@@ -107,8 +107,8 @@ Beantwoord met je team de volgende vragen:
 
 2. Wat moeten we als eerste verbeteren?
 
-3. Welke stappen gaan we met ons team zetten om naar Continuous Delivery groeien?
+3. Welke stappen gaan we met ons team zetten om naar Continuous Delivery te groeien?
 
 4. Is Continuous Deployment realistisch voor ons project?
 
-Verwerkt de antwoorden op je vragen in het je CI/CD strategie document dat hoort bij dit portfolio item: [S4 Portfolio CI CD · CI/CD Strategie.](S4-Portfolio-CI-CD#portfolio-item---cicd-strategie-voor-je-project)
+Verwerk de antwoorden op je vragen in je CI/CD-strategiedocument dat hoort bij dit portfolio-item: [S4 Portfolio CI/CD · CI/CD Strategie.](S4-Portfolio-CI-CD#portfolio-item---cicd-strategie-voor-je-project)
