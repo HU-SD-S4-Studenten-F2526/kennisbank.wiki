@@ -5,7 +5,7 @@
 In de vorige les hebben jullie een Continuous Integration (CI) pipeline gebouwd. Dat betekent dat elke wijziging die jullie maken regelmatig wordt samengevoegd met de gedeelde hoofdbranch van het project: meestal de **main**-branch.
 
 Continuous Integration draait om één fundamenteel principe:  
-**integratie vindt continu plaats, niet aan het einde van het project.**
+**Integratie vindt continu plaats, niet aan het einde van het project.**
 
 Elke keer dat iemand code pusht naar main:
 
@@ -106,9 +106,9 @@ Infrastructure as Code zorgt ervoor dat infrastructuur niet langer een handmatig
 
 ## 5. De “stop-the-line” mentaliteit
 
-Een essentieel cultureel element binnen CI en Continuous Delivery is de zogenaamde **stop-the-line mentaliteit**.
+Een essentieel cultureel element binnen CI en CD is de zogenaamde **stop-the-line mentaliteit**.
 
-Dit principe komt oorspronkelijk uit de Lean manufacturing. Het idee is eenvoudig: als er een probleem optreedt in de productielijn, wordt de lijn stilgelegd totdat het probleem is opgelost.
+Dit principe komt oorspronkelijk uit de lean manufacturing. Het idee is eenvoudig: als er een probleem optreedt in de productielijn, wordt de lijn stilgelegd totdat het probleem is opgelost.
 
 Toegepast op software betekent dit:
 
