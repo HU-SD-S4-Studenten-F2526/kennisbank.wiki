@@ -257,7 +257,7 @@ Na het pushen van je workflow:
 
 **Vorm van de opdracht**
 
-Een geschreven architectuurdocument waarin je de CI/CD architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
+Een geschreven hoofdstuk van het architectuurdocument waarin je de CI/CD architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
 
 We beginnen met CI. Later breiden we dit document uit naar CD.
 
@@ -266,6 +266,8 @@ We beginnen met CI. Later breiden we dit document uit naar CD.
 Jijzelf en je projectteam. Jullie zijn gezamelijk verantwoordelijk voor de keuzes die jullie maken voor CI/CD.
 
 **Wat ga je doen**
+
+*Het architectuur document staat in je GitHib repo, is in md geschreven en bestaat uit 1 of meerdere pagina's.* *Maar dit document aan in je repository.*
 
 Je behandelt met je team de volgende kwesties:
 
@@ -343,3 +345,16 @@ Een kort ontwerpdocument waarin staat:
 Dit document vormt de basis voor het daadwerkelijk bouwen van jullie pipelines.
 
 **Werk dit document bij gedurende het verloop van het semester**.
+
+
+
+### Criteria
+
+| Kwaliteitscriterium                 | Omschrijving                                                                                                                                                          |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Duidelijke keuze pipeline-structuur | Er is expliciet gekozen voor één gezamenlijke pipeline of aparte pipelines voor frontend en backend. Deze keuze is consequent doorgevoerd in het document.            |
+| Onderbouwde argumentatie            | De gemaakte keuze(s) zijn onderbouwd met minimaal 2 inhoudelijke argumenten die passen bij jullie project. Er is minimaal één trade-off benoemd (voordeel én nadeel). |
+| Heldere CI-triggers                 | Er is concreet beschreven bij welke gebeurtenissen CI draait (bijv. push, PR, merge naar main). Het is duidelijk waarom dit past binnen GitHub Flow.                  |
+| Bescherming en feedbackmoment       | Het document maakt duidelijk wat jullie willen beschermen (bijv. main), wanneer feedback moet komen en wanneer feedback te laat is.                                   |
+| Concreet en implementeerbaar        | De beschrijving is zo concreet dat iemand anders de pipeline kan bouwen: het is duidelijk welke checks draaien en wat er gebeurt als een stap faalt.                  |
+| Professioneel en onderhoudbaar      | Het document staat op een logische plek in de repository, is makkelijk vindbaar en wordt gedurende het semester bijgewerkt bij wijzigingen.                           |

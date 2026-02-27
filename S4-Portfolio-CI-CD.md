@@ -19,6 +19,8 @@
 
 Een geschreven architectuur document waarin je de CI/CD architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
 
+Dit document staat in je project repo en is geschreven in markdown.
+
 #### Wie:
 
 Jijzelf en je projectteam. Jullie zijn gezamelijk verantwoordelijk voor de keuzes die jullie maken voor CI/CD.
