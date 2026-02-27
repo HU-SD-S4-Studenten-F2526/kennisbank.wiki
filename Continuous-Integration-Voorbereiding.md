@@ -1,5 +1,9 @@
 # Voorbereidingsopdracht – CI & Omgevingen
 
+## !Let op: nieuwe, individuele Lingo classroom
+
+Voor het oefenen met CI/CD heb je een nieuwe, individuele Lingo classroom nodig: [Lingo CI/CD](https://classroom.github.com/a/CsVP4uD6)
+
 ## CI/CD in het kort
 
 De komende lesen gaan we leren over en werken aan Continuous Integration, Continuous Delivery en Continuous Deploymen. 
