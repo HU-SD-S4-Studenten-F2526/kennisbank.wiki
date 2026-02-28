@@ -496,10 +496,10 @@ En pas de run aan:
 
 Dit is een bonusstap.
 
-
-
 ## Pas deze kennis met je team toe op je project
 
 [Line Branch en Mutation Coverage in je project ](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Line-Branch-en-Mutation-Coverage-in-je-project)
 
-En werk daarmee aan dit portfolio item:
+En werk daarmee aan dit portfolio item: 
+
+[S4-Portfolio CI/CD  Coveragetool met ingestelde thresholds](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/S4-Portfolio-CI-CD#portfolio-item--coveragetool-met-ingestelde-thresholds)
