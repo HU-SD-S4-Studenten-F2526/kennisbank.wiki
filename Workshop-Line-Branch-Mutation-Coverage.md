@@ -112,19 +112,13 @@ volgende vragen:
 
 ·        Hoe zou je deze coverage kunnen verhogen? Probeer dit eens uit!
 
-
-
 ## Coverage-rapport genereren met Maven & JaCoCo & Pitest
 
 > **Gebruik je Lingo CI/CD project voor deze workshop.**
 > 
 > **De workshop gaat er vanuit dat je een werkende pipeline hebt voor Lingo. Heb je geen pipeline, vraag dan je docent voor de .yml file of gebruik de file van een van je teamgenoten.**
 
-
-
 > **Je kun AI vragen om hulp bij errors maar let op: de agents komen structureel met verouderde versies van plugins. Raadpleeg dus altijd ook de originele documentatie.**
-
-
 
 We kunnen met Maven rapportage-pagina’s genereren over ons project, bijvoorbeeld over de API-documentatie van onze klassen (bijvoorbeeld als we een library maken), maar ook over de code coverage informatie. Dit kunnen we in een pipeline
 opnemen.
@@ -141,8 +135,6 @@ on:
 ```
 
 *De push is leeg in dit geval*
-
-
 
 Je kunt JaCoCO toevoegen aan de pom van je backend project.
 
@@ -257,8 +249,6 @@ Dat is waar mutation tests van pas komen. Mutation tests wijzigen je implementat
 
 - Bekijk de quickstart: [Quickstart for maven users](https://pitest.org/quickstart/maven/)
 
-
-
 !**De quikstart werkt niet out of the box. Dit heeft de volgende redenen:**
 
 1. We werken met JUnit 5. Deze is niet out of the box supported.
@@ -266,8 +256,6 @@ Dat is waar mutation tests van pas komen. Mutation tests wijzigen je implementat
 2. We moeten Pitest configureren in de parent- en de childpom.
 
 3. We moeten zorgen dat Pitest onze ci configuratie gebruikt.
-
-
 
 **Stappen:**
 
@@ -281,8 +269,6 @@ Als we de FAQ lezen ([FAQ](https://pitest.org/faq/)) dan staat daar:
 
 :arrow_right: Voeg alleen de pitest dependency (dus zonder de junit5 plugin) toe aan de *parent-pom* onde `pluginsManagement` -> `plugin`. Zorg dat hier de correcte versie terecht komt.
 
-
-
 2. **Voeg jvm configuratie toe zodat pitest het correcte profile gebruikt:**
 
 :arrow_right: Configureer de pitest dependency in de *child-pom* zodat deze onze ci-confirguratie oppakt:
@@ -295,11 +281,7 @@ Als we de FAQ lezen ([FAQ](https://pitest.org/faq/)) dan staat daar:
 </configuration>
 ```
 
-
-
 :arrow_right: Draai pitest: `mvn pitest:mutationCoverage`
-
-
 
 **Resultaten:**
 
@@ -325,14 +307,11 @@ Als we de FAQ lezen ([FAQ](https://pitest.org/faq/)) dan staat daar:
 
 6. Wat is het verschil tussen "No coverage" en "Survived"
 
-
-
 Het valt op dat mutation tests tamelijk langzaam zijn! Dat komt omdat de implementatiecode wordt aangepast op verschillende manieren (mutators). Daarom zou je niet elke keer mutation tests draaien. Om de tests sneller te maken, kan je ervoor kiezen om een history bij te houden tussen elke run. Daarvoor kan telkens het volgende commando gebruiken: 
 
 `mvnw -DwithHistory org.pitest:pitest-maven:mutationCoverage`.
 
 In je build zou je dit misschien kunnen cachen. 
-
 
 Ook hier kunnen we de build laten falen als bepaalde doelen niet worden gehaald. 
 
@@ -357,23 +336,17 @@ Tot nu toe heb je:
 
 Nu gaan we dit integreren in GitHub Actions voor het Lingo-project.
 
-
-
 We maken hier bewust twee aparte runs:
 
 1. Een snelle build + unit test run
 
 2. Een aparte mutation testing run
 
-
-
 Waarom?
 
 Omdat mutation testing aanzienlijk trager is dan unit testing.
 
 In jullie eigen project mogen jullie straks zelf bepalen hoe jullie dit willen organiseren.
-
-
 
 #### 4.1 Snelle build-run (unit tests + JaCoCo)
 
@@ -386,8 +359,6 @@ Deze moet:
 - `mvn verify` draaien
 
 - de build laten falen bij onvoldoende branch coverage
-
-
 
 **Vraag 1:**
 
@@ -403,8 +374,6 @@ Wat gebeurt er als je branch coverage onder de ingestelde minimum waarde komt?
 
 Op welk moment in de pipeline wordt de build rood?
 
-
-
 **Stap 2: raporten opnemen in GitHub actions:**
 
 In onze continuous integration pipeline (‘CI’) draaien we steeds tests om te bepalen in hoeverre de functionaliteit overeenkomt met de specificatie. Daarnaast kunnen we een minimumpercentage aan line, branch en mutation coverage afdwingen. 
@@ -412,27 +381,19 @@ Om echter een goed beeld te geven van hoeveel code (en welke code) gedekt wordt 
 
 Er is een standaard GitHub Action om bepaalde artifacts (resultaten van een CI-run) te bewaren. Deze heet: actions/upload-artifact. Deze artefacten worden standaard voor 90 dagen bewaard.
 
-
-
 :arrow_right: Bekijk de documentatie: [GitHub - actions/upload-artifact](https://github.com/actions/upload-artifact)
 
 :arrow_right: Gebruik de documentatie om een "Upload JaCoCo report" stap toe te voegen
 
 :arrow_right: commit en push je wijzigingen.
 
-
-
 **Vraag 4:**
 
 Waar kun je het JaCoCo HTML-rapport terugvinden in GitHub?
 
-
-
 **Vraag 5:**
 
 Waarom is het waardevol dat deze run snel blijft?
-
-
 
 #### 4.2 Mutation testing toevoegen aan GitHub Action voor Lingo
 
@@ -441,8 +402,6 @@ Nu maken we een tweede workflow.
 Maak:
 
 `.github/workflows/pitest.yml`
-
-
 
 ##### Eisen aan de trigger
 
@@ -453,8 +412,6 @@ Je workflow moet:
 - óók handmatig te starten zijn via GitHub (hint: “run workflow”)
 
 > Let op: dit is bewust anders dan build.yml, want mutation testing is zwaar.
-
-
 
 ##### Stap 2 — Configureer de job
 
@@ -480,8 +437,6 @@ Gebruik het Maven-commando uit de PITest quickstart (Maven variant):
 
 > Gebruik NIET alleen `mvn verify`, want dan draait PIT niet automatisch.
 
-
-
 :arrow_right: Maak een Pull Request aan.
 
 Bij je PR zie je nu dat je pipelines draaien of het resultaat van hun run:
@@ -501,8 +456,6 @@ Eisen:
 Controle:
 
 - ga naar GitHub Actions → open de run → download het artifact → open de `index.html` van het rapport
-
- 
 
 #### 4.3 (Optioneel) PIT sneller maken met history
 
@@ -542,3 +495,11 @@ En pas de run aan:
 ```
 
 Dit is een bonusstap.
+
+
+
+## Pas deze kennis met je team toe op je project
+
+[Line Branch en Mutation Coverage in je project ](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Line-Branch-en-Mutation-Coverage-in-je-project)
+
+En werk daarmee aan dit portfolio item:

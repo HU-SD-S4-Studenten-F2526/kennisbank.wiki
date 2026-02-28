@@ -263,28 +263,12 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 ### Refinement meeting
 
-| Kwaliteitscriterium                                    | Omschrijving                                                                                                                                                                                                                  |
-| ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Heldere en professioneel geformuleerde backlog-items   | De backlog-items zijn eenduidig, concreet en begrijpelijk geformuleerd. User stories volgen een logische structuur, bugs zijn reproduceerbaar beschreven en technical debt-items maken duidelijk waarom verbetering nodig is. |
-| Duidelijk onderscheid tussen typen werk                | Er is zichtbaar onderscheid gemaakt tussen user stories, bugs, technical debt (en eventueel spikes). Het gekozen type past inhoudelijk bij het werk en is correct gelabeld en gestructureerd in GitHub.                       |
-| Concreet en toetsbaar geformuleerde acceptatiecriteria | Acceptatiecriteria zijn specifiek, controleerbaar en maken duidelijk wanneer een item “done” is. Ze voorkomen interpretatieverschillen tijdens de sprint.                                                                     |
-| Inhoudelijke diepgang tijdens refinement               | Discussies tijdens refinement gaan over scope, afhankelijkheden, risico’s en haalbaarheid. Er wordt zichtbaar nagedacht over wat het werk precies inhoudt en waar onduidelijkheden zitten.                                    |
-| Logische en navolgbare relatieve schatting             | De gekozen story points zijn consistent en onderbouwd. Uitschieters zijn besproken en leiden tot gedeeld begrip binnen het team. De schatting toont inzicht in relatieve complexiteit.                                        |
-| Samenhang en afhankelijkheden expliciet gemaakt        | Afhankelijkheden tussen stories zijn herkend en benoemd. De backlog toont logische volgordelijkheid en voorkomt dat onvoorbereid werk in de sprint terechtkomt.                                                               |
-| Professionele inrichting van GitHub backlog            | De backlog is overzichtelijk ingericht met duidelijke titels, labels, templates en structuur. Het geheel oogt als een professioneel werkbord dat direct uitvoerbaar is.                                                       |
-
-### Refinement meeting
-
-
-
 | Kwaliteitscriterium                                                              | Omschrijving                                                                                                                                                                                              |
 | -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Voorbereid                                                                       | Een goede refinement is voorbereid. Denk aan een vooropgestelde agenda, iedereen neemt vantevoren de items door om zo effectiever de refinement in te gaan                                                |
 | Inhoudelijke discussies                                                          | Er wordt inhoudelijk op het specifieke item gediscussieerd. Randzaken worden wel onthouden / geadministreerd, maar niet inhoudelijk bediscussieerd                                                        |
 | Getimeboxt                                                                       | Een refinement mag niet te lang duren                                                                                                                                                                     |
 | Uitkomst zijn items danwel DOR, danwel expliciet geparkeerd met duidelijk nawerk | Besproken items zijn danwel klaar om op te pakken (en dus gepokerd), anderzijds kan de conclusie zijn dat een item nog niet duidelijk genoeg is, in welk geval deze nog verder uitgewerkt dient te worden |
-
-
 
 ---
 
@@ -302,7 +286,16 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 ## 6. Pipeline: build, deployment en quality checks
 
-*(Geen expliciete criteria vastgesteld)*
+### CI Strategie
+
+| Kwaliteitscriterium                 | Omschrijving                                                                                                                                                          |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Duidelijke keuze pipeline-structuur | Er is expliciet gekozen voor één gezamenlijke pipeline of aparte pipelines voor frontend en backend. Deze keuze is consequent doorgevoerd in het document.            |
+| Onderbouwde argumentatie            | De gemaakte keuze(s) zijn onderbouwd met minimaal 2 inhoudelijke argumenten die passen bij jullie project. Er is minimaal één trade-off benoemd (voordeel én nadeel). |
+| Heldere CI-triggers                 | Er is concreet beschreven bij welke gebeurtenissen CI draait (bijv. push, PR, merge naar main). Het is duidelijk waarom dit past binnen GitHub Flow.                  |
+| Bescherming en feedbackmoment       | Het document maakt duidelijk wat jullie willen beschermen (bijv. main), wanneer feedback moet komen en wanneer feedback te laat is.                                   |
+| Concreet en implementeerbaar        | De beschrijving is zo concreet dat iemand anders de pipeline kan bouwen: het is duidelijk welke checks draaien en wat er gebeurt als een stap faalt.                  |
+| Professioneel en onderhoudbaar      | Het document staat op een logische plek in de repository, is makkelijk vindbaar en wordt gedurende het semester bijgewerkt bij wijzigingen.                           |
 
 ---
 

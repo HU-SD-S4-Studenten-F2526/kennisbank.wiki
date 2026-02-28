@@ -451,8 +451,6 @@ Jijzelf en je projectteam (de volledige Scrum‑teamleden die deelnemen aan de s
 
 We gaan er van uit dat je al vaker een retro hebt gedaan, daarom lichten we niet het belang en nut van een retro toe. Enkel de vorm.
 
-
-
 Kies een leuke / interessante vorm, doe inspiratie op uit: https://www.funretrospectives.com/, of kijk eens naar lean coffee: [What is Lean Coffee? - an introduction to agenda-less meetings](https://agilecoffee.com/leancoffee/)
 
 ### Wat is het resultaat
