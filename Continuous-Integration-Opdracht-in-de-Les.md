@@ -267,7 +267,7 @@ Jijzelf en je projectteam. Jullie zijn gezamelijk verantwoordelijk voor de keuze
 
 **Wat ga je doen**
 
-*Het architectuur document staat in je GitHib repo, is in md geschreven en bestaat uit 1 of meerdere pagina's.* *Maar dit document aan in je repository.*
+*Het architectuur document staat in je GitHib repo, is in md geschreven en bestaat uit 1 of meerdere pagina's.* *Maak dit document aan in je repository.*
 
 Je behandelt met je team de volgende kwesties:
 
@@ -345,8 +345,6 @@ Een kort ontwerpdocument waarin staat:
 Dit document vormt de basis voor het daadwerkelijk bouwen van jullie pipelines.
 
 **Werk dit document bij gedurende het verloop van het semester**.
-
-
 
 ### Criteria
 

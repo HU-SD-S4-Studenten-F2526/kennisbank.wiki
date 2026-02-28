@@ -17,7 +17,7 @@
 
 #### Vorm:
 
-Een geschreven architectuur document waarin je de CI/CD architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
+Een geschreven hoofdstuk van het architectuur document waarin je de CI/CD architectuurkeuzes beschrijft en onderbouwt voordat jullie de pipeline bouwen.
 
 Dit document staat in je project repo en is geschreven in markdown.
 
