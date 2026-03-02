@@ -1,9 +1,10 @@
 # De Codebase
 
-| Portfolio item                                | LU1 Onderzoekend | LU2 Organiserend | LU3 Interactief | LU4 Lerend | LU5 Architectuur | LU6 Realiseren | LU7 DevOps | LU8 ISO |
-| --------------------------------------------- | ---------------- | ---------------- | --------------- | ---------- | ---------------- | -------------- | ---------- | ------- |
-| [1. Unit testen domein](#1-unittesten-domein) |                  |                  |                 |            |                  | X              |            |         |
-| 2. Unittesten Service laag                    |                  |                  |                 |            |                  | X              |            |         |
+| Portfolio item                                                                 | LU1 Onderzoekend | LU2 Organiserend | LU3 Interactief | LU4 Lerend | LU5 Architectuur | LU6 Realiseren | LU7 DevOps | LU8 ISO |
+| ------------------------------------------------------------------------------ | ---------------- | ---------------- | --------------- | ---------- | ---------------- | -------------- | ---------- | ------- |
+| [1. Unit testen domein](#1-unittesten-domein)                                  |                  |                  |                 |            |                  | X              | X          |         |
+| [2. Unittesten Service laag](S4-Portfolio-de-Codebase#unittesten-service-laag) |                  |                  |                 |            |                  | X              | X          |         |
+| 3. Integratietesten Service en/of Controller                                   |                  |                  |                 |            |                  |                |            |         |
 
 ## 
 
@@ -13,19 +14,7 @@
 
 ### Vorm van de opdracht
 
-Een portfolio-item waarin je aantoont dat je domeinlogica in de backend test met unit tests. Je levert bewijs in de vorm van:
-
-- een **issue/story** waar je aan gewerkt hebt,
-
-- je **commit(s)** en **pull request**,
-
-- de **unit tests** die je hebt geschreven/verbeterd,
-
-- de **feedback** die je hebt gekregen en wat je daarmee hebt gedaan,
-
-- (indien aanwezig) bewijs dat je wijziging de **(branch) coverage niet omlaag brengt**.
-
-*(Kort en navolgbaar: iemand anders moet jouw redenering kunnen volgen zonder jouw project te kennen.)*
+Een portfolio-item waarin je aantoont dat je domeinlogica in de backend test met unit tests.
 
 ### Wie werken er mee
 
@@ -87,19 +76,21 @@ Daarbij:
    
    - Indien jullie automatische coverage-checks hebben: je toont aan dat jouw wijziging de coverage niet verlaagt.
 
-### Wat is het resultaat:
+### Wat is het resultaat
 
-Een professioneel uitgewerkte story met unit tests waarin:
+Je levert bewijs in de vorm van:
 
-- Alle relevante testpaden aantoonbaar zijn afgedekt.
+- een **issue/story** waar je aan gewerkt hebt -> linkje naar het project board
 
-- Equivalentieklassen en grenswaarden bewust zijn toegepast.
+- je **commit(s)** en **pull request** -> link naar de PR
 
-- Unit tests voldoen aan de kwaliteitscriteria uit de les.
+- de **unit tests** die je hebt geschreven/verbeterd -> link naar de commit
 
-- Feedback is verwerkt en je verbetering zichtbaar is.
+- de **feedback** die je hebt gekregen en wat je daarmee hebt gedaan -> link naar PR
 
-- (Indien van toepassing) de coverage minimaal gelijk is gebleven.
+- (indien aanwezig) bewijs dat je wijziging de **(branch) coverage niet omlaag brengt**. -> link naar pipeline run met coveragecheck / screenshot
+
+*(Kort en navolgbaar: iemand anders moet jouw redenering kunnen volgen zonder jouw project te kennen.)*
 
 ### Portfolio activiteit:
 
@@ -123,7 +114,7 @@ Quality Management les 3 en 4
 
 - **Volledige paddekking in gedrag:** happy path, alternatieve paden en foutpaden zijn expliciet getest.
 
-- **Equivalentieklassen & grenswaarden zijn zichtbaar gebruikt:** je laat (bijv. in een klein tabelletje) zien welke klassen je hebt gekozen en welke grenswaarden je test (net binnen/net buiten).
+- Equivalentieklassen & grenswaarden zijn gebruikt
 
 - **Geen “over-testen”:** je test niet “alle waarden”, maar de **unieke gedragingen**.
 
@@ -145,25 +136,11 @@ Quality Management les 3 en 4
 
 ---
 
-## Unittesten Service laag
+## 2. Unittesten Service laag
 
 ### Vorm van de opdracht
 
 Een portfolio-item waarin je aantoont dat je de **service-laag in de backend** test met unit tests, in volledige isolatie van externe afhankelijkheden.
-
-Je levert bewijs in de vorm van:
-
-- een **issue/story** waar je aan gewerkt hebt,
-
-- je **commit(s)** en **pull request**,
-
-- de **unit tests** die je hebt geschreven/verbeterd,
-
-- de **feedback** die je hebt gekregen en wat je daarmee hebt gedaan,
-
-- (indien aanwezig) bewijs dat je wijziging de **(branch) coverage niet omlaag brengt**.
-
-*(Kort en navolgbaar: iemand anders moet jouw redenering kunnen volgen zonder jouw project te kennen.)*
 
 ### Wie werken er mee
 
@@ -173,29 +150,7 @@ Jijzelf en je projectteam (medestudenten). Jullie zijn gezamenlijk verantwoordel
 
 Je kiest een **story/issue** waarin service-logica wordt geïmplementeerd of aangepast 
 
-#### 1. Analyseer je de service-logica
-
-Je kijkt niet alleen naar de code, maar naar het **gedrag van de methode**.
-
-- Welke afhankelijkheden worden aangeroepen?
-
-- Welke beslissingen zitten er in de code?
-
-- Welke testpaden zijn er?
-  
-  - happy path
-  
-  - alternatieve paden
-  
-  - foutpaden (exceptions)
-
-- Welke interacties moeten plaatsvinden met:
-  
-  - repository
-  
-  - andere services
-
-#### 2. Ontwerp je je unit tests bewust
+Je schrijft en ontwerpt je testen bewust zoals geleerd tijdens de workshop.
 
 Bij service-tests betekent dat:
 
@@ -204,10 +159,6 @@ Bij service-tests betekent dat:
 - Elke exception-flow wordt getest.
 
 - Interacties met mocks worden geverifieerd (`verify()`).
-
-- Onnodige interacties worden uitgesloten (`verifyNoInteractions()` indien passend).
-
-Belangrijk:
 
 Je test:
 
@@ -225,21 +176,21 @@ Je test niet:
 
 - De database.
 
-### Wat is het resultaat:
+### Wat is het resultaat
 
-Een professioneel uitgewerkte story met service-unit-tests waarin:
+Je levert bewijs in de vorm van:
 
-- Alle relevante gedrags- en foutpaden aantoonbaar zijn afgedekt.
+- een **issue/story** waar je aan gewerkt hebt -> linkje naar het project board
 
-- Interacties met dependencies correct zijn getest.
+- je **commit(s)** en **pull request** -> link naar de PR
 
-- Mocks correct en bewust zijn gebruikt.
+- de **unit tests** die je hebt geschreven/verbeterd -> link naar de commit
 
-- Tests voldoen aan de kwaliteitscriteria uit de les.
+- de **feedback** die je hebt gekregen en wat je daarmee hebt gedaan -> link naar PR
 
-- Feedback is verwerkt en je verbetering zichtbaar is.
+- (indien aanwezig) bewijs dat je wijziging de **(branch) coverage niet omlaag brengt**. -> link naar pipeline run met coveragecheck / screenshot
 
-- (Indien van toepassing) de coverage minimaal gelijk is gebleven.
+*(Kort en navolgbaar: iemand anders moet jouw redenering kunnen volgen zonder jouw project te kennen.)*
 
 ### Portfolio activiteit:
 
@@ -248,3 +199,104 @@ Story
 ### Inspiratie
 
 Les 5 Quality Management
+
+--- 
+
+### 3. Integratietesten Service en/of Controller
+
+### Vorm van de opdracht
+
+Een portfolio-item waarin je aantoont dat je een **integratietest** hebt geschreven voor jullie eigen backend-project.
+
+Dit mag zijn:
+
+- een **service-integratietest** (service + domein, gemockte infrastructuur),
+
+- een **controller-integratietest** met `@SpringBootTest` en `MockMvc`,
+
+- of een combinatie van beide.
+
+Je laat zien dat je bewust kiest welk integratieniveau je test en waarom.
+
+### Wie werken er mee
+
+Jijzelf en je projectteam.  
+In dit item toon jij aan dat je begrijpt hoe integratietesten verschillen van unit tests en wanneer je welk type test inzet binnen jullie eigen architectuur.
+
+### Wat doe je
+
+Je kiest een story waarin meerdere lagen samenwerken (bijvoorbeeld: het uitvoeren van een belangrijke business-actie, het starten van een proces, foutafhandeling of statuswijziging).
+
+Afhankelijk van je keuze:
+
+#### Bij een service-integratietest:
+
+- Je test de service als echte instantie.
+
+- Je mockt repositories of externe afhankelijkheden.
+
+- Je test zowel happy flow als foutscenario’s.
+
+- Je verifieert interacties met afhankelijkheden.
+
+Je test niet: database, JPA-configuratie of Spring-configuratie.
+
+#### Bij een controller-integratietest:
+
+- Je gebruikt `@SpringBootTest` en `@AutoConfigureMockMvc`.
+
+- Je injecteert `MockMvc`.
+
+- Je simuleert HTTP-requests met `MockMvcRequestBuilders`.
+
+- Je controleert statuscodes én response-inhoud met matchers zoals:
+  
+  - `status()`
+  
+  - `jsonPath()`
+  
+  - `content()`
+  
+  - `header()` of `cookie()`
+
+Je test realistisch gedrag via HTTP, zonder een externe client te gebruiken.
+
+Minimaal toon je aan dat:
+
+- Een geldige actie succesvol verloopt.
+
+- Een ongeldige, niet-toegestane of foutieve situatie de juiste HTTP-status of exception oplevert.
+
+Je maakt expliciet duidelijk wat deze integratietest toevoegt ten opzichte van je unit tests.
+
+### Wat is het resultaat
+
+Je levert bewijs in de vorm van:
+
+- een **issue/story** waar je aan gewerkt hebt (link naar board)
+
+- je **commit(s)** en **pull request** (link naar PR)
+
+- de **integratietest(en)** die je hebt geschreven
+
+- de **feedback** die je hebt gekregen en wat je daarmee hebt gedaan
+
+- (indien aanwezig) bewijs dat je wijziging de coverage niet verslechtert
+
+Het moet voor een beoordelaar duidelijk zijn:
+
+- Welk integratieniveau je test (service of controller).
+
+- Waarom je daarvoor gekozen hebt.
+
+- Welke samenwerking tussen lagen je hiermee valideert.
+
+### Portfolio activiteit:
+
+Story
+
+### Inspiratie
+
+Les 6 - Quality Management
+
+[Workshop-Integratie-Testen-Spring](Workshop-Integratie-Testen-Spring)

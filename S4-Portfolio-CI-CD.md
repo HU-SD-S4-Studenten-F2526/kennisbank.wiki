@@ -210,15 +210,9 @@ De pipeline moet aantoonbaar:
 
 In jullie portfolio:
 
-- Een korte beschrijving van:
-  
-  - Hoe jullie CI is ingericht
-  
-  - Hoe jullie CD is ingericht
-  
-  - Welke triggers zijn geïmplementeerd
-
 - Link(s) naar de workflow-bestanden
+
+- Link naar de deployment
 
 - Screenshots of bewijs van:
   
@@ -228,11 +222,19 @@ In jullie portfolio:
   
   - (Indien van toepassing) succesvolle deployment
 
+
+
 #### Portfolio activiteit
 
 Story
 
 #### Inspiratie:
+
+[CI CD Theorie · HU-SD-S4-Studenten-F2526/kennisbank Wiki · GitHub](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/CI-CD-Theorie)
+
+[CI CD Maturity Check · HU-SD-S4-Studenten-F2526/kennisbank Wiki · GitHub](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/CI-CD-Maturity-Check)
+
+[Continuous Integration Opdracht in de Les · HU-SD-S4-Studenten-F2526/kennisbank Wiki · GitHub](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Continuous-Integration-Opdracht-in-de-Les)
 
 ----
 

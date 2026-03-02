@@ -39,7 +39,9 @@ Test doubles zijn een manier om de afhankelijkheden (dependencies of collaborato
 De term *mock* of *stub* wordt ook wel gebruikt voor het algemene fenomeen van test
 doubles, maar zijn in de strikte zin specifieke vormen van test doubles. Zie ook: [Mocks Aren't Stubs]([Mocks Aren't Stubs](https://martinfowler.com/articles/mocksArentStubs.html)
 
-Door gebruik te maken van Java *interfaces* kunnen we onze eigen *test doubles* schrijven. Omdat dit aardig wat werkis, kunnen we ook een library gebruiken. De Mockito library is een mocking library die op basis van een klasse een *mock* of een *spy* kan genereren met behulp van Java’s Reflection API. 
+Door gebruik te maken van Java *interfaces* kunnen we onze eigen *test doubles* schrijven. Omdat dit aardig wat werk is, kunnen we ook een library gebruiken. De Mockito library is een mocking library die op basis van een klasse een *mock* of een *spy* kan genereren met behulp van Java’s Reflection API. 
+
+https://site.mockito.org/
 
 ### Unit testen met test doubles
 
