@@ -1,10 +1,10 @@
 # De Codebase
 
-| Portfolio item                                                                 | LU1 Onderzoekend | LU2 Organiserend | LU3 Interactief | LU4 Lerend | LU5 Architectuur | LU6 Realiseren | LU7 DevOps | LU8 ISO |
-| ------------------------------------------------------------------------------ | ---------------- | ---------------- | --------------- | ---------- | ---------------- | -------------- | ---------- | ------- |
-| [1. Unit testen domein](#1-unittesten-domein)                                  |                  |                  |                 |            |                  | X              | X          |         |
-| [2. Unittesten Service laag](S4-Portfolio-de-Codebase#unittesten-service-laag) |                  |                  |                 |            |                  | X              | X          |         |
-| 3. Integratietesten Service en/of Controller                                   |                  |                  |                 |            |                  |                |            |         |
+| Portfolio item                                                                             | LU1 Onderzoekend | LU2 Organiserend | LU3 Interactief | LU4 Lerend | LU5 Architectuur | LU6 Realiseren | LU7 DevOps | LU8 ISO |
+| ------------------------------------------------------------------------------------------ | ---------------- | ---------------- | --------------- | ---------- | ---------------- | -------------- | ---------- | ------- |
+| [1. Unit testen domein](#1-unittesten-domein)                                              |                  |                  |                 |            |                  | X              | X          |         |
+| [2. Unittesten Service laag](#2-unittesten-service-laag)                                   |                  |                  |                 |            |                  | X              | X          |         |
+| [3. Integratietesten Service en/of Controller](3-integratietesten-service-enof-controller) |                  |                  |                 |            |                  | X`             | X          |         |
 
 ## 
 
