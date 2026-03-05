@@ -222,8 +222,6 @@ In jullie portfolio:
   
   - (Indien van toepassing) succesvolle deployment
 
-
-
 #### Portfolio activiteit
 
 Story

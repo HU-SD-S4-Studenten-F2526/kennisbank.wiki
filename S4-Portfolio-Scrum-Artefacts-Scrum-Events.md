@@ -73,8 +73,6 @@ Na afronding van deze opdracht hebben jullie: 
 
 Een document van maximaal 3 pagina’s, A4-formaat, waarin alle elementen verwerkt zijn. Het document kan gebruikt worden als bewijs voor de leeruitkomsten analyseren en organiserend vermogen.
 
-
-
 ## Portfolio activiteit: refinement
 
 ---
