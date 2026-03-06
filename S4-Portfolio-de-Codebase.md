@@ -5,7 +5,7 @@
 | [1. Unit testen domein](#1-unittesten-domein)                                              |                  |                  |                 |            |                  | X              | X          |         |
 | [2. Unittesten Service laag](#2-unittesten-service-laag)                                   |                  |                  |                 |            |                  | X              | X          |         |
 | [3. Integratietesten Service en/of Controller](3-integratietesten-service-enof-controller) |                  |                  |                 |            |                  | X`             | X          |         |
-| [4. End to end testen](S4-Portfolio-de-Codebase#3-end-to-end-testen-van-de-frontend)       |                  |                  |                 |            |                  | X              | X          |         |
+| [4. End to end testen](S4-Portfolio-de-Codebase#3-end-to-end-testen)                       |                  |                  |                 |            |                  | X              | X          |         |
 
 ## 
 
