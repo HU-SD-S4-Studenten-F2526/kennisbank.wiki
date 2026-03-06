@@ -5,7 +5,7 @@
 | [1. Unit testen domein](#1-unittesten-domein)                                              |                  |                  |                 |            |                  | X              | X          |         |
 | [2. Unittesten Service laag](#2-unittesten-service-laag)                                   |                  |                  |                 |            |                  | X              | X          |         |
 | [3. Integratietesten Service en/of Controller](3-integratietesten-service-enof-controller) |                  |                  |                 |            |                  | X`             | X          |         |
-| 4. End to end testen                                                                       |                  |                  |                 |            |                  | X              | X          |         |
+| [4. End to end testen](S4-Portfolio-de-Codebase#3-end-to-end-testen-van-de-frontend)       |                  |                  |                 |            |                  | X              | X          |         |
 
 ## 
 
@@ -162,19 +162,19 @@ Les 6 - Quality Management
 
 ---
 
-# 3. End-to-end testen van de frontend
+### 3. End-to-end testen
 
-### Vorm van de opdracht
+#### Vorm van de opdracht
 
 Een portfolio-item waarin je aantoont dat je **end-to-end tests schrijft voor de frontend** die gebruikersgedrag automatiseren in de browser.
 
 De tests zijn opgezet met **Playwright en Cucumber** en volgen het **Page Object Model (POM)** zodat de testcode onderhoudbaar blijft.
 
-### Wie werken er mee
+#### Wie werken er mee
 
 Jijzelf en je projectteam (medestudenten). Jullie werken samen aan de testautomatisering van het project, maar in dit item laat jij vooral jouw eigen bijdrage en leerproces zien.
 
-### Wat doe je
+#### Wat doe je
 
 Je kiest een **user flow** uit het project (bijvoorbeeld login, registreren of een kernfunctionaliteit van jullie applicatie).
 
@@ -190,7 +190,7 @@ Bij het ontwerpen van de test pas je bewust de principes toe die in de workshop 
 
 - kleine, gerichte scenario’s
 
-### Wat is het resultaat
+#### Wat is het resultaat
 
 Je levert bewijs in de vorm van:
 
@@ -208,7 +208,7 @@ Je levert bewijs in de vorm van:
 
 *(Kort en navolgbaar: iemand anders moet jouw redenering kunnen volgen zonder jouw project te kennen.)*
 
-### Extra uitdaging
+#### Extra uitdaging
 
 Integreer de **end-to-end tests in jullie CI pipeline**.
 
@@ -222,11 +222,11 @@ Je levert aanvullend bewijs in de vorm van:
 
 - een **pipeline run waarin de E2E tests automatisch worden uitgevoerd** -> link naar pipeline run / screenshot
 
-### Portfolio activiteit
+#### Portfolio activiteit
 
 Story
 
-### Inspiratie
+#### Inspiratie
 
 - [Workshop End to End Testing Playwright en Cucumber · HU-SD-S4-Studenten-F2526/kennisbank Wiki · GitHub](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Workshop-End-to-End-Testing-Playwright-en-Cucumber)
 
