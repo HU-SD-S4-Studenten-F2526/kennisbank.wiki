@@ -343,7 +343,7 @@ Je portfolio laat zien hoe deze elementen samenkomen in jouw ontwikkeling als be
 
 ### 4.1 Wat is een peilmoment?
 
-Een peilmoment is een **formatief moment** waarin docenten:
+Een peilmoment is een **formatief moment** waarin we (jij en je docent):
 
 - zicht krijgen op jouw ontwikkeling
 - feedback geven per leeruitkomst

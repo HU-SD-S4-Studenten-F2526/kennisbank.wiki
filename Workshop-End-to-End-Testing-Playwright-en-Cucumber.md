@@ -14,8 +14,6 @@ In deze workshop werken we met **Playwright**. We combineren Playwright met **Cu
 
 Om onze tests onderhoudbaar te houden, volgen we een architectuurpatroon: het **Page Object Model (POM)**. Daarmee scheiden we testgedrag van UI-details zoals selectors en klik-acties. Net als in productiecode denken we ook in onze testcode na over structuur en verantwoordelijkheid.
 
-
-
 Ook end-to-end tests moeten voldoen aan de **FIRST-principes**:
 
 - **Fast** – zo snel mogelijk, ondanks dat ze een volledige applicatie gebruiken
@@ -30,15 +28,13 @@ Ook end-to-end tests moeten voldoen aan de **FIRST-principes**:
 
 End-to-end tests zijn zwaarder en trager dan unit tests, maar ze geven ons vertrouwen dat het systeem als geheel werkt. Ze vormen daarmee een belangrijke laag in onze kwaliteitsstrategie.
 
-
-
 We gaan oefenen met het schrijven voor testen voor ons Lingo project. Beantwoord ook de vragen. Deze behandelen we later klassikaal.
 
 ## Testen schrijven voor one Lingo frontend
 
 ## Onze setup
 
-We hehbben de playwright cucumber dependency nodig. Doe het volgende in je IntelliJ Terminal.
+We hebben de playwright cucumber dependency nodig. Doe het volgende in je IntelliJ Terminal.
 
 ```bash
 cd frontend
@@ -48,13 +44,9 @@ npx playwright install
 
 We gaan er vanuit dat je begrijpt wat `cd frontend` en `npm install` doen. Beantwoord de volgende vragen:
 
-
-
 **vraag 1:** Waarom gebruiken we de `--save-dev` flag?
 
 **vraag 2:** Wat is/doet `npmx`?
-
-
 
 Maar de volgende mappenstructuur aan:
 
@@ -68,8 +60,6 @@ frontend/
 ```
 
 Bijvoorbeeld door in je terminal gebruik te maken van het commando `mkdir`.
-
-
 
 ### Uitleg van de mappenstructuur:
 
@@ -119,8 +109,6 @@ In `auth.page.js`, maken we voor het eerst gebruik van Playwright functies. We s
 
 Als de login pagina nu van vorm en styling verandert, hoef je nu alleen zijn POM aan te passen en niet de *cucumber features *en *step definitions*. Dit maakt je tests onderhoudbaar.
 
-
-
 📂 `support/`
 
 Hier komen we bij de onderste laag. Je vindt hier de technische infrastructuur voor cucumber/playwright. Deze staat in 
@@ -141,8 +129,6 @@ class CustomWorld {
 ```
 
 Per scenario houden we dezelfde instantie van de browser en de page vast. Als een nieuw scenario start, maakt cucumber een nieuwe “World”. Dit voorkomt dat scenario's elkaar beïnvloeden.
-
-
 
 In `hooks.js` vinden we onze lifecycles:
 
@@ -167,8 +153,6 @@ Voor elk scenario gebeurt het volgende:
 
 4. De browser wordt gesloten
 
-
-
 ### Overzicht in architectuurtermen
 
 Onze End-to-end testen volgen ook een lagen architectuur:
@@ -184,19 +168,13 @@ Onze End-to-end testen volgen ook een lagen architectuur:
 
 **vraag 4**: Welk architectuur principe dat je kent uit S3 zorgt ervoor dat POM pattern de tests onderhoudbaar maakt?
 
-
-
 Laten we nu stap voor stap een scenario implementeren.
-
-
 
 ### Ons eerste scenario schrijven
 
 Installeer eerst cross-env om onze test te laten werken op verschillende operating sysmtems (Windows en Unix based):
 
 `npm install --save-dev cross-env`
-
-
 
 #### Stap 1 — Voeg scripts toe in je bestaande `package.json`
 
@@ -221,7 +199,6 @@ export default {
     viewport: { width: 1280, height: 720 }
   }
 }; 
-
 ```
 
 #### Stap 3 — Maak World + Hooks
@@ -376,15 +353,9 @@ Then("I should be logged in as {string}", async function (username) {
 
 Draai de testen. Probeer eerst: `npm run test:e2e:headed` en dan `npm run test:e2e`.
 
-
-
 **vraag 5:** Wat is het verschil tussen `npm run test:e2e:headed` en `npm run test:e2e`?
 
 **vraag 6:** Waar staan deze geconfigureerd?
-
-
-
-
 
 ### Zelf een feature implementeren
 
@@ -394,11 +365,7 @@ Bekijk voordat je dit doet `frontend/src/services/login-service.js`.
 
 We hebben een shortcut genomen. De login is nep en gebruikt de localstorage. Dit betekent dat jouw geregistreede user niet blijft bestaan tussen twee Cucumber scenario's.
 
-
-
 **vraag 7:** Wat is localstorage en waarom onthoudt de app een geregistreerde user niet tussen twee Cucumber scenario's? 
-
-
 
 #### Stap 1 Je krijgt een feature file:
 
@@ -434,8 +401,6 @@ When(
 );
 ```
 
-
-
 #### Je gaat nu die TODO’s invullen.
 
 Hoe pak je dit aan? (methode)
@@ -460,15 +425,12 @@ Elke Gherkin step beschrijft gedrag, maar jij moet vertalen naar:
 
 Stap-voor-stap: Register flow implementeren
 
-
-
 #### Stap A — Ga handmatig naar de eerste stap in de UI
 
 1) Start de frontend
 - `npm run dev`
 
 - Open de app in je browser.
-
 2) Volg de user journey (handmatig)
 
 De feature zegt:
@@ -493,8 +455,6 @@ Doe dit nu zelf:
 
 > “Welke pagina of component en welke UI actie hoort bij deze Gherkin step?”
 
-
-
 Open de devtools:
 
 - Windows/Linux: `Ctrl + Shift + I`
@@ -502,8 +462,6 @@ Open de devtools:
 - Mac: `Cmd + Opt + I`
 
 En gebruik de inspector om een beeld te krijgen van de pagina structuur.
-
-
 
 Stap A "I navigate to login" is al geimplementeerd.
 
@@ -519,13 +477,9 @@ When("I navigate to login", async function () {
 
 De methode "goLogin" beschrijft de gebruikers handeling.
 
-
-
 #### Stap B — Welke Page Object hoort erbij?
 
 “I open the register form”
-
-
 
 Waar is de knop?
 
@@ -567,8 +521,6 @@ De authpage pom in `auth.page.js`, heeft al de login methode.
 
 We gaan hier een "register" methode aan toevoegen.
 
-
-
 #### Stap C — Gebruik DevTools inspector voor selectors
 
 Klik met je devtools inspector op het element dat je nodig hebt.
@@ -593,8 +545,6 @@ een selector vinden die:
 - begrijpelijk is
 
 - liefst uniek is
-
-
 
 #### Stap D — Playwright basics: hoe commando’s werken
 
@@ -632,15 +582,11 @@ await this.page.locator("text=Logged in as e2e_user.").waitFor();
 
 Belangrijk: Playwright commando’s zijn bijna altijd `async`, dus je gebruikt `await`.
 
-
-
 Je kunt in de documentatie van Playwright een overzicht vinden van beschikbare acties, locators en assertions:
 
 https://playwright.dev/docs/input
 
 https://playwright.dev/docs/test-assertions
-
-
 
 #### Stap E — Bouw de POM actie eerst, dan pas de step
 
@@ -711,8 +657,6 @@ Voor elke Gherkin step:
 ✅ 6. Roep methode aan in step definition  
 ✅ 7. Run test → fix selectors → run opnieuw
 
-
-
 #### Extra tips:
 
 ##### Kies selectors slim
@@ -735,15 +679,11 @@ Vermijd:
 
 - classes die UI styling zijn
 
-
-
 ##### Debug met headed mode
 
 `npm run test:e2e:headed`
 
 Dan zie je de browser en kun je “meekijken”.
-
-
 
 #### Opdracht
 
@@ -756,8 +696,6 @@ Dan zie je de browser en kun je “meekijken”.
 2. Implementeer de TODO’s in `register.steps.js` door de `AuthPage` methodes aan te roepen.
 
 3. Zorg dat de feature `register.feature` groen wordt.
-
-
 
 ## Testcode genereren – handig hulpmiddel, maar denk kritisch
 
@@ -803,8 +741,6 @@ Door cross-browser testing op te nemen in onze CI-pipeline verhogen we het vertr
 
 Cross-browser testen maakt onze E2E-laag dus niet alleen functioneel waardevol, maar ook strategisch belangrijk voor kwaliteit.
 
-
-
 #### Volg best practices
 
 We hebben je hiermee een samenvatting van de Playwright best practices gegven. **Check bij ieder framework dat je gebruikt de best practices.** Die van Playwright vind je hier:
@@ -814,8 +750,6 @@ https://playwright.dev/docs/best-practices
 Hier vind je de Playwright documentatie over codegen:
 
 https://playwright.dev/docs/codegen-intro
-
-
 
 ### Vragen:
 

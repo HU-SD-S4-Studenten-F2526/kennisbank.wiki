@@ -128,6 +128,28 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 - Als jullie coverage checks hebben: je toont dat je wijziging de **coverage niet verlaagt**.
 
+
+
+## End to endtesten
+
+- test gebruikersgedrag
+
+- volgt FIRST
+
+- gebruikt Page Object Model
+
+- gebruikt stabiele selectors
+
+- is klein en gericht
+
+- is leesbaar
+
+- werkt in CI
+
+- is betrouwbaar
+
+- kan cross-browser draaien
+
 ---
 
 ## 2. Architectuurdocument
