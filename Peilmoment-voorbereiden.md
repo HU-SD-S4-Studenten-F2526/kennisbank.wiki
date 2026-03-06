@@ -31,7 +31,7 @@ Check of je je portfolio hebt gedeeld met AL je docenten.
 
 Ga in je portfolio naar "Doelen & Voortgang".
 
-![Peilmoment-voorbereiden-stap-1.png](C:\Users\annet.boog\semester4\kennisbank.wiki\Peilmoment-voorbereiden-stap-1.png)
+![Peilmoment-voorbereiden-stap-1.png](Peilmoment-voorbereiden-stap-1.png)
 
 **Stap 4**
 
@@ -45,6 +45,6 @@ Klik op "Nieuw evaluatieverzoek":
 
 - Kies feedback **zonder niveaus**
 
-![Peilmoment-voorbereiden-stap-feedback-zonder-niveaus.png](C:\Users\annet.boog\semester4\kennisbank.wiki\Peilmoment-voorbereiden-stap-feedback-zonder-niveaus.png)
+![Peilmoment-voorbereiden-stap-feedback-zonder-niveaus.png](Peilmoment-voorbereiden-stap-feedback-zonder-niveaus.png)
 
 - Kies voor "Opslaan en verzenden"
