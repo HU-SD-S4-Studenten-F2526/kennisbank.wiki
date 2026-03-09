@@ -2,9 +2,7 @@
 
 Verdeel de volgende drie boeken onder je teamgenoten, als je meer dan 3 teamleden hebt, kunnen 2 hetzelfde boek lezen. In de les voeg je de lering samen.
 
-
-
-Verdeel de het volgende leeswerk onder je teamgenoten:
+Verdeel de het volgende leeswerk onder je teamgenoten (zie Canvas -> Bestanden -> Software Architecture):
 
 - Robert C. Martin – Clean Architecture
   - hoofdstuk 1.1 What is design and architecture, behalve Case study, p 3 t/m 5 en p12
