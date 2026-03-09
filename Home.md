@@ -85,3 +85,12 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 | Les 2 | dinsdag 17 maart  |                                | Voorlichting jaar 3: stage en INNO <br><br>[**Daily Standup**](S4-Portfolio#portfolio-item---de-klassikale-standup) (Portfolio)                                                                                                                     |           |
 | Les 3 | woensdag 18 maart | [CI/CD theorie](CI-CD-Theorie) | CI/CD de deployment pipeline                                                                                                                                                                                                                        |           |
 | Les 4 | vrijdag 20 maart  |                                | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio)                                                                                                                                                      |           |
+
+### Week 6 (maandag 23 maart t/m vrijdag 27maart)
+
+| Les   | Datum             | Voorbereiden                             | In de les | Opmerking |
+| ----- | ----------------- | ---------------------------------------- | --------- | --------- |
+| Les 1 | maandag 23 maart  | [Lezen](Architectuur-les1-voorbereiding) | Sheets    |           |
+| Les 2 | dinsdag 24 maart  |                                          |           |           |
+| Les 3 | woensdag 25 maart |                                          |           |           |
+| Les 4 | vrijdag 27 maart  |                                          |           |           |
