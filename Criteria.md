@@ -128,8 +128,6 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 - Als jullie coverage checks hebben: je toont dat je wijziging de **coverage niet verlaagt**.
 
-
-
 ## End to endtesten
 
 - test gebruikersgedrag
@@ -152,7 +150,53 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 ---
 
-## 2. Architectuurdocument
+## 2. Architectuur
+
+### Documentatie
+
+- Gestructureerd, denk aan
+  
+  - voorblad
+  
+  - inhoudsopgave
+  
+  - inleiding
+  
+  - aanleiding / danwel referentie naar waar de aanleiding te vinden is
+  
+  - (architecturally significant) nonfunctional requirements
+  
+  - architectuur overview
+    
+    - context
+    
+    - goals & constraints
+    
+    - key design principles
+    
+    - high level architecture
+  
+  - architectural views
+    
+    - logical (modules / componenten)
+    
+    - development (class)
+    
+    - process (sequence)
+    
+    - physical / deployment
+    
+    - data
+  
+  - Technical debt
+
+- Formeel taalgebruik
+
+- Gezonde afwisseling tussen diagrammen en begeleidende tekst
+
+- Hoofdstukken en paragrafen worden ingeleid met wat tekst
+
+- Bevat geen inhoud over ontwikkelproces (SCRUM-zaken) of teamleden
 
 ### UML (algemeen)
 
