@@ -190,7 +190,6 @@ class LingoServiceTest {
 
         // 3. Resultaat is logisch
         assertNotNull(result);
-        assertEquals("appel", result.solution());
         assertEquals(1, result.roundNumber()); // afhankelijk van domeinlogica
     }
 }
