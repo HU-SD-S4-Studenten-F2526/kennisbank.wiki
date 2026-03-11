@@ -58,23 +58,7 @@ Welke handmatige stappen bestaan nog?
 
 ---
 
-## 4. Infrastructure as Code
-
-- Infrastructuur staat in versiebeheer
-
-- Omgevingen zijn reproduceerbaar
-
-- Configuratieverschillen zijn expliciet vastgelegd
-
-- Nieuwe omgevingen kunnen automatisch worden opgezet
-
-Score: ___ / 5
-
-Wat zou er gebeuren als we morgen een nieuwe omgeving moeten maken?
-
----
-
-## 5. Cultuur & Verantwoordelijkheid
+## 4. Cultuur & Verantwoordelijkheid
 
 - We hebben een stop-the-line mentaliteit
 
@@ -92,10 +76,10 @@ Wat zegt onze cultuur over onze CD-volwassenheid?
 
 # Interpretatie
 
-0–10 → We zijn nog niet klaar voor Continuous Delivery  
-10–18 → We zitten in de overgangsfase  
-18–25 → We zijn dicht bij Continuous Delivery  
-25+ → We kunnen serieus nadenken over Continuous Deployment
+0–5 → We zijn nog niet klaar voor Continuous Delivery  
+5–10 → We zitten in de overgangsfase  
+10–15 → We zijn dicht bij Continuous Delivery  
+20+ → We kunnen serieus nadenken over Continuous Deployment
 
 ---
 
@@ -111,4 +95,5 @@ Beantwoord met je team de volgende vragen:
 
 4. Is Continuous Deployment realistisch voor ons project?
 
-Verwerk de antwoorden op je vragen in je CI/CD-strategiedocument dat hoort bij dit portfolio-item: [S4 Portfolio CI/CD · CI/CD Strategie.](S4-Portfolio-CI-CD#portfolio-item---cicd-strategie-voor-je-project)
+Verwerk de antwoorden op je vragen in je CI/CD-strategiedocument dat hoort bij dit
+portfolio-item: [S4 Portfolio CI/CD · CI/CD Strategie.](S4-Portfolio-CI-CD#portfolio-item---cicd-strategie-voor-je-project)

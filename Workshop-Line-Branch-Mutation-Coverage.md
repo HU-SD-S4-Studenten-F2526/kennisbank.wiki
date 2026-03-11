@@ -213,7 +213,7 @@ JaCoCo is in de pom.xml te configureren om de build te falen. Voeg aan de bovens
                     <limit>
                         <counter>BRANCH</counter>
                         <value>COVEREDRATIO</value>
-                        <minimum>0.80</minimum>
+                        <minimum>0.90</minimum>
                     </limit>
                 </limits>
             </rule>
@@ -222,7 +222,7 @@ JaCoCo is in de pom.xml te configureren om de build te falen. Voeg aan de bovens
 </execution>
 ```
 
-Dit zorgt ervoor dat het hele project minstens een statement coverage van 80% moet hebben en minstens 80% van alle branches worden gecoverd. Ook mogen er geen classes zijn zonder tests. 
+Dit zorgt ervoor dat het hele project minstens een statement coverage van 90% moet hebben en minstens 80% van alle branches worden gecoverd. Ook mogen er geen classes zijn zonder tests. 
 Probeer het wederom uit door verify phase (mvn verify) te draaien. JaCoCo voert 3 taken (executions) bij het draaien van de tests:
 
 1. Code aanpassen zodat tijdens testen coverage-informatie verzameld kan worden
@@ -236,6 +236,8 @@ Linux/macOS (GitHub Actions):**
 **Windows (let op de quotes):**
 
 `mvn -B verify "-Dspring.profiles.active=ci"`
+
+De build zal nu moeten falen want er is niet genoeg coverage. Zet vervolgens de coverage threshold wat lager zodat je wel een acceptabel minimum afdekt, maar niet dat je eerst nog meer testen zou moeten introduceren
 
 ## 
 

@@ -42,13 +42,13 @@ npm install --save-dev playwright @cucumber/cucumber
 npx playwright install
 ```
 
-We gaan er vanuit dat je begrijpt wat `cd frontend` en `npm install` doen. Beantwoord de volgende vragen:
+We gaan ervan uit dat je begrijpt wat `cd frontend` en `npm install` doen. Beantwoord de volgende vragen:
 
-**vraag 1:** Waarom gebruiken we de `--save-dev` flag?
+**Vraag 1:** Waarom gebruiken we de `--save-dev` flag?
 
-**vraag 2:** Wat is/doet `npmx`?
+**Vraag 2:** Wat is/doet `npx`?
 
-Maar de volgende mappenstructuur aan:
+Maak de volgende mappenstructuur aan:
 
 ```gcode
 frontend/
@@ -83,7 +83,7 @@ Feature: Login
 
 Hier staan JavaScript bestanden die de koppeling vormen tussen de feature files en echte code. We noemen dit ook wel de **glue layer**; de lijm tussen voor de business begrijpbare test en testautomatiseringscode.
 
-Dit voorbeeld koppelt de When  stap uit de feature file hierboven aan executeerbare code:
+Dit voorbeeld koppelt de When stap uit de feature file hierboven aan executeerbare code:
 
 ```javascript
 When("I login with username {string} password {string}", async function (u, p) {
@@ -147,7 +147,7 @@ Voor elk scenario gebeurt het volgende:
 
 1. De browser start en de browser instantie wordt in onze *world* bewaart: `this.page`
 
-2. We navigeren naar een nieuwe pagina en ook deze word onderdeel van onze *world*
+2. We navigeren naar een nieuwe pagina en ook deze wordt onderdeel van onze *world*
 
 3. Het scenario draait
 
@@ -164,15 +164,15 @@ Onze End-to-end testen volgen ook een lagen architectuur:
 | pages            | UI abstractie    | Infrastructure adapter      |
 | support          | Technische setup | Framework config            |
 
-**vraag 3:** Welk FIRSST principe wordt gevolgt door het gebruik van de support laag?
+**Vraag 3:** Welk FIRSTT principe wordt gevolgd door het gebruik van de supportlaag?
 
-**vraag 4**: Welk architectuur principe dat je kent uit S3 zorgt ervoor dat POM pattern de tests onderhoudbaar maakt?
+**Vraag 4**: Welk architectuur principe dat je kent uit S3 zorgt ervoor dat POM pattern de tests onderhoudbaar maakt?
 
 Laten we nu stap voor stap een scenario implementeren.
 
 ### Ons eerste scenario schrijven
 
-Installeer eerst cross-env om onze test te laten werken op verschillende operating sysmtems (Windows en Unix based):
+Installeer eerst cross-env om onze test te laten werken op verschillende Operating systems (Windows en Unix based):
 
 `npm install --save-dev cross-env`
 
@@ -353,19 +353,19 @@ Then("I should be logged in as {string}", async function (username) {
 
 Draai de testen. Probeer eerst: `npm run test:e2e:headed` en dan `npm run test:e2e`.
 
-**vraag 5:** Wat is het verschil tussen `npm run test:e2e:headed` en `npm run test:e2e`?
+**Vraag 5:** Wat is het verschil tussen `npm run test:e2e:headed` en `npm run test:e2e`?
 
-**vraag 6:** Waar staan deze geconfigureerd?
+**Vraag 6:** Waar staan deze geconfigureerd?
 
 ### Zelf een feature implementeren
 
-We gaan nu de register flow test-automatiseren.
+We gaan nu de registerflow test-automatiseren.
 
 Bekijk voordat je dit doet `frontend/src/services/login-service.js`.
 
-We hebben een shortcut genomen. De login is nep en gebruikt de localstorage. Dit betekent dat jouw geregistreede user niet blijft bestaan tussen twee Cucumber scenario's.
+We hebben een shortcut genomen. De login is nep en gebruikt de localstorage. Dit betekent dat jouw geregistreerde user niet blijft bestaan tussen twee Cucumber scenario's.
 
-**vraag 7:** Wat is localstorage en waarom onthoudt de app een geregistreerde user niet tussen twee Cucumber scenario's? 
+**Vraag 7:** Wat is localstorage en waarom onthoudt de app een geregistreerde user niet tussen twee Cucumber scenario's? 
 
 #### Stap 1 Je krijgt een feature file:
 
@@ -463,11 +463,11 @@ Open de devtools:
 
 En gebruik de inspector om een beeld te krijgen van de pagina structuur.
 
-Stap A "I navigate to login" is al geimplementeerd.
+Stap A "I navigate to login" is al geïmplementeerd.
 
 Als je de inspector gebruikt, dan zie je dat de navigatie naar login gebeurt via `nav-bar`.
 
-In onze login stepst gebruiken we daarom het "nav" POM:
+In onze login steps gebruiken we daarom het "nav" POM:
 
 ```javascript
 When("I navigate to login", async function () {
