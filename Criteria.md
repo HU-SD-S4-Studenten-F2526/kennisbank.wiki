@@ -328,6 +328,20 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 - Heldere en volledige documentatie (denk aan notulen, bevestigingsmails, etc.)
 
+### Stand-up
+
+- Iedereen is actief betrokken en doet mee 
+- Efficient: geen langdradige discussies, grotere problemen worden na de standup verder opgepakt 
+- Er is structuur in de standup 
+- positieve, bemoedigende sfeer. Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar. 
+- De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates. 
+
+### User stories
+
+Voldoen aan INVEST
+
+
+
 ### Refinement meeting
 
 | Kwaliteitscriterium                                                              | Omschrijving                                                                                                                                                                                              |
