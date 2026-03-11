@@ -99,6 +99,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
   - Given
   - When
   - Then
+- executable specification
 
 ### Unit testen
 
