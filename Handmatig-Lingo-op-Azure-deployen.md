@@ -1,8 +1,8 @@
-# Workshop: Lingo handmatig deployen in Azure
+# Opdracht: Lingo handmatig deployen in Azure
 
-## Doel van deze workshop
+## Doel van deze opdracht
 
-In deze workshop doe je eerste ervaring op met handmatig deployen naar Azure.
+In deze opdracht doe je eerste ervaring op met handmatig deployen naar Azure.
 
 Het doel is **niet** dat alles perfect werkt of dat Lingo applicatie al volledig werkt.
 Het doel is dat je snapt:
@@ -13,7 +13,7 @@ Het doel is dat je snapt:
 
 ## Leerdoelen
 
-Na deze workshop kun je:
+Na deze opdracht kun je:
 
 1. Een Azure SQL-server en database aanmaken (free tier waar mogelijk).
 2. Een backend `.jar` deployen naar een Azure App Service.
@@ -87,4 +87,4 @@ Na deze workshop kun je:
 
 - Stop de Azure services om kosten te beperken.
 
-> Tip: Het is helemaal prima als niet alles werkt. Deze workshop draait om ervaring opdoen met het deploymentproces.
+> Tip: Het is helemaal prima als niet alles werkt. Deze opdracht draait om ervaring opdoen met het deploymentproces.
