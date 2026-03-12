@@ -1,31 +1,53 @@
 # Semester S4
 
-Periode: **maandag 9 februari t/m zondag 12 juli**
+Periode: **maandag 9 februari t/m zondag 12 juli**  
 
-| Sprint | Week    | Start week      | Thema                      | Review             |
-| ------ | ------- | --------------- | -------------------------- | ------------------ |
-|        | 7 (1)   | 9 feb 2026      | Introductie                |                    |
-|        | 8       | 16 feb 2026     | ⚪ Vakantie                 |                    |
-| 0      | 9 (2)   | 23 feb 2026     | Kennismaking opdrachtgever |                    |
-| 1      | 10 (3)  | 2 mrt 2026      | 🟡 Quality Management      |                    |
-|        | 11 (4)  | 9 mrt 2026      | 🟡                         |                    |
-| 2      | 12 (5)  | **16 mrt 2026** | 🟡                         | 🟢 Review carousel |
-|        | 13 (6)  | 23 mrt 2026     | 🔵 Architecture            |                    |
-| 3      | 14 (7)  | **30 mrt 2026** | 🔵                         | 🟢 Review carousel |
-|        | 15 (8)  | 6 apr 2026      | 🔵                         |                    |
-| 4      | 16 (9)  | **13 apr 2026** | 🔵                         | 🟢 Review carousel |
-|        | 17 (10) | 20 apr 2026     | Carrièreweek               |                    |
-|        | 18      | 27 apr 2026     | ⚪ Vakantie                 |                    |
-| 5      | 19 (11) | **4 mei 2026**  | 🟣 Advanced Coding         | 🟢 Review carousel |
-|        | 20 (12) | 11 mei 2026     | 🟣                         |                    |
-| 6      | 21 (13) | **18 mei 2026** | 🟣                         | 🟢 Review carousel |
-|        | 22 (14) | 25 mei 2026     | 🟣                         |                    |
-| 7      | 23 (15) | **1 jun 2026**  | 🔶 Spikes                  | 🟢 Review carousel |
-|        | 24 (16) | 8 jun 2026      | 🔶                         |                    |
-|        | 25 (17) | **15 jun 2026** | 🔶                         | 🟢 Review carousel |
-|        | 26 (18) | 22 juni 2026    | Afronding                  |                    |
-|        | 27 (19) | 29 juni 2026    | Verbetering                |                    |
-|        | 28 (20) | 13 juli 2026    | Verbetering                |                    |
+
+
+🟩 Projectles
+
+🟢 Review Carousel 
+
+🟥 Proeve van bekwaamheid
+
+⚪ feestdag/ vakantie
+
+🚀 Carriere gerelateerd
+
+🟡 Quality Management
+
+🔵 Architecture
+
+🟣 Advanced Coding
+
+🔶 Spikes
+
+## 
+
+| Sprint | Specialisatie         | Week                                                                                                                       | Maandag                    | Dinsdag | Woensdag | Vrijdag  |
+| ------ | --------------------- | -------------------------------------------------------------------------------------------------------------------------- | -------------------------- | ------- | -------- | -------- |
+|        |                       | [7 (1) 9 feb](https://chatgpt.com/c/69b28d68-e830-838b-b578-2fc7ec963f2c#week-1-maandag-9-februari-tm-vrijdag-13-februari) | Introductie                |         |          |          |
+|        | ⚪ Vakantie            | 816 feb                                                                                                                    |                            |         |          |          |
+| 0      |                       | [9 (2) 23 feb](https://chatgpt.com/c/week-2-maandag-23-februari-tm-vrijdag-27-februari)                                    | Kennismaking opdrachtgever |         |          |          |
+| 1      | 🟡 Quality Management | [10 (3)2 mrt](https://chatgpt.com/c/69b28d68-e830-838b-b578-2fc7ec963f2c#week-3-maandag-2-maart-tm-vrijdag-6-maart)        |                            |         |          |          |
+|        | 🟡                    | 11 (4)9 mrt                                                                                                                |                            |         |          |          |
+| 2      | 🟡                    | **12 (5) <br>16 mrt**                                                                                                      | 🟢 Review carousel         | 🟩      | 🟡CI/CD  | 🟥Proeve |
+|        | 🔵 Architecture       | 13 (6) <br>23 mrt                                                                                                          | 🔵 1                       | 🔵 2    | 🟩       | 🟩       |
+| 3      | 🔵                    | **14 (7) <br>30 mrt**                                                                                                      | 🟢 Review carousel         | 🔵 3    | ⚪VRIJ    | 🟩       |
+|        | 🔵                    | 15 (8) <br>6 apr                                                                                                           | ⚪VRIJ                      | 🚀      | 🟩       | 🟩       |
+| 4      | 🔵                    | **16 (9) <br>13 apr**                                                                                                      | 🟢 Review carousel         | 🔵4     | 🔵5      | 🟥Proeve |
+|        | 🚀 Carriere week      | 17 (10) <br>20 apr                                                                                                         |                            |         |          |          |
+|        | ⚪ Vakantie            | 18 <br>27 apr                                                                                                              |                            |         |          |          |
+| 5      | 🟣 Advanced Coding    | **19 (11) <br>4 mei**                                                                                                      | 🟢 Review carousel         | ⚪VRIJ   |          |          |
+|        | 🟣                    | 20 (12) <br>11 mei                                                                                                         |                            |         |          |          |
+| 6      | 🟣                    | **21 (13) <br>18 mei**                                                                                                     | 🟢 Review carousel         |         |          |          |
+|        | 🟣                    | 22 (14) <br>25 mei                                                                                                         | ⚪VRIJ                      |         |          | 🟥Proeve |
+| 7      | 🔶 Spikes             | **23 (15) <br>1 jun**                                                                                                      | 🟢 Review carousel         |         |          |          |
+|        | 🔶                    | 24 (16) <br>8 jun                                                                                                          |                            |         |          |          |
+|        | 🔶                    | **25 (17) <br>15 jun**                                                                                                     | 🟢 Review carousel         |         |          |          |
+|        |                       | 26 (18) <br>22 jun                                                                                                         | Afronding                  |         |          |          |
+|        |                       | 27 (19) <br>29 jun                                                                                                         | Verbetering                |         |          |          |
+|        |                       | 28 (20) <br>13 jul                                                                                                         | Verbetering                |         |          |          |
 
 ## Introductieweken
 
@@ -40,7 +62,7 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 ### Vakantie (maandag 16 februari t/m vrijdag 20 februari)
 
-> **Vakantie** — geen lessen gepland.
+> **Vakantie** — geen lessen gepland.  
 
 ### Week 2 (maandag 23 februari t/m vrijdag 27 februari)
 
@@ -79,18 +101,71 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 #### Sprint 2
 
-| Les   | Datum             | Voorbereiden                   | In de les                                                                                                                                                                                                                                           | Opmerking |
-| ----- | ----------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
-| Les 1 | maandag 16 maart  |                                | [**Planning Meeting**](S4-Portfolio#portfolio-item---de-planning-meeting) (Portfolio)<br>[**Review sessie**](S4-Portfolio#portfolio-item---de-review-sessie) (Portfolio)<br>[**Retrospective**](S4-Portfolio#portfolio-item---de-retro) (Portfolio) |           |
-| Les 2 | dinsdag 17 maart  |                                | Voorlichting jaar 3: stage en INNO <br><br>[**Daily Standup**](S4-Portfolio#portfolio-item---de-klassikale-standup) (Portfolio)                                                                                                                     |           |
-| Les 3 | woensdag 18 maart | [CI/CD theorie](CI-CD-Theorie) | CI/CD de deployment pipeline                                                                                                                                                                                                                        |           |
-| Les 4 | vrijdag 20 maart  |                                | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio)                                                                                                                                                      |           |
+| Les   | Datum             | Voorbereiden                   | In de les                                                                                      | Portfolio items                                                                                                                                                                                                                                     |
+| ----- | ----------------- | ------------------------------ | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Les 1 | maandag 16 maart  |                                |                                                                                                | [**Planning Meeting**](S4-Portfolio#portfolio-item---de-planning-meeting) (Portfolio)<br>[**Review sessie**](S4-Portfolio#portfolio-item---de-review-sessie) (Portfolio)<br>[**Retrospective**](S4-Portfolio#portfolio-item---de-retro) (Portfolio) |
+| Les 2 | dinsdag 17 maart  |                                | Voorlichting jaar 3: stage en INNO <br>                                                        | [**Daily Standup**](S4-Portfolio#portfolio-item---de-klassikale-standup) (Portfolio)                                                                                                                                                                |
+| Les 3 | woensdag 18 maart | [CI/CD theorie](CI-CD-Theorie) | CI/CD de deployment pipeline                                                                   | **CI/CD strategie**<br>**CI/CD implementatie**                                                                                                                                                                                                      |
+| Les 4 | vrijdag 20 maart  |                                | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio) | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio)                                                                                                                                                      |
 
 ### Week 6 (maandag 23 maart t/m vrijdag 27maart)
 
-| Les   | Datum             | Voorbereiden                             | In de les | Opmerking |
-| ----- | ----------------- | ---------------------------------------- | --------- | --------- |
-| Les 1 | maandag 23 maart  | [Lezen](Architectuur-les1-voorbereiding) | Sheets    |           |
-| Les 2 | dinsdag 24 maart  |                                          |           |           |
-| Les 3 | woensdag 25 maart |                                          |           |           |
-| Les 4 | vrijdag 27 maart  |                                          |           |           |
+| Les   | Datum             | Voorbereiden                             | In de les | Portfolio items |
+| ----- | ----------------- | ---------------------------------------- | --------- | --------------- |
+| Les 1 | maandag 23 maart  | [Lezen](Architectuur-les1-voorbereiding) | Sheets    |                 |
+| Les 2 | dinsdag 24 maart  |                                          |           |                 |
+| Les 3 | woensdag 25 maart |                                          |           |                 |
+| Les 4 | vrijdag 27 maart  |                                          |           |                 |
+
+### Week 7 (maandag 30 maart t/m vrijdag 3 april)
+
+| Les   | Datum            | Voorbereiden | In de les | Opmerking     |
+| ----- | ---------------- | ------------ | --------- | ------------- |
+| Les 1 | maandag 30 maart |              |           |               |
+| Les 2 | dinsdag 31 maart |              |           |               |
+| Les 3 | woensdag 1 april |              |           |               |
+| Les 4 | vrijdag 3 april  |              |           | **Vrije dag** |
+
+### Week 8 (maandag 6 april t/m vrijdag 10 april)
+
+| Les   | Datum            | Voorbereiden | In de les | Opmerking     |
+| ----- | ---------------- | ------------ | --------- | ------------- |
+| Les 1 | maandag 6 april  |              |           | **Vrije dag** |
+| Les 2 | dinsdag 7 april  |              |           |               |
+| Les 3 | woensdag 8 april |              |           |               |
+| Les 4 | vrijdag 10 april |              |           |               |
+
+### Week 9 (maandag 13 april t/m vrijdag 17 april)
+
+| Les   | Datum             | Voorbereiden | In de les | Opmerking |
+| ----- | ----------------- | ------------ | --------- | --------- |
+| Les 1 | maandag 13 april  |              |           |           |
+| Les 2 | dinsdag 14 april  |              |           |           |
+| Les 3 | woensdag 15 april |              |           |           |
+| Les 4 | vrijdag 17 april  |              |           |           |
+
+### Week 10 (maandag 20 april t/m vrijdag 24 april)
+
+| Les   | Datum             | Voorbereiden | In de les | Opmerking |
+| ----- | ----------------- | ------------ | --------- | --------- |
+| Les 1 | maandag 20 april  |              |           |           |
+| Les 2 | dinsdag 21 april  |              |           |           |
+| Les 3 | woensdag 22 april |              |           |           |
+| Les 4 | vrijdag 24 april  |              |           |           |
+
+### 
+
+### Vakantie (maandag 27 april t/m vrijdag 1 mei)
+
+> **Vakantie** — geen lessen gepland.  
+
+### 
+
+### Week 11 (maandag 4 mei t/m vrijdag 8 mei)
+
+| Les   | Datum          | Voorbereiden | In de les | Opmerking     |
+| ----- | -------------- | ------------ | --------- | ------------- |
+| Les 1 | maandag 4 mei  |              |           |               |
+| Les 2 | dinsdag 5 mei  |              |           | **Vrije dag** |
+| Les 3 | woensdag 6 mei |              |           |               |
+| Les 4 | vrijdag 8 mei  |              |           |               |
