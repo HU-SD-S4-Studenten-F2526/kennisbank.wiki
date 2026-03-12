@@ -2,8 +2,6 @@
 
 Periode: **maandag 9 februari t/m zondag 12 juli**  
 
-
-
 🟩 Projectles
 
 🟢 Review Carousel 
@@ -24,30 +22,30 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 ## 
 
-| Sprint | Specialisatie         | Week                                                                                                                       | Maandag                    | Dinsdag | Woensdag | Vrijdag  |
-| ------ | --------------------- | -------------------------------------------------------------------------------------------------------------------------- | -------------------------- | ------- | -------- | -------- |
-|        |                       | [7 (1) 9 feb](https://chatgpt.com/c/69b28d68-e830-838b-b578-2fc7ec963f2c#week-1-maandag-9-februari-tm-vrijdag-13-februari) | Introductie                |         |          |          |
-|        | ⚪ Vakantie            | 816 feb                                                                                                                    |                            |         |          |          |
-| 0      |                       | [9 (2) 23 feb](https://chatgpt.com/c/week-2-maandag-23-februari-tm-vrijdag-27-februari)                                    | Kennismaking opdrachtgever |         |          |          |
-| 1      | 🟡 Quality Management | [10 (3)2 mrt](https://chatgpt.com/c/69b28d68-e830-838b-b578-2fc7ec963f2c#week-3-maandag-2-maart-tm-vrijdag-6-maart)        |                            |         |          |          |
-|        | 🟡                    | 11 (4)9 mrt                                                                                                                |                            |         |          |          |
-| 2      | 🟡                    | **12 (5) <br>16 mrt**                                                                                                      | 🟢 Review carousel         | 🟩      | 🟡CI/CD  | 🟥Proeve |
-|        | 🔵 Architecture       | 13 (6) <br>23 mrt                                                                                                          | 🔵 1                       | 🔵 2    | 🟩       | 🟩       |
-| 3      | 🔵                    | **14 (7) <br>30 mrt**                                                                                                      | 🟢 Review carousel         | 🔵 3    | ⚪VRIJ    | 🟩       |
-|        | 🔵                    | 15 (8) <br>6 apr                                                                                                           | ⚪VRIJ                      | 🚀      | 🟩       | 🟩       |
-| 4      | 🔵                    | **16 (9) <br>13 apr**                                                                                                      | 🟢 Review carousel         | 🔵4     | 🔵5      | 🟥Proeve |
-|        | 🚀 Carriere week      | 17 (10) <br>20 apr                                                                                                         |                            |         |          |          |
-|        | ⚪ Vakantie            | 18 <br>27 apr                                                                                                              |                            |         |          |          |
-| 5      | 🟣 Advanced Coding    | **19 (11) <br>4 mei**                                                                                                      | 🟢 Review carousel         | ⚪VRIJ   |          |          |
-|        | 🟣                    | 20 (12) <br>11 mei                                                                                                         |                            |         |          |          |
-| 6      | 🟣                    | **21 (13) <br>18 mei**                                                                                                     | 🟢 Review carousel         |         |          |          |
-|        | 🟣                    | 22 (14) <br>25 mei                                                                                                         | ⚪VRIJ                      |         |          | 🟥Proeve |
-| 7      | 🔶 Spikes             | **23 (15) <br>1 jun**                                                                                                      | 🟢 Review carousel         |         |          |          |
-|        | 🔶                    | 24 (16) <br>8 jun                                                                                                          |                            |         |          |          |
-|        | 🔶                    | **25 (17) <br>15 jun**                                                                                                     | 🟢 Review carousel         |         |          |          |
-|        |                       | 26 (18) <br>22 jun                                                                                                         | Afronding                  |         |          |          |
-|        |                       | 27 (19) <br>29 jun                                                                                                         | Verbetering                |         |          |          |
-|        |                       | 28 (20) <br>13 jul                                                                                                         | Verbetering                |         |          |          |
+| Sprint | Specialisatie         | Week                   | Maandag                    | Dinsdag | Woensdag | Vrijdag  |
+| ------ | --------------------- | ---------------------- | -------------------------- | ------- | -------- | -------- |
+|        |                       | [7 (1) 9 feb]()        | Introductie                |         |          |          |
+|        | ⚪ Vakantie            | 816 feb                |                            |         |          |          |
+| 0      |                       | [9 (2) 23 feb]()       | Kennismaking opdrachtgever |         |          |          |
+| 1      | 🟡 Quality Management | [10 (3)2 mrt]()        |                            |         |          |          |
+|        | 🟡                    | 11 (4)9 mrt            |                            |         |          |          |
+| 2      | 🟡                    | **12 (5) <br>16 mrt**  | 🟢 Review carousel         | 🟩      | 🟡CI/CD  | 🟥Proeve |
+|        | 🔵 Architecture       | 13 (6) <br>23 mrt      | 🔵 1                       | 🔵 2    | 🟩       | 🟩       |
+| 3      | 🔵                    | **14 (7) <br>30 mrt**  | 🟢 Review carousel         | 🔵 3    | ⚪VRIJ    | 🟩       |
+|        | 🔵                    | 15 (8) <br>6 apr       | ⚪VRIJ                      | 🚀      | 🟩       | 🟩       |
+| 4      | 🔵                    | **16 (9) <br>13 apr**  | 🟢 Review carousel         | 🔵4     | 🔵5      | 🟥Proeve |
+|        | 🚀 Carriere week      | 17 (10) <br>20 apr     |                            |         |          |          |
+|        | ⚪ Vakantie            | 18 <br>27 apr          |                            |         |          |          |
+| 5      | 🟣 Advanced Coding    | **19 (11) <br>4 mei**  | 🟢 Review carousel         | ⚪VRIJ   |          |          |
+|        | 🟣                    | 20 (12) <br>11 mei     |                            |         |          |          |
+| 6      | 🟣                    | **21 (13) <br>18 mei** | 🟢 Review carousel         |         |          |          |
+|        | 🟣                    | 22 (14) <br>25 mei     | ⚪VRIJ                      |         |          | 🟥Proeve |
+| 7      | 🔶 Spikes             | **23 (15) <br>1 jun**  | 🟢 Review carousel         |         |          |          |
+|        | 🔶                    | 24 (16) <br>8 jun      |                            |         |          |          |
+|        | 🔶                    | **25 (17) <br>15 jun** | 🟢 Review carousel         |         |          |          |
+|        |                       | 26 (18) <br>22 jun     | Afronding                  |         |          |          |
+|        |                       | 27 (19) <br>29 jun     | Verbetering                |         |          |          |
+|        |                       | 28 (20) <br>13 jul     | Verbetering                |         |          |          |
 
 ## Introductieweken
 
