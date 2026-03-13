@@ -1,5 +1,7 @@
 # Opdracht: Lingo handmatig deployen in Azure
 
+Disclaimer: de stappen zijn hoogover uitgeschreven. Hier en daar zul je wat impliciete stappen zelf ook moeten uitvoeren.
+
 ## Doel van deze opdracht
 
 In deze opdracht doe je eerste ervaring op met handmatig deployen naar Azure.
