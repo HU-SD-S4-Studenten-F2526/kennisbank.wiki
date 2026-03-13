@@ -11,3 +11,13 @@ Verdeel de het volgende leeswerk onder je teamgenoten (zie Canvas -> Bestanden -
   - Hoofstuk 1 t/m 1.5, p 13 t/m 26
 - Mark Richards, Neal Ford - Fundamentals of Software Architecture_ An Engineering Approach-O'Reilly Media (2020)
   - Hoofdstuk 1 (introduction) t/m hoofdstuk 1.3 (Expectations of an architect), p3 t/m 13
+
+
+
+Beantwoord aan de hand van de tekst de volgende drie vragen:
+
+1. Wat is software architectuur?
+
+2. Wat is het doel van software architectuur?
+
+3. Wat is de verantwoordelijkheid van een software architect
