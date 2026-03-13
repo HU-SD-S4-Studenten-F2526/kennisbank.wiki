@@ -87,7 +87,7 @@ Na deze opdracht kun je:
 5. Kies een handmatige deploymethode om je `.jar` te uploaden.
 7. Check de logs om te zien of de app succesvol is gestart. Gebruik hiervoor de `Log stream` in App Service.
 8. Als de app niet start, check de error logs, probeer te begrijpen waarom dit fout gaat en hoe je dit kan oplossen.
-9. Hoe ga je nu de azure backend testen? Denk hier over na, probeer te valideren dat je een actie op de backend kan uitvoeren die een resultaat uit de db teruggeeft. Hoe doe je dit?
+
 
 ## Afronding
 
