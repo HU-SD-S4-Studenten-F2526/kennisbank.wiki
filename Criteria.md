@@ -340,8 +340,6 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 Voldoen aan INVEST
 
-
-
 ### Refinement meeting
 
 | Kwaliteitscriterium                                                              | Omschrijving                                                                                                                                                                                              |
@@ -350,6 +348,24 @@ Voldoen aan INVEST
 | Inhoudelijke discussies                                                          | Er wordt inhoudelijk op het specifieke item gediscussieerd. Randzaken worden wel onthouden / geadministreerd, maar niet inhoudelijk bediscussieerd                                                        |
 | Getimeboxt                                                                       | Een refinement mag niet te lang duren                                                                                                                                                                     |
 | Uitkomst zijn items danwel DOR, danwel expliciet geparkeerd met duidelijk nawerk | Besproken items zijn danwel klaar om op te pakken (en dus gepokerd), anderzijds kan de conclusie zijn dat een item nog niet duidelijk genoeg is, in welk geval deze nog verder uitgewerkt dient te worden |
+
+### Retro
+
+| Kwaliteitscriterium     | Omschrijving                                                                        |
+| ----------------------- | ----------------------------------------------------------------------------------- |
+| Kleine, haalbare acties | Verbeterpunten zijn realistisch en uitvoerbaar in de volgende sprint, ze zijn SMART |
+| Zichtbare opvolging     | Er is aantoonbaar iets gedaan met de verbeteracties                                 |
+| Interessante vorm       | Er is een interessante / nuttige vorm gekozen                                       |
+
+### Review
+
+| Kwaliteitscriterium                 | Omschrijving                                                                      |
+| ----------------------------------- | --------------------------------------------------------------------------------- |
+| Werkend increment                   | Er wordt echt werkende functionaliteit getoond, geen mock‑ups                     |
+| Duidelijke koppeling met sprintdoel | Het team toont dat het sprintdoel aantoonbaar is behaald of bespreekt waarom niet |
+| Actieve interactie met stakeholders | Feedback wordt actief opgehaald en besproken                                      |
+| Transparantie                       | Zowel successen als beperkingen worden eerlijk benoemd                            |
+| Impact op de backlog                | Het team laat zien wat er wordt aangepast naar aanleiding van feedback            |
 
 ---
 
