@@ -34,7 +34,7 @@ Na deze opdracht kun je:
     - `app-lingo-backend-<team>`
     - `app-lingo-frontend-<team>`
 - Gebruik bij `Location`, een regio dicht bij Nederland (Bijv. `Europe Germany West`).
--- let op, sommige locations ondersteunen niet de sql server met de Azure for Students, west europe mag bijvoorbeeld dan weer niet. (Europe) Germany West Central werkt juist weer wel
+    - let op, sommige locations ondersteunen niet de sql server met de Azure for Students, west europe mag bijvoorbeeld dan weer niet. (Europe) Germany West Central werkt juist weer wel
 - !!! Zet resources na afloop uit om kosten te beperken!!!
 
 ---
