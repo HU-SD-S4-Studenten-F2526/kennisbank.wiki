@@ -475,11 +475,11 @@ In Github:
 
 ### Criteria
 
-| Kwaliteitscriterium     | Omschrijving                                                         |
-| ----------------------- | -------------------------------------------------------------------- |
-| Kleine, haalbare acties | Verbeterpunten zijn realistisch en uitvoerbaar in de volgende sprint |
-| Zichtbare opvolging     | Er is aantoonbaar iets gedaan met de verbeteracties                  |
-| Interessante vorm       | Er is een interessante / nuttige vorm gekozen                        |
+| Kwaliteitscriterium     | Omschrijving                                                                        |
+| ----------------------- | ----------------------------------------------------------------------------------- |
+| Kleine, haalbare acties | Verbeterpunten zijn realistisch en uitvoerbaar in de volgende sprint, ze zijn SMART |
+| Zichtbare opvolging     | Er is aantoonbaar iets gedaan met de verbeteracties                                 |
+| Interessante vorm       | Er is een interessante / nuttige vorm gekozen                                       |
 
 ## 7. Portfolio Item – De Review
 
