@@ -185,7 +185,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
     
     - process (sequence)
     
-    - physical / deployment
+    - physical / deployment -> Hier valt je CI/CD strategie onder
     
     - data
   
@@ -198,6 +198,26 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Hoofdstukken en paragrafen worden ingeleid met wat tekst
 
 - Bevat geen inhoud over ontwikkelproces (SCRUM-zaken) of teamleden
+
+- Je documentatie bevat heldere en gestructureerde argumentatie:
+  
+  - Kenmerken van sterke argumentatie:
+    
+    - Het standpunt is helder geformuleert.
+    
+    - De argumenten zijn feitelijk en relevant: er worden feiten gebruikt, je verwijst naar bronnen en concrete voorbeelden.
+    
+    - Je gebruikt signaalwoorden om de structuur aan te geven denk aan: zoals, want, dus, omdat.
+    
+    - Je anticipeert een tegenargument en weerlegt deze.
+  
+  - Opbouw:
+    
+    - Inleiding: Je begint met een korte introductie en je standputn.
+    
+    - Kern: je geeft de argumenten voor je standpunt
+    
+    - Slot: je komt tot de conclusie en geeft indien nodig een korte samenvatting. Dit is alleen nodig bij een langer stuk.
 
 ### UML (algemeen)
 
