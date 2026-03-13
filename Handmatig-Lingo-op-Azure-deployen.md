@@ -19,9 +19,7 @@ Na deze opdracht kun je:
 
 1. Een Azure SQL-server en database aanmaken (free tier waar mogelijk).
 2. Een backend `.jar` deployen naar een Azure App Service.
-3. De Azure backend koppelen aan de Azure db.
-4. Een container deployen naar een tweede Azure App Service.
-5. Uitleggen welke keuzes/uitdagingen je tijdens deployen bent tegengekomen.
+3. Uitleggen welke keuzes/uitdagingen je tijdens deployen bent tegengekomen.
 
 ## Benodigdheden
 
