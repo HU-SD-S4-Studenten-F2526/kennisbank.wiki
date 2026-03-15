@@ -12,8 +12,6 @@ Verdeel de het volgende leeswerk onder je teamgenoten (zie Canvas -> Bestanden -
 - Mark Richards, Neal Ford - Fundamentals of Software Architecture_ An Engineering Approach-O'Reilly Media (2020)
   - Hoofdstuk 1 (introduction) t/m hoofdstuk 1.3 (Expectations of an architect), p3 t/m 13
 
-
-
 Beantwoord aan de hand van de tekst de volgende drie vragen:
 
 1. Wat is software architectuur?

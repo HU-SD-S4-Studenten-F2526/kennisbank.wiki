@@ -99,21 +99,25 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 #### Sprint 2
 
-| Les   | Datum             | Voorbereiden                                                                                                 | In de les                                                                                    | Portfolio items                                                                                                                                                                                                                                     |
-| ----- | ----------------- |--------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Les 1 | maandag 16 maart  |                                                                                                              |                                                                                              | [**Planning Meeting**](S4-Portfolio#portfolio-item---de-planning-meeting) (Portfolio)<br>[**Review sessie**](S4-Portfolio#portfolio-item---de-review-sessie) (Portfolio)<br>[**Retrospective**](S4-Portfolio#portfolio-item---de-retro) (Portfolio) |
-| Les 2 | dinsdag 17 maart  |                                                                                                              | Voorlichting jaar 3: stage en INNO <br>                                                      | [**Daily Standup**](S4-Portfolio#portfolio-item---de-klassikale-standup) (Portfolio)                                                                                                                                                                |
-| Les 3 | woensdag 18 maart | [CI/CD theorie](CI-CD-Theorie)<br/>[Opdracht handmatig lingo deployen](Handmatig-Lingo-op-Azure-deployen.md) | CI/CD de deployment pipeline                                                                 | **CI/CD strategie**<br>**CI/CD implementatie**                                                                                                                                                                                                      |
+| Les   | Datum             | Voorbereiden                                                                                                 | In de les                                                                                      | Portfolio items                                                                                                                                                                                                                                     |
+| ----- | ----------------- | ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Les 1 | maandag 16 maart  |                                                                                                              |                                                                                                | [**Planning Meeting**](S4-Portfolio#portfolio-item---de-planning-meeting) (Portfolio)<br>[**Review sessie**](S4-Portfolio#portfolio-item---de-review-sessie) (Portfolio)<br>[**Retrospective**](S4-Portfolio#portfolio-item---de-retro) (Portfolio) |
+| Les 2 | dinsdag 17 maart  |                                                                                                              | Voorlichting jaar 3: stage en INNO <br>                                                        | [**Daily Standup**](S4-Portfolio#portfolio-item---de-klassikale-standup) (Portfolio)                                                                                                                                                                |
+| Les 3 | woensdag 18 maart | [CI/CD theorie](CI-CD-Theorie)<br/>[Opdracht handmatig lingo deployen](Handmatig-Lingo-op-Azure-deployen.md) | CI/CD de deployment pipeline                                                                   | **CI/CD strategie**<br>**CI/CD implementatie**                                                                                                                                                                                                      |
 | Les 4 | vrijdag 20 maart  |                                                                                                              | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio) | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio)                                                                                                                                                      |
+
+### 
+
+## Architecture
 
 ### Week 6 (maandag 23 maart t/m vrijdag 27 maart)
 
-| Les   | Datum             | Voorbereiden                             | In de les | Portfolio items |
-| ----- | ----------------- | ---------------------------------------- | --------- | --------------- |
-| Les 1 | maandag 23 maart  | [Lezen](Architectuur-les1-voorbereiding) | Sheets    |                 |
-| Les 2 | dinsdag 24 maart  |                                          |           |                 |
-| Les 3 | woensdag 25 maart |                                          |           |                 |
-| Les 4 | vrijdag 27 maart  |                                          |           |                 |
+| Les   | Datum             | Voorbereiden                             | In de les                     | Portfolio items |
+| ----- | ----------------- | ---------------------------------------- | ----------------------------- | --------------- |
+| Les 1 | maandag 23 maart  | [Lezen](Architectuur-les1-voorbereiding) | Wat is software architecture? |                 |
+| Les 2 | dinsdag 24 maart  |                                          |                               |                 |
+| Les 3 | woensdag 25 maart |                                          |                               |                 |
+| Les 4 | vrijdag 27 maart  |                                          |                               |                 |
 
 ### Week 7 (maandag 30 maart t/m vrijdag 3 april)
 

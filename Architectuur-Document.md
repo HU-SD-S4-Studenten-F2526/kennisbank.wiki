@@ -105,15 +105,11 @@ Voorbeelden patterns:
 - Strategy
 - Repository
 - Dependency Injection
-  
-  
 
 In deze paragraaf verwijs je naar de klass diagrammen en onderbouw je het volgende:
 
 - Waarom hebben jullie gekozen voor de aanwezige patterns/ principles
 - Hoe ondersteunt dit de kwaliteitsattributen uit hoofstuk 2?
-
-
 
 ## 3.2 Lagen (Development view)
 
@@ -122,8 +118,6 @@ In dit hoofdstuk geef je UML een overzicht van de lagen van jouw componenten en 
 Je beschrijft ook per laag de functie.
 
 Je koppelt de keuze voor lage aan de kwaliteitsattributen uit hoofdstuk2.
-
-
 
 ### 3.3 Gedrag (Process view)
 
@@ -134,6 +128,8 @@ Sequence diagrams voor:
 - belangrijke use cases
 - belangrijke scenario's 
 
+### 
+
 ### 3.4 CI/CD en depolyment diagrams (Physical view)
 
 #### 3.4.1 Deployment Diagram
@@ -143,8 +139,6 @@ Sequence diagrams voor:
 - externe services
 
 #### 3.4.1 CI/CD strategie
-
-
 
 # 4. Aantonen van Kwaliteitsattributen
 
