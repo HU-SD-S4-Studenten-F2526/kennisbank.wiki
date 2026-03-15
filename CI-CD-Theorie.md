@@ -74,37 +74,7 @@ Het doel is dat Production geen “speciale omgeving” meer is waarvoor aparte 
 
 Dat verkleint het risico dat productie zich anders gedraagt dan de eerdere omgevingen.
 
-## 4. Infrastructure as Code
-
-Een belangrijk concept binnen Continuous Delivery is **Infrastructure as Code (IaC)**.
-
-Traditioneel werd infrastructuur handmatig ingericht. Een systeembeheerder maakte een server aan, installeerde software, configureerde rechten en stelde netwerken in. Veel van die kennis zat in hoofden of losse documentatie.
-
-Infrastructure as Code betekent dat de infrastructuur zelf wordt beschreven in code of configuratiebestanden. Denk aan scripts of declaratieve bestanden die exact beschrijven:
-
-- welke servers nodig zijn,
-
-- welke software geïnstalleerd moet worden,
-
-- welke poorten openstaan,
-
-- welke omgevingsvariabelen ingesteld zijn.
-
-Deze configuratie wordt opgeslagen in versiebeheer, net als de applicatiecode.
-
-Het voordeel daarvan is groot:
-
-- Omgevingen worden reproduceerbaar.
-
-- Wijzigingen zijn traceerbaar.
-
-- Configuratiefouten worden zichtbaar in code reviews.
-
-- Nieuwe omgevingen kunnen automatisch worden aangemaakt.
-
-Infrastructure as Code zorgt ervoor dat infrastructuur niet langer een handmatige en foutgevoelige activiteit is, maar onderdeel wordt van hetzelfde gecontroleerde proces als de software zelf.
-
-## 5. De “stop-the-line” mentaliteit
+## 4. De “stop-the-line” mentaliteit
 
 Een essentieel cultureel element binnen CI en CD is de zogenaamde **stop-the-line mentaliteit**.
 
@@ -122,7 +92,7 @@ Een stop-the-line mentaliteit zegt:
 
 Het is geen bijzaak en geen taak voor “later”. Het herstellen van de betrouwbaarheid van het systeem heeft prioriteit boven nieuwe features. Dit vraagt discipline en gezamenlijke verantwoordelijkheid. Het betekent ook dat kwaliteit niet wordt gezien als een aparte fase, maar als een continue activiteit.
 
-## 6. Continuous Deployment
+## 5. Continuous Deployment
 
 Continuous Deployment gaat een stap verder dan Continuous Delivery.
 
@@ -146,7 +116,7 @@ Continuous Deployment werkt vooral goed bij systemen waar kleine, frequente wijz
 
 Het is niet altijd geschikt voor sterk gereguleerde omgevingen of systemen met formele goedkeuringsprocedures.
 
-## 7. Samenvattend verschil
+## 6. Samenvattend verschil
 
 Continuous Delivery betekent dat het systeem altijd in een productieklare staat verkeert.  
 Continuous Deployment betekent dat elke succesvolle wijziging automatisch productie bereikt.

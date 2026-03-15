@@ -106,7 +106,7 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 | Les 3 | woensdag 18 maart | [CI/CD theorie](CI-CD-Theorie)<br/>[Opdracht handmatig lingo deployen](Handmatig-Lingo-op-Azure-deployen.md) | CI/CD de deployment pipeline                                                                 | **CI/CD strategie**<br>**CI/CD implementatie**                                                                                                                                                                                                      |
 | Les 4 | vrijdag 20 maart  |                                                                                                              | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio) | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio)                                                                                                                                                      |
 
-### Week 6 (maandag 23 maart t/m vrijdag 27maart)
+### Week 6 (maandag 23 maart t/m vrijdag 27 maart)
 
 | Les   | Datum             | Voorbereiden                             | In de les | Portfolio items |
 | ----- | ----------------- | ---------------------------------------- | --------- | --------------- |

@@ -1,5 +1,7 @@
 # Opdracht: Lingo handmatig deployen in Azure
 
+Disclaimer: de stappen zijn hoogover uitgeschreven. Hier en daar zul je wat impliciete stappen zelf ook moeten uitvoeren.
+
 ## Doel van deze opdracht
 
 In deze opdracht doe je eerste ervaring op met handmatig deployen naar Azure.
@@ -17,8 +19,7 @@ Na deze opdracht kun je:
 
 1. Een Azure SQL-server en database aanmaken (free tier waar mogelijk).
 2. Een backend `.jar` deployen naar een Azure App Service.
-3. Een container deployen naar een tweede Azure App Service.
-4. Uitleggen welke keuzes/uitdagingen je tijdens deployen bent tegengekomen.
+3. Uitleggen welke keuzes/uitdagingen je tijdens deployen bent tegengekomen.
 
 ## Benodigdheden
 
@@ -34,6 +35,7 @@ Na deze opdracht kun je:
     - `app-lingo-backend-<team>`
     - `app-lingo-frontend-<team>`
 - Gebruik bij `Location`, een regio dicht bij Nederland (Bijv. `Europe Germany West`).
+    - let op, sommige locations ondersteunen niet de sql server met de Azure for Students, west europe mag bijvoorbeeld dan weer niet. (Europe) Germany West Central werkt juist weer wel
 - !!! Zet resources na afloop uit om kosten te beperken!!!
 
 ---
@@ -63,7 +65,8 @@ Na deze opdracht kun je:
 2. Kopieer de JDBC connection string
 3. Vervang `<username>` en `<password>` in de connection string door de admin credentials die je hebt ingesteld.
 4. Test de verbinding vanuit een database client, bijvoorbeeld: `Intellij Database tool`.
-5. Fix de connection error
+5. Fix eventuele de connection errors
+6. Test door lokaal de backend te draaien tegen de Azure db
 
 ## Opdracht 2 - Deploy backend `.jar` naar `Azure App Service`
 
@@ -82,6 +85,7 @@ Na deze opdracht kun je:
 5. Kies een handmatige deploymethode om je `.jar` te uploaden.
 7. Check de logs om te zien of de app succesvol is gestart. Gebruik hiervoor de `Log stream` in App Service.
 8. Als de app niet start, check de error logs, probeer te begrijpen waarom dit fout gaat en hoe je dit kan oplossen.
+
 
 ## Afronding
 
