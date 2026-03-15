@@ -1,6 +1,6 @@
 # Architectuurdocument
 
-## 1. Introductie
+# 1. Introductie
 
 ### 1.1 Doel van dit document
 
@@ -65,39 +65,33 @@ Structuur:
 
 # 3. Architectuur Overzicht
 
-Beschrijving van de globale architectuur.
+Beschrijving van de globale architectuur aan de hand van UML diagrammen en uitleg.
 
-## 3.1 Lagenarchitectuur
+We volgen hier de structuur van **4+1 views** (Philippe Kruchten, 1995):
 
-UML diagram van de lagen.
+1. Logische views -> componentent en klassen
 
-Bijvoorbeeld:
+2. Development views -> lagen
 
-- Presentation
-- Application
-- Domain
-- Infrastructure
+3. Proces views -> weegeven van gedrag met sequence diagrams
 
----
+4. Physical view -> CI/CD en depolyment diagrams
 
-## 3.2 Componenten
+## 3.1 Componenten en klassen (Logische view)
 
-Component diagram met belangrijkste componenten.
+### 3.1.1 Componenten diagram
 
----
+Hier vinden we een overzicht van een *Component diagram* met belangrijkste componenten.
 
-# 4. Design Keuzes
+### 3.1.2 klassen diagrammen
 
-Architecturale keuzes en onderbouwing.
+Van ieder component maak je de klasse diagrammen.
 
-Voor elke belangrijke keuze:
+### 3.1.3 Design keuze: principles and patterns
 
-- beschrijving
-- reden
-- alternatief
-- tradeoffs
+We vragen jullie om design keuzes te onderbouwen. 
 
-## 4.1 Design Principles & Design Patterns
+Aan de hand van de klasse diagram, zien we welke patterns en principles je hebt gekozen. Denk aan:
 
 Principles:
 
@@ -111,61 +105,50 @@ Voorbeelden patterns:
 - Strategy
 - Repository
 - Dependency Injection
+  
+  
+
+In deze paragraaf verwijs je naar de klass diagrammen en onderbouw je het volgende:
+
+- Waarom hebben jullie gekozen voor de aanwezige patterns/ principles
+- Hoe ondersteunt dit de kwaliteitsattributen uit hoofstuk 2?
 
 
 
-We zien een of meerdere klasse diagrammen waar de patterns/ principes duidelijk uit naar voren komen.
+## 3.2 Lagen (Development view)
 
-Ook is er een uitleg met:
+In dit hoofdstuk geef je UML een overzicht van de lagen van jouw componenten en hoe deze met elkaar communiceren.
 
-- waarom gekozen
-- hoe dit de kwaliteitsattributen ondersteunt
+Je beschrijft ook per laag de functie.
 
----
+Je koppelt de keuze voor lage aan de kwaliteitsattributen uit hoofdstuk2.
 
-# 5. Gedrag
+
+
+### 3.3 Gedrag (Process view)
 
 Beschrijving van belangrijke interacties.
 
 Sequence diagrams voor:
 
 - belangrijke use cases
-- belangrijke scenario's
+- belangrijke scenario's 
 
----
+### 3.4 CI/CD en depolyment diagrams (Physical view)
 
-# 6. Deployment
-
-Allocation view volgens:
-
-Bass, Clements, Kazman.
-
-## 6.1 Deployment Diagram
+#### 3.4.1 Deployment Diagram
 
 - applicatieserver
 - database
 - externe services
 
----
+#### 3.4.1 CI/CD strategie
 
-## 6.2 CI/CD
 
-Pipeline:
 
-- build
-- tests
-- deployment
+# 4. Aantonen van Kwaliteitsattributen
 
-Link naar:
-
-- pipeline yaml
-- CI strategie
-
----
-
-# 7. Aantonen van Kwaliteitsattributen
-
-## 7.1 Performance
+## 4.1 Performance
 
 - load tests
 - response time metingen
@@ -174,7 +157,7 @@ Link naar:
 
 ---
 
-## 7.2 Flexibility
+## 4.2 Flexibility
 
 Voorbeeld wijziging:
 
