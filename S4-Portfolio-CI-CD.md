@@ -7,9 +7,6 @@
 | [Portfolio Item - de deployment op Azure](#dp-portfolio-item-de-deployment-op-azure)                                                |                  |                  |                 |            |                  |                | X          |         |
 | [Portfolio Item- Coveragetool met ingestelde thresholds](S4-Portfolio-CI-CD#portfolio-item--coveragetool-met-ingestelde-thresholds) |                  | X                | X               |            |                  | X              | X          |         |
 | [Portfolio Item - automatische clean code check frontend](#dp-portfolio-item-automatische-clean-code-check-frontend)                |                  |                  |                 |            |                  |                |            |         |
-| [Portfolio Item - Automatische gegenereerde testrapport(en)](#dp-portfolio-item-automatische-gegenereerde-testrapport-en)           |                  |                  |                 |            |                  |                |            |         |
-| [Portfolio Item - end-to-end testen: cucumber + playwright](#dp-portfolio-item-end-to-end-testen-cucumber-playwright)               |                  |                  |                 |            |                  |                |            |         |
-| [Portfolio Item - Automatische check op clean code backend](#dp-portfolio-item-automatische-check-op-clean-code-backend)            |                  |                  |                 |            |                  |                |            |         |
 | [Portfolio Item - statische architectuur analyse]()                                                                                 |                  |                  |                 |            |                  |                |            |         |
 
 ## Portfolio Item - CI/CD strategie voor je project

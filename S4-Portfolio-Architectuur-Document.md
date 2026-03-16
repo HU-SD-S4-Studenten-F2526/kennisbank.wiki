@@ -55,4 +55,4 @@ Story
 
 - [Architectuur les 2 voorbereidende opdracht](Architectuur-les2-voorbereiding)
 
-- Semester 3 materiaal: **[Modulaire Architectuur](Modulaire-Architectuur)**
+- Semester 3 materiaal: **[Modulaire Architectuur](Modulaire-Architectuur)**Het 
