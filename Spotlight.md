@@ -132,10 +132,15 @@ De docent geeft geen cijfer en geen eindoordeel.
 
 Schrijf je in door een entry in deze tabel toe te voegen en deze change te pushen naar GitHub.
 
-| Datum    | Team | Student(en) | Onderwerp |
-| -------- | ---- | ----------- | --------- |
-| 25 maart |      |             |           |
-| 27 maart |      |             |           |
-| 1 april  |      |             |           |
-| 8 april  |      |             |           |
-| 10 april |      |             |           |
+| Datum    | Klas | Team | Student(en) | Onderwerp |
+| -------- | ---- | ---- | ----------- | --------- |
+| 25 maart | A    |      |             |           |
+|          | B    |      |             |           |
+| 27 maart | A    |      |             |           |
+|          | B    |      |             |           |
+| 1 april  | A    |      |             |           |
+|          | B    |      |             |           |
+| 8 april  | A    |      |             |           |
+|          | B    |      |             |           |
+| 10 april | A    |      |             |           |
+|          | B    |      |             |           |
