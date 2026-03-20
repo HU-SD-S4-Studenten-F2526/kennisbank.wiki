@@ -8,7 +8,7 @@ Dit is een indicator van leeruikomst 8:
 
 Om deze aan te tonen, stellen jullie Quality Attribute Scenario's op. Deze vormen een onderdeel van het [Architectuurdocument](Architectuur-Document).
 
-Het doel van deze scenario's is dat ze de kwalitetisattributen uit de ISO 25010 meetbaar maken.  *“Het systeem moet snel zijn”* of *“de code moet onderhoudbaar zijn”*, maar deze vertaalt naar observeerbaar en toetsbaar gedrag.
+Het doel van deze scenario's is dat ze de kwalitetisattributen uit de ISO 25010 meetbaar maken. 
 
 Deze workshop geeft jullie een stappenplan met aanwijzingen en voorbeelden om tot *onderbouwde* scenario's te komen.
 
@@ -375,6 +375,6 @@ Een implementatietijd van 1 werkdag is passend omdat:
 - maar nog steeds beheersbaar moet blijven
 ```
 
-- 
+
 
 
