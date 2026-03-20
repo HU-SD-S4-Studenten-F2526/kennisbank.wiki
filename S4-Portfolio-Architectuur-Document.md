@@ -1,10 +1,10 @@
 # Architectuur document
 
-| Portfolio item                                                                            | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-| ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Lagen in het architectuurdocument](#dp-portfolio-item-lagen-in-het-architectuurdocument) |     |     |     |     | X   |     |     |     |
-|                                                                                           |     |     |     |     |     |     |     |     |
-|                                                                                           |     |     |     |     |     |     |     |     |
+| Portfolio item                                                              | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| --------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Lagen in het architectuurdocument](#lagen-binnen-het-architectuurdocument) |     |     |     |     | X   |     |     |     |
+| [NFR](#(Architecturally-significant)-nonfunctional-requirements)            |     |     |     |     | X   |     |     | x   |
+|                                                                             |     |     |     |     |     |     |     |     |
 
 ### Lagen binnen het architectuurdocument
 
@@ -56,3 +56,38 @@ Story
 - [Architectuur les 2 voorbereidende opdracht](Architectuur-les2-voorbereiding)
 
 - Semester 3 materiaal: **[Modulaire Architectuur](Modulaire-Architectuur)**Het 
+
+### (Architecturally significant) nonfunctional requirements
+
+#### Vorm
+
+Een portfolio-item waarin je aantoont dat je de lagenarchitectuur van jullie systeem kunt beschrijven en onderbouwen in het architectuurdocument.
+
+#### Wie
+
+Jijzelf en je projectteam (medestudenten).  
+Jullie bepalen de kwaliteitseisen en constraints voor jullie project gestuurd vanuit de stakeholderwensen, nonfunctional requirements, kwaliteitsattribuutscenario's, en de ISO 25010
+
+#### Wat doe je
+
+- Samen met je Stakeholder bepaal je welke non-functional requirements belangrijk zijn adhv de ISO 25010, in specifiek performance efficiency, flexibility, maintainability
+
+- Bepaal enkele kwaliteitsattribuutscenario's om dit te verduidelijken
+
+- Bepaal ook hoe je vervolgens deze non functional requirements gaat aantonen
+
+#### Wat is het resultaat
+
+- Een sectie (Architecturally significant) nonfunctional requirements in het architectuurdocument
+
+#### Portfolio activiteit
+
+Story
+
+#### Inspiratie
+
+- Kazman, Clements, Bass — Software architecture in practice
+
+- [ISO 25010](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010)
+
+- [Architectuur les 1 voorbereidende opdracht](Architectuur-les1-voorbereiding)

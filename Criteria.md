@@ -166,6 +166,12 @@ De criteria worden gebruikt door studenten én beoordelaars.
   - aanleiding / danwel referentie naar waar de aanleiding te vinden is
   
   - (architecturally significant) nonfunctional requirements
+    
+    - Kwaliteitsattribuutscenario van de ISO 25010 uitgewerkt adhv Source, Stimulus, Environment, Artifact, Response, Response Measure
+    
+    - Rationale
+    
+    - Voor welke stakeholder
   
   - architectuur overview
     
@@ -203,7 +209,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
   
   - Kenmerken van sterke argumentatie:
     
-    - Het standpunt is helder geformuleert.
+    - Het standpunt is helder geformuleerd.
     
     - De argumenten zijn feitelijk en relevant: er worden feiten gebruikt, je verwijst naar bronnen en concrete voorbeelden.
     
@@ -213,7 +219,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
   
   - Opbouw:
     
-    - Inleiding: Je begint met een korte introductie en je standputn.
+    - Inleiding: Je begint met een korte introductie en je standpunt.
     
     - Kern: je geeft de argumenten voor je standpunt
     
