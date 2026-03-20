@@ -1,21 +1,19 @@
-# Architectuur - les 1 - voorbereiding
+# Architectuur - les 3 - voorbereiding
 
-Verdeel de volgende drie boeken onder je teamgenotenm als individuele student lees je dus maar 1 boek, als je meer dan 3 teamleden hebt, kunnen 2 hetzelfde boek lezen. In de les voeg je de lering samen.
+Lees je in / begrijp de volgende vijf patterns en diens criteria:
 
-zie Canvas -> Bestanden -> Software Architecture:
+- Facade
 
-- Robert C. Martin – Clean Architecture
-  - hoofdstuk 1.1 What is design and architecture, behalve Case study, p 3 t/m 5 en p12
-  - Hoofdstuk 5.15 What is architecture, p 135 t/m p 146
-- Designing Software Architectures- A Practical Approach, 2nd -- Humberto Cervantes & Rick Kazman
-  - Hoofstuk 1 t/m 1.5, p 13 t/m 26
-- Mark Richards, Neal Ford - Fundamentals of Software Architecture_ An Engineering Approach-O'Reilly Media (2020)
-  - Hoofdstuk 1 (introduction) t/m hoofdstuk 1.3 (Expectations of an architect), p3 t/m 13
+- Gateway
 
-Beantwoord aan de hand van de tekst de volgende drie vragen:
+- Adapter
 
-1. Wat is software architectuur?
+- Decorator
 
-2. Wat is het doel van software architectuur?
+- Data Transfer Object
 
-3. Wat is de verantwoordelijkheid van een software architect
+Onderzoek in je eigen project waar je een van de geleerde patterns (inclusief die van vorige les Singleton, Factory, Builder) kan toepassen. Implementeer deze, en maak een PR hiervoor.
+
+In de les gebruik je de PR voor peerfeedback en kun je deze uiteindelijk als portfolio-item indienen. Je moet alle patterns dus kennen om van nuttige feedback te kunnen voorzien
+
+Gebruik bronnen als Canvas (sheets) of google of Co-pilot
