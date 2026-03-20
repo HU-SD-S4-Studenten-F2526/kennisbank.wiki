@@ -170,6 +170,8 @@ De criteria worden gebruikt door studenten én beoordelaars.
     - Kwaliteitsattribuutscenario van de ISO 25010 uitgewerkt adhv Source, Stimulus, Environment, Artifact, Response, Response Measure
     
     - Rationale
+    
+    - Voor welke stakeholder
   
   - architectuur overview
     
