@@ -1,10 +1,10 @@
 # Architectuur document
 
-| Portfolio item                                                                            | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
-| ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Lagen in het architectuurdocument](#dp-portfolio-item-lagen-in-het-architectuurdocument) |     |     |     |     | X   |     |     |     |
-| (architecturally significant) nonfunctional requirements                                  |     |     |     |     | X   |     |     | x   |
-|                                                                                           |     |     |     |     |     |     |     |     |
+| Portfolio item                                                              | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
+| --------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Lagen in het architectuurdocument](#lagen-binnen-het-architectuurdocument) |     |     |     |     | X   |     |     |     |
+| [NFR]((architecturally-significant)-nonfunctional-requirements)             |     |     |     |     | X   |     |     | x   |
+|                                                                             |     |     |     |     |     |     |     |     |
 
 ### Lagen binnen het architectuurdocument
 
@@ -59,7 +59,7 @@ Story
 
 
 
-#### (Architecturally significant) nonfunctional requirements
+### (Architecturally significant) nonfunctional requirements
 
 #### Vorm
 
