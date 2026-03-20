@@ -3,7 +3,7 @@
 | Portfolio item                                                              | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
 | --------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Lagen in het architectuurdocument](#lagen-binnen-het-architectuurdocument) |     |     |     |     | X   |     |     |     |
-| [NFR](#(architecturally-significant)-nonfunctional-requirements)            |     |     |     |     | X   |     |     | x   |
+| [NFR](#(Architecturally-significant)-nonfunctional-requirements)            |     |     |     |     | X   |     |     | x   |
 |                                                                             |     |     |     |     |     |     |     |     |
 
 ### Lagen binnen het architectuurdocument
@@ -57,8 +57,6 @@ Story
 
 - Semester 3 materiaal: **[Modulaire Architectuur](Modulaire-Architectuur)**Het 
 
-
-
 ### (Architecturally significant) nonfunctional requirements
 
 #### Vorm
@@ -71,8 +69,6 @@ Jijzelf en je projectteam (medestudenten).
 Jullie bepalen de kwaliteitseisen en constraints voor jullie project gestuurd vanuit de stakeholderwensen, nonfunctional requirements, kwaliteitsattribuutscenario's, en de ISO 25010
 
 #### Wat doe je
-
-
 
 - Samen met je Stakeholder bepaal je welke non-functional requirements belangrijk zijn adhv de ISO 25010, in specifiek performance efficiency, flexibility, maintainability
 
