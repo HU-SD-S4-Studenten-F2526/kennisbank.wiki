@@ -128,6 +128,102 @@ De docent geeft geen cijfer en geen eindoordeel.
 
 ---
 
+## **Wat is het resultaat**
+
+### **Voor jou (presentator / feedbackontvanger)**
+
+- je hebt gerichte feedback opgehaald op een **afgebakend onderdeel** van je werk,
+
+- je hebt inzicht gekregen in de **sterke punten en verbeterpunten** van je uitwerking,
+
+- je hebt bepaald **welke feedback je wel/niet gebruikt** en waarom,
+
+- je hebt minimaal één **concrete vervolgstap** geformuleerd voor je project.
+
+---
+
+### **Voor ons (klas / feedbackgevers)**
+
+- we hebben actief geoefend met het geven van **inhoudelijke en concrete feedback**,
+
+- we hebben verschillende **oplossingsrichtingen en kwaliteitsniveaus** gezien,
+
+- we hebben inzichten opgedaan die we kunnen **toepassen in ons eigen project**,
+
+- we hebben gereflecteerd op wat **kwaliteit betekent binnen dit onderwerp**.
+
+---
+
+# **Spotlight als portfolio-bewijs**
+
+Je kunt een Spotlight gebruiken als bewijs voor je portfolio. Het bewijs dat je gebruikt is afhankelijk van de context en jouw rol. Koppel enkel de leeruitkomst die significant is.
+
+---
+
+## **Laat je zien dat je:**
+
+### **Voor jou (presentator / feedbackontvanger)**
+
+- gericht feedback ophaalt met een **duidelijke en inhoudelijke feedbackvraag**  
+  *(LU1 – onderzoekend)*
+
+- je eigen werk kunt **afbakenen en toelichten** aan anderen  
+  *(LU3 – interactief)*
+
+- feedback **analyseert en bewust kiest** wat je ermee doet  
+  *(LU4 – lerend)*
+
+- feedback vertaalt naar **concrete verbeteringen of vervolgstappen**  
+  *(LU4 – lerend)*
+
+---
+
+### **Voor ons (klas / feedbackgevers)**
+
+- we **constructieve en onderbouwde feedback geven** op het werk van anderen  
+  *(LU3 – interactief)*
+
+- we feedback baseren op **kwaliteitscriteria en vakinhoud**  
+  *(LU1 – onderzoekend)*
+
+- we verschillende oplossingen vergelijken en **kritisch bevragen**  
+  *(LU1 – onderzoekend)*
+
+- we inzichten meenemen en **toepassen in ons eigen werk**  
+  *(LU4 – lerend)*
+
+---
+
+### **Afhankelijk van het onderwerp van je Spotlight kun je aanvullend laten zien dat je:**
+
+- technische keuzes kunt **uitleggen en onderbouwen in code**  
+  *(LU6 – realiseren)*
+
+- ontwerp- of architectuurkeuzes kunt **verantwoorden**  
+  *(LU5 – architectuur)*
+
+- kwaliteit beoordeelt aan de hand van **standaarden of principes**  
+  *(LU8 – kwaliteit)*
+
+---
+
+## Criteria
+
+| Kwaliteitscriterium            | Omschrijving                                                                                              |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| Afbakening en focus            | De Spotlight richt zich op één duidelijk afgebakend onderdeel. Geen brede of oppervlakkige presentatie.   |
+| Kwaliteit van de feedbackvraag | De feedbackvraag is specifiek, inhoudelijk en stuurt op gerichte feedback (niet algemeen of bevestigend). |
+| Inhoudelijke diepgang          | De getoonde uitwerking en toelichting laten zien dat er is nagedacht over keuzes, structuur en kwaliteit. |
+| Effectiviteit van de demo      | De demo is voorbereid, werkt direct en ondersteunt het ophalen van feedback.                              |
+| Feedback ontvangen             | Je luistert actief, onderbreekt niet en gaat niet in discussie. Je stelt alleen verhelderende vragen.     |
+| Kwaliteit van feedback (wij)   | Feedback is concreet, onderbouwd en gericht op verbetering (wat werkt, waarom, en wat kan beter).         |
+| Actieve deelname (wij)         | Studenten denken actief mee en leveren minimaal één inhoudelijke bijdrage of observatie.                  |
+| Reflectie en verwerking        | Je benoemt welke feedback waardevol is en vertaalt dit naar concrete acties of vervolgstappen.            |
+| Transfer naar eigen werk (wij) | Studenten kunnen benoemen wat zij meenemen naar hun eigen project en hoe zij dit toepassen.               |
+| Professionele houding          | Er is een respectvolle, veilige sfeer waarin feedback open wordt gegeven en ontvangen.                    |
+
+---
+
 # **Inschrijftabel Spotlight**
 
 Schrijf je in door een entry in deze tabel toe te voegen en deze change te pushen naar GitHub.

@@ -112,9 +112,9 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 ### Week 6 (maandag 23 maart t/m vrijdag 27 maart)
 
-| Les   | Datum             | Voorbereiden                               | In de les                                | Portfolio items                                     |
-| ----- | ----------------- | ------------------------------------------ | ---------------------------------------- | --------------------------------------------------- |
-| Les 1 | maandag 23 maart  | [Lezen](Architectuur-les1-voorbereiding)   | 🔵 Wat is software architecture?         | Achtitectuurdocument<br>Quality Attribute Scenarios |
+| Les   | Datum             | Voorbereiden                             | In de les                                | Portfolio items                                     |
+| ----- | ----------------- | ---------------------------------------- | ---------------------------------------- | --------------------------------------------------- |
+| Les 1 | maandag 23 maart  | [Lezen](Architectuur-les1-voorbereiding) | 🔵 Wat is software architecture?         | Achtitectuurdocument<br>Quality Attribute Scenarios |
 | Les 2 | dinsdag 24 maart  | [Inlezen](Architectuur-les2-voorbereiding) | 🔵Design pattern<br> Creational Patterns |                                                     |
 | Les 3 | woensdag 25 maart |                                            | 🟩 Individuele teamsessies met docent.   | Architiectuurdocument<br>Klassen & design keuze<br> |
 | Les 4 | vrijdag 27 maart  |                                            | 🟩Standup met docent                     | Standup                                             |
