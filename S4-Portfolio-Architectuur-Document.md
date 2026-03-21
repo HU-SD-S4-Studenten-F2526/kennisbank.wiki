@@ -2,9 +2,47 @@
 
 | Portfolio item                                                              | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
 | --------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Quality Attribute Scenario's                                                |     |     |     |     | X   |     |     | X   |
 | [Lagen in het architectuurdocument](#lagen-binnen-het-architectuurdocument) |     |     |     |     | X   |     |     |     |
-| [NFR](#(Architecturally-significant)-nonfunctional-requirements)            |     |     |     |     | X   |     |     | x   |
+|                                                                             |     |     |     |     | X   |     |     | x   |
 |                                                                             |     |     |     |     |     |     |     |     |
+
+### 
+
+## Quality Attribute Scenario's
+
+#### Vorm
+
+Een portfolio-item waarin je aantoont dat je **stakeholderbehoeften hebt vertaald naar meetbare Quality Attribute Scenario’s** en deze hebt gekoppeld aan non-functional requirements in het architectuurdocument.
+
+#### Wie
+
+Jijzelf en je projectteam (medestudenten).  
+Jullie werken samen om vanuit stakeholders en use cases te komen tot concrete, meetbare kwaliteitseisen en onderbouwde keuzes.
+
+#### Wat doe je
+
+Je volgt de stappen uit deze workshop: [https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Workshop-QAW)[Workshop-QAW](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Workshop-QAW)
+
+#### Wat is het resultaat
+
+Hoofstuk 3 "Architectural drivers" in [het architectuurdocument](Architectuur-Document).
+
+#### Portfolio activiteit
+
+Story
+
+#### Inspiratie
+
+- Kazman, Clements, Bass — Software architecture in practice
+
+- [ISO 25010](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010)
+
+- [Architectuur les 1 voorbereidende opdracht](Architectuur-les1-voorbereiding)
+
+
+
+---
 
 ### Lagen binnen het architectuurdocument
 
@@ -57,37 +95,4 @@ Story
 
 - Semester 3 materiaal: **[Modulaire Architectuur](Modulaire-Architectuur)**Het 
 
-### (Architecturally significant) nonfunctional requirements
-
-#### Vorm
-
-Een portfolio-item waarin je aantoont dat je de lagenarchitectuur van jullie systeem kunt beschrijven en onderbouwen in het architectuurdocument.
-
-#### Wie
-
-Jijzelf en je projectteam (medestudenten).  
-Jullie bepalen de kwaliteitseisen en constraints voor jullie project gestuurd vanuit de stakeholderwensen, nonfunctional requirements, kwaliteitsattribuutscenario's, en de ISO 25010
-
-#### Wat doe je
-
-- Samen met je Stakeholder bepaal je welke non-functional requirements belangrijk zijn adhv de ISO 25010, in specifiek performance efficiency, flexibility, maintainability
-
-- Bepaal enkele kwaliteitsattribuutscenario's om dit te verduidelijken
-
-- Bepaal ook hoe je vervolgens deze non functional requirements gaat aantonen
-
-#### Wat is het resultaat
-
-- Een sectie (Architecturally significant) nonfunctional requirements in het architectuurdocument
-
-#### Portfolio activiteit
-
-Story
-
-#### Inspiratie
-
-- Kazman, Clements, Bass — Software architecture in practice
-
-- [ISO 25010](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010)
-
-- [Architectuur les 1 voorbereidende opdracht](Architectuur-les1-voorbereiding)
+### 

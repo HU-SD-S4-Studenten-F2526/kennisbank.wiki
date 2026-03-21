@@ -4,35 +4,21 @@ Dit is een indicator van leeruikomst 8:
 
 > **ISO25010-eisen zijn vertaald naar meetbaar gedrag:** per relevante eigenschap (performance efficiency, flexibility, maintainability) staat *wat betekent dit in deze context* en *hoe tonen we het aan*.
 
-
-
 Om deze aan te tonen, stellen jullie Quality Attribute Scenario's op. Deze vormen een onderdeel van het [Architectuurdocument](Architectuur-Document).
 
 Het doel van deze scenario's is dat ze de kwalitetisattributen uit de ISO 25010 meetbaar maken. 
 
 Deze workshop geeft jullie een stappenplan met aanwijzingen en voorbeelden om tot *onderbouwde* scenario's te komen.
 
-
-
 ## Deel A: Het in kaart brengen van scenario's voor het systeem tijdens runtime/ in productie.
-
-We richten ons in deze stap op  
 
 ### Stap 1 - Het in kaart brengen van de stakeholders en usecases.
 
-Dit is het eerste onderdeel van een *Quality Attribute Scenario*:
-
-1. **Bron van Stimulus (Source of Stimulus):** Dit is de entiteit die de gebeurtenis initieert. Het kan een menselijke gebruiker zijn, een extern systeem, een computeroperator of een interne systeemcomponent zoals een timer. De aard van de bron (bijv. een vertrouwde gebruiker versus een onbekende hacker) bepaalt vaak hoe het systeem de stimulus moet behandelen.
-
-
-
 **Opdracht:**
 
-- Beschrijf minimaal twee relevante gebruikers op van jullie systeem.
+- Bechrijf minimaal twee relevante gebruikers van jullie systeem.
 
 - Beschrijf per gebruiker op wat ze doen in het systeem: wat zijn de belangrijkste handelingen/ use cases die zij uitvoeren op jullie systeem?
-
-
 
 **Bijvoorbeeld:**
 
@@ -41,13 +27,9 @@ Dit is het eerste onderdeel van een *Quality Attribute Scenario*:
 **Use case:** Klant zoekt naar producten via de zoekfunctie
 ```
 
-
-
 ### Stap 2 – Werk de context van de use case uit
 
 Voor de context willen we ook weten wanneer de usecases worden uitgevoerd en welk deel va het systeem betrokken is.
-
-
 
 **Opdracht:** beantwoord per use case de vragen:
 
@@ -55,11 +37,9 @@ Voor de context willen we ook weten wanneer de usecases worden uitgevoerd en wel
 
 - Is er ook sprake van piekbelasting op jullie systeem? Zo ja, hoe ziet die eruit?
   
-  *Piekbelasting kan bijvoorbeeld  ontstaan als er een nieuwsbrief is uitgegaan die gebruikers oproept iets te doen in het systeem, tijdens een voor het systeem belangrijk moment zoals black Friday voor webshops.*
+  *Piekbelasting kan bijvoorbeeld ontstaan als er een nieuwsbrief is uitgegaan die gebruikers oproept iets te doen in het systeem, tijdens een voor het systeem belangrijk moment zoals black Friday voor webshops.*
 
 - Welk deel van het systeem is betrokken?
-
-
 
 **Bijvoorbeeld:**
 
@@ -68,44 +48,21 @@ Voor de context willen we ook weten wanneer de usecases worden uitgevoerd en wel
 Tijdens een grote kortingsactie zoeken duizenden klanten tegelijk naar producten via de webinterface
 ```
 
-
-
-## Stap 2 – Beschrijf use cases
-
-Geef nu iedere ril minimaal twee use cases.
-
-Maak je use cases concreet en observeerbaar.
-
-**Voorbeeld (wat je opschrijft):**
-
-```
-Use case: Docent voegt een meerkeuzevraag toe aan een quiz  
-Use case: Student klikt op "volgende vraag" tijdens een actieve quiz
-
-Use case: Student levert een quiz in en ziet direct de score
-
-Use case: Developer past de puntentelling van een quiz aan
-
-Use case: Product owner vraagt om een nieuw vraagtype (open vraag)
-```
-
-
+## 
 
 ## Stap 3 – Werk nu de eerste vijf punten van *Quality Attribute Scenario's uit*:
 
 **Opdracht:**
 
-Kies één usecase voor iedere gebruiker en werk daarvoor een Quality Attribute Scenario uit **dat te maken heeft met Performance Efficieny** (Uit ISO 25010). Laat punt zes nog achtwerwege.
+Kies één usecase voor iedere gebruiker en werk daarvoor een Quality Attribute Scenario uit **dat te maken heeft met Performance Efficieny** (Uit ISO 25010). We laten punt 6 achterwege.
 
 Dit zijn de eerste 5 punten:
 
-1. **Bron van Stimulus (Source of Stimulus):** Dit is de entiteit die de gebeurtenis initieert. Het kan een menselijke gebruiker zijn, een extern systeem, een computeroperator of een interne systeemcomponent zoals een timer. De aard van de bron (bijv. een vertrouwde gebruiker versus een onbekende hacker) bepaalt vaak hoe het systeem de stimulus moet behandelen.
+1. **Bron van Stimulus (Source of Stimulus):** Dit is de entiteit die de gebeurtenis initieert. Het kan een menselijke gebruiker zijn, een extern systeem, een computer operator of een intern systeemcomponent zoals een timer. De aard van de bron (bijv. een vertrouwde gebruiker versus een onbekende hacker) bepaalt vaak hoe het systeem de stimulus moet behandelen.
 2. **Stimulus:** Dit is de feitelijke gebeurtenis of conditie die bij het systeem arriveert. Voorbeelden zijn een verzoek om gegevens, een servercrash, een netwerkaanval of de noodzaak om een nieuwe interface te ondersteunen.
 3. **Omgeving (Environment):** De omstandigheden waaronder de stimulus optreedt. Een systeem reageert mogelijk anders op een stimulus tijdens normale bedrijfsvoering dan tijdens een herstelfase na een fout of onder extreme overbelasting.
-4. **Artefact (Artifact):** Het deel van het systeem dat wordt gestimuleerd.In grootschalige systemen is het zelden het gehele systeem dat direct reageert; vaak is het een specifiek subsysteem, een database of een REST api.
+4. **Artefact (Artifact):** Het deel van het systeem dat wordt gestimuleerd.In grootschalige systemen is het zelden het gehele systeem dat direct reageert; vaak is het een specifiek subsysteem, een database, een specifiek component.
 5. **Respons (Response):** De actie die het systeem onderneemt na ontvangst van de stimulus.Dit kan variëren van het correct verwerken van een transactie tot het loggen van een fout, het overschakelen naar een back-up server of het succesvol doorvoeren van een code-aanpassing.
-
-
 
 ### Stap 4 het kiezen en onderbouwen van een Response Measure
 
@@ -149,31 +106,29 @@ In deze context (een zoekfunctie tijdens piekbelasting) accepteren we een iets h
 We combineren dit met een throughput-eis (200 transacties per seconde) om ook schaalbaarheid te waarborgen.
 ```
 
-
-
 ### Achtergrond Performance efficiency:
 
 Voor **performance efficiency** (prestatie-efficiëntie) worden verschillende eenheden of **responsmaatstaven** gebruikt om te bepalen hoe goed een systeem reageert op gebeurtenissen binnen gestelde tijdslimieten en met welk verbruik van middelen. Deze maatstaven maken abstracte eisen meetbaar en testbaar.
 
 Hieronder volgt een uitgebreide uitleg van de belangrijkste responsmaatstaven, hun betekenis en hoe ze worden gemeten:
 
-1. Latentie (Latency / Response Time)
+1. **Latentie (Latency / Response Time)**
 - **Betekenis:** Dit is de tijd die verstrijkt tussen de aankomst van een stimulus (zoals een gebruikersverzoek of een interrupt) en de voltooiing van de respons door het systeem.
 - **Meting:** Latentie wordt gemeten in tijdseenheden zoals milliseconden of seconden. Het is belangrijk om niet alleen naar het gemiddelde te kijken, maar ook naar de minimum-, maximum- en mediaanwaarden.
 - **Long Tail Latency:** In gedistribueerde systemen of cloud-omgevingen zie je vaak een "long tail", waarbij een klein percentage verzoeken er veel langer over doet (bijv. het 95ste percentiel) door netwerkcongestie of serverwachtrijen.
-2. Doorvoersnelheid (Throughput)
+2. **Doorvoersnelheid (Throughput)**
 - **Betekenis:** Dit is het aantal gebeurtenissen of transacties dat het systeem succesvol kan verwerken binnen een bepaalde tijdsinterval.
 - **Meting:** De eenheid is meestal het aantal acties per seconde (bijv. "10.000 berichten per seconde" of "150 transacties per seconde"). Het meten gebeurt door het totaal aantal voltooide verzoeken over een vaste periode te tellen terwijl het systeem onder belasting staat.
-3. Middelenverbruik (Resource Utilization)
+3. **Middelenverbruik (Resource Utilization)**
 - **Betekenis:** Dit geeft aan welk percentage van de beschikbare systeemcapaciteit (hardware of software) wordt verbruikt tijdens de verwerking.
 - **Meting:**
   - **Hardware:** Het gebruiksniveau van de CPU, geheugen (RAM), netwerkbandbreedte en opslagruimte.
   - **Software:** Het gebruik van softwarematige resources zoals thread pools of buffers.
   - **Energie:** In mobiele of IoT-systemen wordt ook het energieverbruik gemeten (bijv. in kilowattuur of batterijpercentage).
-4. Jitter
+4. **Jitter**
 - **Betekenis:** Jitter is de variatie in de responstijd (latentie) voor een reeks vergelijkbare gebeurtenissen.
 - **Meting:** Het wordt berekend door de statistische spreiding tussen opeenvolgende latentiemetingen te analyseren. Een lage jitter is cruciaal voor real-time systemen, zoals video-streaming, om een constante stroom van data te garanderen.
-5. Foutpercentage (Miss Rate / Data Loss)
+5. **Foutpercentage (Miss Rate / Data Loss)**
 - **Betekenis:** Wanneer een systeem overbelast raakt, kan het gebeuren dat verzoeken niet worden verwerkt, deadlines worden gemist of data verloren gaat.
 - **Meting:** Dit wordt uitgedrukt als een percentage van de totale stimuli die niet succesvol zijn afgehandeld (bijv. "minder dan 1% van de berichten mag verloren gaan").
 
@@ -186,9 +141,7 @@ Om deze maatstaven vast te leggen, adviseert de literatuur de volgende technieke
 - **Monitoring Tools:** Het gebruik van gespecialiseerde sensoren of infrastructuren (zoals een "system monitor" of "metering" voor energie) om real-time data te verzamelen over het verbruik van middelen.
 - **Staging Environments:** Voordat software naar productie gaat, worden kwaliteiten zoals performance getest in een "staging omgeving" die de werkelijke productieomgeving zo dicht mogelijk benadert
 
-
-
-
+## 
 
 ## Deel B: Het in kaart brengen van scenario's voor Modifiability en Flexibility
 
@@ -208,8 +161,6 @@ Dit gaat over de vragen:
 
 - Hoe groot is de impact van een wijziging?
 
-
-
 ### Stap 1 – Het in kaart brengen van stakeholders en use cases
 
 Ook hier begin je bij stakeholders, maar nu gericht op partijen die betrokken zijn bij het aanpassen van het systeem.
@@ -224,8 +175,6 @@ Dit is opnieuw het eerste onderdeel van een *Quality Attribute Scenario*:
 - Beschrijf minimaal twee relevante stakeholders die betrokken zijn bij wijzigingen aan het systeem
 
 - Beschrijf per stakeholder wat zij willen veranderen: wat zijn de belangrijkste use cases?
-
-
 
 ```
 **Stakeholder:** Product owner  
@@ -252,16 +201,12 @@ Net als bij performance wil je weten **wanneer en onder welke omstandigheden** d
 
 - Welk deel van het systeem wordt aangepast?
 
-
-
 ```
 *Situatie:**
 Tijdens een sprint ontdekt een developer een fout in de btw-berekening van de facturatiemodule en moet deze herstellen
 
 **Situatie:**
 De product owner vraagt om een nieuw type functionaliteit dat toegevoegd moet worden zonder bestaande onderdelen te breken
-
-
 ```
 
 ### Stap 3 – Werk de eerste vijf punten van *Quality Attribute Scenario's uit*
@@ -281,8 +226,6 @@ Dit zijn opnieuw de eerste vijf onderdelen:
 4. **Artefact (Artifact)**
 
 5. **Respons (Response)**
-
-
 
 ```
 Source:
@@ -315,8 +258,6 @@ Denk na over:
 - Wat is de grenswaarde?
 
 - Waar baseer je deze waarde op?
-
-
 
 ```
 Response Measure:
@@ -374,7 +315,3 @@ Een implementatietijd van 1 werkdag is passend omdat:
 - het een uitbreiding is (groter dan een bugfix)
 - maar nog steeds beheersbaar moet blijven
 ```
-
-
-
-
