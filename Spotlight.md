@@ -20,7 +20,7 @@ Per sprint levert elk scrumteam één of enkele studenten voor de Spotlight. Zo 
 
 ## **Inhoud van de Spotlight**
 
-Je bepaalt zelf wat je laat zien. Bijvoorbeeld een onderwerp waar je trots op bent, over twijfelt, dat relevant is voor het project of aansluit bij het huidige thema. Kies wel een onderwerp dat je kunt gebruiken als (onderdeel van) een portfolio-bewijs.
+Je bepaalt zelf wat je laat zien. Bijvoorbeeld een onderwerp waar je nog niet zeker over bent, dat relevant is voor het project of aansluit bij het huidige thema. Kies wel een onderwerp dat je kunt gebruiken als (onderdeel van) een portfolio-bewijs.
 
 Je laat een concrete uitwerking zien uit je project, zoals analyse, ontwerp, code of een schema. Licht kort je aanpak toe en geef duidelijk aan waar je feedback op wilt.
 
