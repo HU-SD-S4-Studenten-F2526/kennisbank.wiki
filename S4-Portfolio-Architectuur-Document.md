@@ -2,9 +2,9 @@
 
 | Portfolio item                                                              | LU1 | LU2 | LU3 | LU4 | LU5 | LU6 | LU7 | LU8 |
 | --------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Quality Attribute Scenario's                                                |     |     |     |     | X   |     |     | X   |
+| [Quality Attribute Scenario's](#quality-attribute-scenarios)                |     | X   | X   |     | X   |     |     | X   |
 | [Lagen in het architectuurdocument](#lagen-binnen-het-architectuurdocument) |     |     |     |     | X   |     |     |     |
-|                                                                             |     |     |     |     | X   |     |     | x   |
+|                                                                             |     |     |     |     |     |     |     | x   |
 |                                                                             |     |     |     |     |     |     |     |     |
 
 ### 
@@ -39,8 +39,6 @@ Story
 - [ISO 25010](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010)
 
 - [Architectuur les 1 voorbereidende opdracht](Architectuur-les1-voorbereiding)
-
-
 
 ---
 

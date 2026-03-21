@@ -25,7 +25,7 @@ De eisen die de architectuur bepalen.
 
 Gebaseerd op ISO 25010.
 
-Leeruitkomst 8 bevate:
+Leeruitkomst 8 bevatten:
 
 - Performance efficiency
 - Flexibility / Modifiability
