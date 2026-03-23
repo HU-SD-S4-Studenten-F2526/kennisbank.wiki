@@ -170,15 +170,15 @@ Op deze manier wordt feedback geen los moment, maar een zichtbaar onderdeel van 
 
 Schrijf je in door een entry in deze tabel toe te voegen en deze change te pushen naar GitHub.
 
-| Datum    | Klas | Team | Student(en) | Onderwerp |
-| -------- | ---- | ---- | ----------- | --------- |
-| 25 maart | A    |      |             |           |
-|          | B    |      |             |           |
-| 27 maart | A    |      |             |           |
-|          | B    |      |             |           |
-| 1 april  | A    |      |             |           |
-|          | B    |      |             |           |
-| 8 april  | A    |      |             |           |
-|          | B    |      |             |           |
-| 10 april | A    |      |             |           |
-|          | B    |      |             |           |
+| Datum    | Klas | Team          | Student(en) | Onderwerp                             |
+| -------- | ---- | ------------- | ----------- | ------------------------------------- |
+| 25 maart | A    |               |             |                                       |
+|          | B    | Mergeconflict | Dave        | Testen                                |
+| 27 maart | A    | autoafhaal    |             |                                       |
+|          | B    | Sync          | Kane        | onder voorbehoud: wachtwoord vergeten |
+| 1 april  | A    |               |             |                                       |
+|          | B    | Help          | Rijk        |                                       |
+| 8 april  | A    |               |             |                                       |
+|          | B    | B&B           | Niels       |                                       |
+| 10 april | A    |               |             |                                       |
+|          | B    | 418           | Merlijn     |                                       |
