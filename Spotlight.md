@@ -172,13 +172,13 @@ Schrijf je in door een entry in deze tabel toe te voegen en deze change te pushe
 
 | Datum    | Klas | Team          | Student(en) | Onderwerp                             |
 | -------- | ---- | ------------- | ----------- | ------------------------------------- |
-| 25 maart | A    |               |             |                                       |
+| 25 maart | A    | Jave          |             |                                       |
 |          | B    | Mergeconflict | Dave        | Testen                                |
 | 27 maart | A    | autoafhaal    |             |                                       |
 |          | B    | Sync          | Kane        | onder voorbehoud: wachtwoord vergeten |
-| 1 april  | A    |               |             |                                       |
+| 1 april  | A    | Ficit         |             |                                       |
 |          | B    | Help          | Rijk        |                                       |
-| 8 april  | A    |               |             |                                       |
+| 8 april  | A    | 45            |             |                                       |
 |          | B    | B&B           | Niels       |                                       |
-| 10 april | A    |               |             |                                       |
+| 10 april | A    | Lotus         |             |                                       |
 |          | B    | 418           | Merlijn     |                                       |
