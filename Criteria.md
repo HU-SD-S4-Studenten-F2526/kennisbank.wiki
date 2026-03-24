@@ -74,6 +74,16 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Wordt aantoonbaar gebruikt
 - Heeft duidelijke meerwaarde
 
+#### Factory Method
+
+- Heeft duidelijke meerwaarde
+- Er is een interface of abstracte klasse voor de te maken objecten gespecificeerd
+- Elke implementatie van de interface of abstracte klasse vertegenwoordigt een specifiek type object
+- Alle subklassen hebben hun eigen implementatie van methoden uit de interface of abstracte klasse
+- De factory returned de juiste soort klasse op basis van de meegegeven types
+- De methode verbergt de complexiteit van objectcreatie
+- Wordt gebruikt in de codebase
+
 #### Decorator
 
 - Alle implementaties delen dezelfde interface
