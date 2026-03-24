@@ -32,8 +32,8 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 | 2      | 🟡                    | [12 (5) <br>16 mrt](#week-5-maandag-16-maart-tm-vrijdag-20-maart)       | 🟢 Review carousel         | 🟩                 | 🟡CI/CD                                                                                                                                                                 | 🟥Proeve |
 |        | 🔵 Architecture       | [13 (6) <br>23 mrt](#week-6-maandag-23-maart-tm-vrijdag-27maart)        | 🔵 1                       | 🔵 2               | 🟩                                                                                                                                                                      | 🟩       |
 | 3      | 🔵                    | **14 (7) <br>30 mrt**                                                   | 🟢 Review carousel         | 🔵 3               | 🟩<br>🚀[Deadline](https://forms.office.com/pages/responsepage.aspx?id=CSmTmFqaGE2s5HI2tbXhHRAQ-TKmyElEu-9p3kpEKJlUMVhRQjlVRkVTU1haTzlZTzJaMzNPNERPVC4u&route=shorturl) | ⚪VRIJ    |
-|        | 🔵                    | 15 (8) <br>6 apr                                                        | ⚪VRIJ                      | 🚀Carrièredag IICT | 🟩                                                                                                                                                                      | 🟩       |
-| 4      | 🔵                    | **16 (9) <br>13 apr**                                                   | 🟢 Review carousel         | 🔵4                | 🔵5                                                                                                                                                                     | 🟥Proeve |
+|        | 🔵                    | 15 (8) <br>6 apr                                                        | ⚪VRIJ                      | 🚀Carrièredag IICT | 🔵4                                                                                                                                                                     | 🟩       |
+| 4      | 🔵                    | **16 (9) <br>13 apr**                                                   | 🟢 Review carousel         | 🔵5                | 🔵6                                                                                                                                                                     | 🟥Proeve |
 |        | 🚀 Carriere week      | 17 (10) <br>20 apr                                                      |                            |                    |                                                                                                                                                                         |          |
 |        | ⚪ Vakantie            | 18 <br>27 apr                                                           |                            |                    |                                                                                                                                                                         |          |
 | 5      | 🟣 Advanced Coding    | **19 (11) <br>4 mei**                                                   | 🟢 Review carousel         | ⚪VRIJ              |                                                                                                                                                                         |          |
@@ -112,37 +112,37 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 ### Week 6 (maandag 23 maart t/m vrijdag 27 maart)
 
-| Les   | Datum             | Voorbereiden                               | In de les                                                        | Portfolio items                                                                |
-| ----- | ----------------- | ------------------------------------------ | ---------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| Les 1 | maandag 23 maart  | [Lezen](Architectuur-les1-voorbereiding)   | 🔵 Wat is software architecture?<br>[Workshop-QAW](Workshop-QAW) | Achtitectuurdocument<br>Quality Attribute Scenario's                           |
-| Les 2 | dinsdag 24 maart  | [Inlezen](Architectuur-les2-voorbereiding) | 🔵Design pattern<br> Creational Patterns                         |                                                                                |
-| Les 3 | woensdag 25 maart |                                            | 🟩 Individuele teamsessies met docent.                           |                                                                                |
-| Les 4 | vrijdag 27 maart  |                                            | 🟩Standup met docent                                             | [Standup](S4-Portfolio-Scrum-Artefacts-Scrum-Events#5-de-standup--daily-scrum) |
+| Les   | Datum             | Voorbereiden                               | In de les                                                           | Portfolio items                                                                |
+| ----- | ----------------- | ------------------------------------------ | ------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Les 1 | maandag 23 maart  | [Lezen](Architectuur-les1-voorbereiding)   | 🔵 1. Wat is software architecture?<br>[Workshop-QAW](Workshop-QAW) | Achtitectuurdocument<br>Quality Attribute Scenario's                           |
+| Les 2 | dinsdag 24 maart  | [Inlezen](Architectuur-les2-voorbereiding) | 🔵2. Design pattern<br> Creational Patterns                         |                                                                                |
+| Les 3 | woensdag 25 maart |                                            | 🟩 Individuele teamsessies met docent.                              |                                                                                |
+| Les 4 | vrijdag 27 maart  |                                            | 🟩Standup met docent                                                | [Standup](S4-Portfolio-Scrum-Artefacts-Scrum-Events#5-de-standup--daily-scrum) |
 
 ### Week 7 (maandag 30 maart t/m vrijdag 3 april)
 
-| Les   | Datum            | Voorbereiden                                                 | In de les                                | Portfolio Items                                           |
-| ----- | ---------------- | ------------------------------------------------------------ | ---------------------------------------- | --------------------------------------------------------- |
-| Les 1 | maandag 30 maart |                                                              |                                          |                                                           |
-| Les 2 | dinsdag 31 maart | [Inlezen en PR klaarzetten](Architectuur-les3-voorbereiding) | 🔵Design pattern<br> Structural Patterns | PR designpattern + peerreview- realiseren en architectuur |
-| Les 3 | woensdag 1 april |                                                              |                                          |                                                           |
+| Les   | Datum            | Voorbereiden                                                 | In de les                                   | Portfolio Items                                           |
+| ----- | ---------------- | ------------------------------------------------------------ | ------------------------------------------- | --------------------------------------------------------- |
+| Les 1 | maandag 30 maart |                                                              |                                             |                                                           |
+| Les 2 | dinsdag 31 maart | [Inlezen en PR klaarzetten](Architectuur-les3-voorbereiding) | 🔵3. Design pattern<br> Structural Patterns | PR designpattern + peerreview- realiseren en architectuur |
+| Les 3 | woensdag 1 april | 🚀Deadline keuze INNO of Stage                               | 🟩                                          |                                                           |
 
 ### Week 8 (maandag 6 april t/m vrijdag 10 april)
 
-| Les   | Datum            | Voorbereiden | In de les | Portfolio Items |
-| ----- | ---------------- | ------------ | --------- | --------------- |
-| Les 1 | dinsdag 7 april  |              |           |                 |
-| Les 2 | woensdag 8 april |              |           |                 |
-| Les 3 | vrijdag 10 april |              |           |                 |
+| Les   | Datum            | Voorbereiden | In de les                      | Portfolio Items |
+| ----- | ---------------- | ------------ | ------------------------------ | --------------- |
+| Les 1 | dinsdag 7 april  |              | Geen les<br>🚀Carrièredag IICT |                 |
+| Les 2 | woensdag 8 april |              | 🔵4. Structural patterns       |                 |
+| Les 3 | vrijdag 10 april |              | 🟩Projectles                   |                 |
 
 ### Week 9 (maandag 13 april t/m vrijdag 17 april)
 
-| Les   | Datum             | Voorbereiden                                                                    | In de les                                      | Portfolio Items                                                                                                                                   |
-| ----- | ----------------- | ------------------------------------------------------------------------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Les 1 | maandag 13 april  |                                                                                 |                                                |                                                                                                                                                   |
-| Les 2 | dinsdag 14 april  | [Grondig bestuderen en PR klaarzetten](Architectuur-les4-voorbereiding)         | 🔵Design pattern<br> Behavioural Patterns      |                                                                                                                                                   |
-| Les 3 | woensdag 15 april | [Lees en beantwoord vragen over DDD en lagen.](Architectuur-les2-voorbereiding) | 🔵4+N views <br>Domain-Driven-Design en Lagen. | [Lagen in het architectuur document](S4-Portfolio-Architectuur-Document#lagen-binnen-het-architectuurdocument) <br>Statische Architectuur Analyse |
-| Les 4 | vrijdag 17 april  |                                                                                 |                                                |                                                                                                                                                   |
+| Les   | Datum             | Voorbereiden                                                                    | In de les                                         | Portfolio Items                                                                                                                                   |
+| ----- | ----------------- | ------------------------------------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Les 1 | maandag 13 april  |                                                                                 | 🟢 Review carousel                                |                                                                                                                                                   |
+| Les 2 | dinsdag 14 april  | [Grondig bestuderen en PR klaarzetten](Architectuur-les4-voorbereiding)         | 🔵5. Design pattern<br> Behavioural Patterns      |                                                                                                                                                   |
+| Les 3 | woensdag 15 april | [Lees en beantwoord vragen over DDD en lagen.](Architectuur-les2-voorbereiding) | 🔵6. 4+N views <br>Domain-Driven-Design en Lagen. | [Lagen in het architectuur document](S4-Portfolio-Architectuur-Document#lagen-binnen-het-architectuurdocument) <br>Statische Architectuur Analyse |
+| Les 4 | vrijdag 17 april  |                                                                                 |                                                   |                                                                                                                                                   |
 
 ### Week 10 (maandag 20 april t/m vrijdag 24 april)
 
