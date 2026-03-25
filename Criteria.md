@@ -66,7 +66,9 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 ### Design Patterns
 
-#### Singleton
+#### Creational Patterns
+
+##### Singleton
 
 - Constructor is expliciet private
 - Bevat een statische instantie van zichzelf
@@ -74,13 +76,39 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Wordt aantoonbaar gebruikt
 - Heeft duidelijke meerwaarde
 
-#### Decorator
+##### Builder
+
+- Heeft duidelijke meerwaarde bij complexe constructie of optionele parameters
+- De constructor van het product is niet public, zodat objecten bewust via de builder worden opgebouwd
+- Er is een builder-klasse
+- De builder heeft methoden voor de waarden die nodig zijn om het product op te bouwen.
+- Builder-methoden ondersteunen leesbare, stapsgewijze opbouw en returnen de builder zelf
+- De builder maakt het mogelijk om verschillende varianten van hetzelfde product te bouwen.
+- `build()` levert een geldig eindproduct op of faalt expliciet bij een ongeldige toestand
+- De builder bewaakt verplichte velden en andere belangrijke voorwaarden
+- Het product is bij voorkeur immutable
+
+##### Factory Method
+
+- Heeft duidelijke meerwaarde
+- Er is een interface of abstracte klasse voor de te maken objecten gespecificeerd
+- Elke implementatie van de interface of abstracte klasse vertegenwoordigt een specifiek type object
+- Alle subklassen hebben hun eigen implementatie van methoden uit de interface of abstracte klasse
+- De factory returned de juiste soort klasse op basis van de meegegeven types
+- De methode verbergt de complexiteit van objectcreatie
+- Wordt gebruikt in de codebase
+
+#### Structural Patterns
+
+##### Decorator
 
 - Alle implementaties delen dezelfde interface
 - Decorators hebben een referentie naar een decoratee
 - Hebben een duidelijk afgebakende verantwoordelijkheid
 - Worden gebruikt in de codebase
 - Hebben aantoonbare meerwaarde
+
+#### Behavioral Patterns
 
 ---
 
