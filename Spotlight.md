@@ -174,11 +174,11 @@ Schrijf je in door een entry in deze tabel toe te voegen en deze change te pushe
 | -------- | ---- | ------------- | ----------- | ------------------------------------- |
 | 25 maart | A    | Java          |             |                                       |
 |          | B    | Mergeconflict | Dave        | Testen                                |
-| 27 maart | A    | autoafhaal    |             |                                       |
+| 27 maart | A    | Ficit         |             |                                       |
 |          | B    | Sync          | Kane        | onder voorbehoud: wachtwoord vergeten |
-| 1 april  | A    | Ficit         |             |                                       |
+| 1 april  | A    | WOML          |             |                                       |
 |          | B    | Help          | Rijk        |                                       |
-| 8 april  | A    | 45            |             |                                       |
+| 8 april  | A    | 451           |             |                                       |
 |          | B    | B&B           | Niels       |                                       |
 | 10 april | A    | Lotus         |             |                                       |
 |          | B    | 418           | Merlijn     |                                       |
