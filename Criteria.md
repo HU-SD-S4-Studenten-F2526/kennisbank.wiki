@@ -484,6 +484,7 @@ Voldoen aan INVEST
 - Beknopt maar beoordeelbaar
 - Beschrijft wat geleerd is
 - Bevat feedback vanuit meerdere perspectieven
+- Eigen bewijsfeedback is gevalideerd
 
 #### Leeruitkomst / feedback-overzicht
 
