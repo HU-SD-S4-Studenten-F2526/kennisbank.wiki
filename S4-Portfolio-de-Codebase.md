@@ -6,6 +6,7 @@
 | [2. Unittesten Service laag](#2-unittesten-service-laag)                                   |                  |                  |                 |            |                  | X              | X          |         |
 | [3. Integratietesten Service en/of Controller](3-integratietesten-service-enof-controller) |                  |                  |                 |            |                  | X`             | X          |         |
 | [4. End to end testen](S4-Portfolio-de-Codebase#3-end-to-end-testen)                       |                  |                  |                 |            |                  | X              | X          |         |
+| [5. Design patterns in de codebase](#5-design-patterns-in-de-codebase)                     |                  |                  |                 |            | X                | X              |            |         |
 
 ## 
 
@@ -235,3 +236,49 @@ Story
 - https://playwright.dev/docs/codegen-intro
 
 - https://cucumber.io/docs/gherkin/U
+
+---
+
+## 5. Design patterns in de codebase
+
+### Vorm van de opdracht
+
+Een portfolio-item waarin je aantoont dat je **design patterns** bewust herkent, toepast en motiveert in de codebase van jullie project.
+
+### Wie werken er mee
+
+Jijzelf en je projectteam (medestudenten). Jullie zijn gezamenlijk verantwoordelijk voor de kwaliteit van de architectuur, maar in dit item laat jij vooral jouw eigen bijdrage en leerproces zien.
+
+### Wat doe je
+
+Je kiest een **story/issue** waarbij je een of meerdere design patterns toepast of refactort.
+
+Je onderbouwt waarom het gekozen pattern hier passend is, welk probleem het oplost en welke alternatieven je hebt overwogen.
+
+### Wat is het resultaat
+
+Je levert bewijs in de vorm van:
+
+- een **issue/story** waar je aan gewerkt hebt -> link naar het project board
+
+- je **commit(s)** en **pull request** -> link naar de PR
+
+- de **code** waarin het design pattern is toegepast -> link naar de commit
+
+- 
+
+- de **feedback** die je hebt gekregen en wat je daarmee hebt gedaan -> link naar PR
+
+*(Kort en navolgbaar: iemand anders moet jouw redenering kunnen volgen zonder jouw project te kennen.)*
+
+### Portfolio activiteit:
+
+Story
+
+### Inspiratie
+
+Architecture les 2 en 6
+
+[Kennisbank: Design Patterns](Design-Patterns)
+
+https://refactoring.guru/design-patterns

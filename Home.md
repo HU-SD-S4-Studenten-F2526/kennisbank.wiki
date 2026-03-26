@@ -124,7 +124,7 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 | Les   | Datum            | Voorbereiden                                                 | In de les                                   | Portfolio Items                                           |
 | ----- | ---------------- | ------------------------------------------------------------ | ------------------------------------------- | --------------------------------------------------------- |
 | Les 1 | maandag 30 maart | Review                                                       | 🟢 Review carousel                          | Retro<br>Planning<br>Review<br>                           |
-| Les 2 | dinsdag 31 maart | [Inlezen en PR klaarzetten](Architectuur-les3-voorbereiding) | 🔵3. Design pattern<br> Structural Patterns | PR designpattern + peerreview- realiseren en architectuur |
+| Les 2 | dinsdag 31 maart | [Inlezen en PR klaarzetten](Architectuur-les3-voorbereiding) | 🔵3. Design pattern<br> Structural Patterns | PR designpattern + peerreview- realiseren en architectuur <br>[**Design patterns in de codebase**](S4-Portfolio-de-Codebase#5-design-patterns-in-de-codebase) (Portfolio)<br>[**Design pattern documentatie**](S4-Portfolio-Architectuur-Document#design-pattern-documentatie) (Portfolio) |
 | Les 3 | woensdag 1 april | 🚀Deadline keuze INNO of Stage                               | 🟩                                          |                                                           |
 
 ### Week 8 (maandag 6 april t/m vrijdag 10 april)
