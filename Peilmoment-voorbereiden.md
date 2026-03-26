@@ -110,7 +110,7 @@ Dit beschrijft de stappen voor peilmoment 2 en verder, als dit je eerste peilmom
 
 Verstuur de evaluatie, en start de zelfevaluatie.
 
-![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Peilmoment-voorbereiden-zelfevaluatie-uitvoeren.jpg)
+![](Peilmoment-voorbereiden-zelfevaluatie-uitvoeren.jpg)
 
 Selecteer per leeruitkomst het **niveau waar je denkt te gaan eindigen**, **indien je op een vergelijkbaar tempo doorgaat**
 
