@@ -114,11 +114,13 @@ Verstuur de evaluatie, en start de zelfevaluatie.
 
 Selecteer per leeruitkomst het **niveau waar je denkt te gaan eindigen**, **indien je op een vergelijkbaar tempo doorgaat**
 
-Houd de [Leeruitkomsten en Rubriek](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Leeruitkomsten-en-Rubriek) ernaast. Lees goed de verschillende indicatoren door. Probeer op basis van deze indicatoren in combinatie met de staat van je portfolio een beeld te vormen waar je staat. Schrijf bij doelfeedback een **kort** stuk waarom je denkt dit niveau te hebben.
+Houd de [Leeruitkomsten en Rubriek](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Leeruitkomsten-en-Rubriek) ernaast. Lees goed de verschillende indicatoren door. Probeer op basis van deze **indicatoren in combinatie met de staat van je portfolio** een beeld te vormen waar je staat. Schrijf bij doelfeedback een **kort** stuk waarom je denkt dit niveau te hebben.
 
-Let er op dat je niet de indicatoren puntsgewijs als checklist gaat behandelen en af gaat vinken. Het gaat er niet om dat je alles een keer laat zien. Het gaat erom dat je de leeruitkomst kan aantonen adhv de kwantiteit en kwaliteit van de indicatoren. Als je bewijzen en bewijsfeedbacks gevoelsmatig de indicatoren breed en diep genoeg raken, dan zit je op niveau.
+Let er op dat je niet de indicatoren puntsgewijs als checklist gaat behandelen en af gaat vinken. Het gaat er *niet* om dat je alles een keer laat zien. Het gaat erom dat je de **leeruitkomst kan aantonen adhv de kwantiteit en kwaliteit van de indicatoren**. Als je bewijzen en bewijsfeedbacks gevoelsmatig de indicatoren breed en diep genoeg raken, dan zit je op niveau.
 
 Gebruik dit stuk ook vooral om kort 'highlights' aan te stippen. Als er een bewijsstuk is waar je specifiek trots op bent binnen deze leeruitkomst, is het aan te raden hier naar te linken bijvoorbeeld (maak het ons makkelijk je zelfevaluatie te volgen)
+
+De docenten gaan eenzelfde soort evaluatie invullen. Tijdens het peilmoment staat de evaluatie (geen oordeel) al vast, je hoeft hier dus niet je portfolio te verdedigen. We gaan met name de verschillen in evaluatie bespreken.
 
 
 
