@@ -27,6 +27,8 @@ Voor meer informatie over het kun je hier kijken onder [Toetsing en portfolio](T
 
 - Check of je bewijsfeedback 'lijkt te kloppen'
 
+- Check of je portfolio gedeeld is met je docenten
+
 ### Check of je leeruitkomsten een 'goede hoeveelheid heeft'
 
 Ga naar je activiteiten-overzicht, je hebt zelf wel een beeld wat je tot nu toe gedaan hebt. Als je 3 dingen gedaan hebt voor onderzoekend, en 4 voor organiserend, dan zie je in onderstaande voorbeeld dat je wat vergeten bent toe te voegen voor organiserend.
@@ -47,6 +49,10 @@ Het eerste stuk bewijsfeedback ('Hier de link...') is compleet irrelevant, het t
 
 Scroll even door de complete bewijsfeedbackheen, check dat het aan de criteria voldoet, en vorm zelf een beeld: laat dit beknopt zonder door te klikken zien dat ik aan de leeruitkomst voldoe?
 
+### Check of je portfolio gedeeld is met je docenten
+
+Zo niet, deel het dan met je docenten ;)
+
 ## Het peilmoment voorbereiden: een evaluatieverzoek indienen
 
 **TDLR**
@@ -63,23 +69,15 @@ Scroll even door de complete bewijsfeedbackheen, check dat het aan de criteria v
   
   - Voor de andere peilmomenten: **Met niveaus**, en **wel zelfevaluatie**. Doe de schaal 'Boven, op, nog niet op...'
 
+
+
 **Stap 1**
-
-Bekijk jouw feedbackgeschiedenis onder de leeruikomsten waar we aan hebben gewerkt.
-
-Heb je alle bewijsfeedback gekoppeld en geeft de feedback hier een goed beeld van wat je afgelopren periode hebt gedaan?
-
-**Stap 2**
-
-Check of je je portfolio hebt gedeeld met AL je docenten.
-
-**Stap 3**
 
 Ga in je portfolio naar "Doelen & Voortgang".
 
 ![Peilmoment-voorbereiden-stap-1.png](Peilmoment-voorbereiden-stap-1.png)
 
-**Stap 4**
+**Stap 2**
 
 Klik op "Nieuw evaluatieverzoek":
 
@@ -88,6 +86,47 @@ Klik op "Nieuw evaluatieverzoek":
 - Geef de evaluatie de naam: `Peilmoment-<nr>`
 
 - Selecteer al je docenten als reviewers
+
+
+
+**Peilmoment 2+**
+
+Dit beschrijft de stappen voor peilmoment 2 en verder, als dit je eerste peilmoment is kijk dan verder beneden.
+
+**Stap 3**
+
+- Kies feedback **Zelfevaluatie**
+
+![](peilmoment-voorbereiden-zelfevaluatie.jpg)
+
+**Stap 4**
+
+- Kies **met niveaus**
+- Selecteer de schaal **Boven niveau, Op niveau, Nog niet op niveau**
+
+![](Peilmoment-voorbereiden-stap-feedback-met-niveaus.png.jpg)
+
+**Stap 5**
+
+Verstuur de evaluatie, en start de zelfevaluatie.
+
+![](C:\Workspace\2024-2025\S4\kennisbank.wiki\Peilmoment-voorbereiden-zelfevaluatie-uitvoeren.jpg)
+
+Selecteer per leeruitkomst het **niveau waar je denkt te gaan eindigen**, **indien je op een vergelijkbaar tempo doorgaat**
+
+Houd de [Leeruitkomsten en Rubriek](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Leeruitkomsten-en-Rubriek) ernaast. Lees goed de verschillende indicatoren door. Probeer op basis van deze indicatoren in combinatie met de staat van je portfolio een beeld te vormen waar je staat. Schrijf bij doelfeedback een **kort** stuk waarom je denkt dit niveau te hebben.
+
+Let er op dat je niet de indicatoren puntsgewijs als checklist gaat behandelen en af gaat vinken. Het gaat er niet om dat je alles een keer laat zien. Het gaat erom dat je de leeruitkomst kan aantonen adhv de kwantiteit en kwaliteit van de indicatoren. Als je bewijzen en bewijsfeedbacks gevoelsmatig de indicatoren breed en diep genoeg raken, dan zit je op niveau.
+
+Gebruik dit stuk ook vooral om kort 'highlights' aan te stippen. Als er een bewijsstuk is waar je specifiek trots op bent binnen deze leeruitkomst, is het aan te raden hier naar te linken bijvoorbeeld (maak het ons makkelijk je zelfevaluatie te volgen)
+
+
+
+**Peilmoment 1**
+
+Dit beschrijft de stappen voor peilmoment 1, als dit een later peilmoment is, lees dan niet verder.
+
+**Stap 3**
 
 - Kies feedback **zonder niveaus** (voor peilmoment 1)
 
