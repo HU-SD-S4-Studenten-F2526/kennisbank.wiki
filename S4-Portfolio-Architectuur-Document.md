@@ -4,7 +4,7 @@
 | --------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Quality Attribute Scenario's](#quality-attribute-scenarios)                |     | X   | X   |     | X   |     |     | X   |
 | [Lagen in het architectuurdocument](#lagen-binnen-het-architectuurdocument) |     |     |     |     | X   |     |     |     |
-|                                                                             |     |     |     |     |     |     |     | x   |
+| [Design pattern documentatie](#design-pattern-documentatie)                 | X   |     | X   |     | X   | X   |     |     |
 |                                                                             |     |     |     |     |     |     |     |     |
 
 ### 
@@ -91,6 +91,53 @@ Story
 
 - [Architectuur les 2 voorbereidende opdracht](Architectuur-les2-voorbereiding)
 
-- Semester 3 materiaal: **[Modulaire Architectuur](Modulaire-Architectuur)**Het 
+- Semester 3 materiaal: **[Modulaire Architectuur](Modulaire-Architectuur)**Het
 
-### 
+---
+
+## Design pattern documentatie
+
+#### Vorm
+
+Een portfolio-item waarin je aantoont dat je een **design pattern bewust hebt toegepast en gedocumenteerd** in het architectuurdocument van jullie project.
+
+Je laat zien dat je begrijpt welk probleem het pattern oplost, waarom je het hier inzet en hoe het past binnen de architectuur van het systeem.
+
+#### Wie
+
+Jijzelf en je projectteam (medestudenten).
+Jullie werken samen aan de architectuur, maar in dit item laat jij vooral jouw eigen bijdrage en onderbouwing zien.
+
+#### Wat doe je
+
+Je kiest een **design pattern** dat je in jullie project toepast of al hebt toegepast.
+
+Je beschrijft het pattern in het [architectuurdocument](Architectuur-Document) en onderbouwt:
+
+- welk probleem het pattern oplost binnen jullie context
+
+- waarom dit pattern hier de beste keuze is (en niet een alternatief)
+
+- hoe het pattern zich verhoudt tot de lagenarchitectuur of andere architectuurkeuzes
+
+#### Wat is het resultaat
+
+Je levert bewijs in de vorm van:
+
+- een **UML class diagram** van het design pattern met een korte beschrijving in het [architectuurdocument](Architectuur-Document).
+
+- een **link naar de bijbehorende code** (commit of PR) zodat de documentatie en implementatie samen te beoordelen zijn
+
+- de **feedback** die je hebt gekregen en wat je daarmee hebt gedaan -> link naar PR
+
+*(Kort en navolgbaar: iemand anders moet jouw redenering kunnen volgen zonder jouw project te kennen.)*
+
+#### Portfolio activiteit
+
+Story
+
+#### Inspiratie
+
+Architecture les 2, 3 en 6
+
+https://refactoring.guru/design-patterns
