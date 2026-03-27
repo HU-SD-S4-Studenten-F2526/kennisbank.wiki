@@ -32,9 +32,9 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Enums worden opgeslagen met `@Enumerated(EnumType.STRING)`
 - `EnumType.ORDINAL` wordt vermeden tenzij beargumenteerd
 - Voor complexe attributen is bewust gekozen tussen:
-    - `@ElementCollection`
-    - `AttributeConverter`
-    - aparte entity
+  - `@ElementCollection`
+  - `AttributeConverter`
+  - aparte entity
 
 #### Repositories
 
@@ -96,8 +96,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 #### Adapter
 
-- Er is een bestaande klasse (adaptee) die niet compatibel is met de gewenste
-- Er is een interface die de gewenste functionaliteit definieert
+- Adapter is een interface die de gewenste functionaliteit definieert
 - Adapterklasse implementeert deze interface en bevat een instantie van de adaptee
 - Adapter vertaalt de interface van de adaptee naar de gewenste interface
 - Wordt gebruikt in de codebase
@@ -108,7 +107,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Er is een complex subsysteem met meerdere klassen
 - Facade biedt een eenvoudige interface voor het subsysteem
 - Facade verbergt de complexiteit van het subsysteem
-- Klanten gebruiken de facade in plaats van direct met het subsysteem te communiceren
+- Buiten de facade wordt enkel de facade gebruikt, er is geen directe link naar de subsystemen binnen de facade
 - Wordt gebruikt in de codebase
 - Heeft duidelijke meerwaarde
 
@@ -117,30 +116,13 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Er is een externe service of systeem waarmee gecommuniceerd moet worden
 - Gateway biedt een interface voor communicatie met deze externe service
 - Gateway verbergt de details van de communicatie (bijv. HTTP, database)
-- Klanten gebruiken de gateway om te communiceren met de externe service
+- Alleen de gateway wordt gebruikt om te communiceren met de externe service
 - Wordt gebruikt in de codebase
 - Heeft duidelijke meerwaarde
-
-#### Adapter
-
-- Er is een bestaande klasse (adaptee) die niet compatibel is met de gewenste
-- Er is een interface die de gewenste functionaliteit definieert
-- Adapterklasse implementeert deze interface en bevat een instantie van de adaptee
-- Adapter vertaalt de interface van de adaptee naar de gewenste interface
-- Wordt gebruikt in de codebase
-- Heeft duidelijke meerwaarde
-
-#### Decorator
-
-- Alle implementaties delen dezelfde interface
-- Decorators hebben een referentie naar een decoratee
-- Hebben een duidelijk afgebakende verantwoordelijkheid
-- Worden gebruikt in de codebase
-- Hebben aantoonbare meerwaarde
 
 #### DTO
 
-- DTO’s zijn duidelijk gemarkeerd (bijv. met `DTO` suffix)
+- DTO’s zijn duidelijk gemarkeerd (bijv. met `DTO` suffix, of een aparte folder)
 - DTO’s bevatten alleen data, geen gedrag
 - DTO’s worden gebruikt voor communicatie tussen lagen (bijv. controller ↔ service)
 - DTO’s worden niet onnodig gebruikt (bijv. niet voor interne service-communicatie)
@@ -163,8 +145,9 @@ De criteria worden gebruikt door studenten én beoordelaars.
 #### Template Method
 
 - Er is een abstracte klasse met een template method die het algoritme definieert
-- De template method roept abstracte methoden op die door subklassen worden geïmplementeerd
-- Subklassen implementeren de abstracte methoden om specifieke stappen van het algoritme te definiëren
+- De template method voert een gespecificeerd stappenplan/algoritme uit gedefinieerd in een opvolging van abstracte of concrete methoden
+- Subklassen overschrijven specifieke stappen uit dit stappenplan waar nodig
+- Er zijn minstens twee concrete implementaties van de Template pattern
 - Wordt gebruikt in de codebase
 - Heeft duidelijke meerwaarde
 
@@ -173,7 +156,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Er is een contextklasse die zijn gedrag verandert op basis van zijn interne staat
 - Er zijn verschillende state-klassen die een specifieke staat van de context vertegenwoordigen
 - Elke state-klasse implementeert een gemeenschappelijke interface die de acties definieert die kunnen worden uitgevoerd
-- De contextklasse heeft een methode om van staat te veranderen
+- De contextklasse kan van state veranderen
 - Wordt gebruikt in de codebase
 - Heeft duidelijke meerwaarde
 
@@ -182,7 +165,6 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Er wordt gebruik gemaakt van een interface met beschrijvende naam
 - Elke concrete strategie implementeert deze interface
 - Contextklasse gebruikt een strategie-object om algoritmen uit te voeren
-- Contextklasse heeft een methode om de strategie te wijzigen
 - Wordt gebruikt in de codebase
 - Heeft duidelijke meerwaarde
 
@@ -200,9 +182,9 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Leesbaar voor niet-techneuten
 - Goede ordegrootte
 - Correct gebruik van:
-    - Given
-    - When
-    - Then
+  - Given
+  - When
+  - Then
 - executable specification
 
 ### Unit testen
@@ -261,47 +243,47 @@ De criteria worden gebruikt door studenten én beoordelaars.
 ### Documentatie
 
 - Gestructureerd, denk aan
-
-    - voorblad
-
-    - inhoudsopgave
-
-    - inleiding
-
-    - aanleiding / danwel referentie naar waar de aanleiding te vinden is
-
-    - (architecturally significant) nonfunctional requirements
-
-        - Kwaliteitsattribuutscenario van de ISO 25010 uitgewerkt adhv Source, Stimulus, Environment, Artifact,
-          Response, Response Measure
-
-        - Rationale
-
-        - Voor welke stakeholder
-
-    - architectuur overview
-
-        - context
-
-        - goals & constraints
-
-        - key design principles
-
-        - high level architecture
-
-    - architectural views
-
-        - logical (modules / componenten)
-
-        - development (class)
-
-        - process (sequence)
-
-        - physical / deployment -> Hier valt je CI/CD strategie onder
-
-        - data
-
-    - Technical debt
+  
+  - voorblad
+  
+  - inhoudsopgave
+  
+  - inleiding
+  
+  - aanleiding / danwel referentie naar waar de aanleiding te vinden is
+  
+  - (architecturally significant) nonfunctional requirements
+    
+    - Kwaliteitsattribuutscenario van de ISO 25010 uitgewerkt adhv Source, Stimulus, Environment, Artifact,
+      Response, Response Measure
+    
+    - Rationale
+    
+    - Voor welke stakeholder
+  
+  - architectuur overview
+    
+    - context
+    
+    - goals & constraints
+    
+    - key design principles
+    
+    - high level architecture
+  
+  - architectural views
+    
+    - logical (modules / componenten)
+    
+    - development (class)
+    
+    - process (sequence)
+    
+    - physical / deployment -> Hier valt je CI/CD strategie onder
+    
+    - data
+  
+  - Technical debt
 
 - Formeel taalgebruik
 
@@ -312,26 +294,26 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Bevat geen inhoud over ontwikkelproces (SCRUM-zaken) of teamleden
 
 - Je documentatie bevat heldere en gestructureerde argumentatie:
-
-    - Kenmerken van sterke argumentatie:
-
-        - Het standpunt is helder geformuleerd.
-
-        - De argumenten zijn feitelijk en relevant: er worden feiten gebruikt, je verwijst naar bronnen en concrete
-          voorbeelden.
-
-        - Je gebruikt signaalwoorden om de structuur aan te geven denk aan: zoals, want, dus, omdat.
-
-        - Je anticipeert een tegenargument en weerlegt deze.
-
-    - Opbouw:
-
-        - Inleiding: Je begint met een korte introductie en je standpunt.
-
-        - Kern: je geeft de argumenten voor je standpunt
-
-        - Slot: je komt tot de conclusie en geeft indien nodig een korte samenvatting. Dit is alleen nodig bij een
-          langer stuk.
+  
+  - Kenmerken van sterke argumentatie:
+    
+    - Het standpunt is helder geformuleerd.
+    
+    - De argumenten zijn feitelijk en relevant: er worden feiten gebruikt, je verwijst naar bronnen en concrete
+      voorbeelden.
+    
+    - Je gebruikt signaalwoorden om de structuur aan te geven denk aan: zoals, want, dus, omdat.
+    
+    - Je anticipeert een tegenargument en weerlegt deze.
+  
+  - Opbouw:
+    
+    - Inleiding: Je begint met een korte introductie en je standpunt.
+    
+    - Kern: je geeft de argumenten voor je standpunt
+    
+    - Slot: je komt tot de conclusie en geeft indien nodig een korte samenvatting. Dit is alleen nodig bij een
+      langer stuk.
 
 ### UML (algemeen)
 
@@ -400,7 +382,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Value objects dragen betekenis
 - Domeinregels worden expliciet gemaakt
 - Primitieve types worden beperkt gebruikt
-    - Alleen waar dit logisch is
+  - Alleen waar dit logisch is
 - Waarden zijn conceptueel immutable
 
 #### Consistentie & eenvoud
@@ -443,22 +425,22 @@ De criteria worden gebruikt door studenten én beoordelaars.
 ### Interview met opdrachtgever
 
 - Voorbereid:
-
-    - er is een structuur
-
-    - je let op professionele houding en uitstrailing (kleding, teamopstelling)
-
-    - taakverdeling
+  
+  - er is een structuur
+  
+  - je let op professionele houding en uitstrailing (kleding, teamopstelling)
+  
+  - taakverdeling
 
 - Bevat vragen over:
-
-    - zowel functionals en non-functionals
-
-    - technische randvoorwaarden
-
-    - projectrandvoorwaarden
-
-    - organisatorische context
+  
+  - zowel functionals en non-functionals
+  
+  - technische randvoorwaarden
+  
+  - projectrandvoorwaarden
+  
+  - organisatorische context
 
 - Heldere en volledige documentatie (denk aan notulen, bevestigingsmails, etc.)
 
@@ -478,7 +460,7 @@ Voldoen aan INVEST
 ### Refinement meeting
 
 | Kwaliteitscriterium                                                              | Omschrijving                                                                                                                                                                                              |
-|----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Voorbereid                                                                       | Een goede refinement is voorbereid. Denk aan een vooropgestelde agenda, iedereen neemt vantevoren de items door om zo effectiever de refinement in te gaan                                                |
 | Inhoudelijke discussies                                                          | Er wordt inhoudelijk op het specifieke item gediscussieerd. Randzaken worden wel onthouden / geadministreerd, maar niet inhoudelijk bediscussieerd                                                        |
 | Getimeboxt                                                                       | Een refinement mag niet te lang duren                                                                                                                                                                     |
@@ -487,7 +469,7 @@ Voldoen aan INVEST
 ### Retro
 
 | Kwaliteitscriterium     | Omschrijving                                                                        |
-|-------------------------|-------------------------------------------------------------------------------------|
+| ----------------------- | ----------------------------------------------------------------------------------- |
 | Kleine, haalbare acties | Verbeterpunten zijn realistisch en uitvoerbaar in de volgende sprint, ze zijn SMART |
 | Zichtbare opvolging     | Er is aantoonbaar iets gedaan met de verbeteracties                                 |
 | Interessante vorm       | Er is een interessante / nuttige vorm gekozen                                       |
@@ -495,7 +477,7 @@ Voldoen aan INVEST
 ### Review
 
 | Kwaliteitscriterium                 | Omschrijving                                                                      |
-|-------------------------------------|-----------------------------------------------------------------------------------|
+| ----------------------------------- | --------------------------------------------------------------------------------- |
 | Werkend increment                   | Er wordt echt werkende functionaliteit getoond, geen mock‑ups                     |
 | Duidelijke koppeling met sprintdoel | Het team toont dat het sprintdoel aantoonbaar is behaald of bespreekt waarom niet |
 | Actieve interactie met stakeholders | Feedback wordt actief opgehaald en besproken                                      |
@@ -521,7 +503,7 @@ Voldoen aan INVEST
 ### CI Strategie
 
 | Kwaliteitscriterium                 | Omschrijving                                                                                                                                                          |
-|-------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Duidelijke keuze pipeline-structuur | Er is expliciet gekozen voor één gezamenlijke pipeline of aparte pipelines voor frontend en backend. Deze keuze is consequent doorgevoerd in het document.            |
 | Onderbouwde argumentatie            | De gemaakte keuze(s) zijn onderbouwd met minimaal 2 inhoudelijke argumenten die passen bij jullie project. Er is minimaal één trade-off benoemd (voordeel én nadeel). |
 | Heldere CI-triggers                 | Er is concreet beschreven bij welke gebeurtenissen CI draait (bijv. push, PR, merge naar main). Het is duidelijk waarom dit past binnen GitHub Flow.                  |
