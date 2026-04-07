@@ -6,17 +6,17 @@ Wij geven de voorkeur aan het geven van de feedback *in* de
 les. Jij schrijft deze feedback dan zelf op en stuurt ons een validatie- of
 feedbackverzoek. De redenen hiervoor zijn:
 
--            De docenten van ons team hebben te weinig tijd
+- De docenten van ons team hebben te weinig tijd
 om al jullie werk buiten de les van feedback te voorzien. Natuurlijk zijn we
 best bereid dat een keer te doen maar structureel en voor de hele klas is dat
 helaas niet mogelijk.
 
--            Je leer het meeste van mondelinge feedback omdat
+- Je leer het meeste van mondelinge feedback omdat
 er een dialoog ontstaat en je meteen kunt aangeven als er iets niet duidelijk
 is. Schrijf je vervolgens ook nog eens in eigen woorden op, dan is het
 leereffect maximaal!
 
--            In de klas kunnen ook medestudenten meeluisteren
+- In de klas kunnen ook medestudenten meeluisteren
 en meekijken en bereiken we een grotere groep.
 
 Feedforward: maak meer gebruik van de feedback momenten die
@@ -31,22 +31,22 @@ Neem ook het initiatief om naar je docent toe te gaan.
 In de bewijsfeedback willen we de volgende punten zien
 terugkomen:
 
-•Wat heb je gedaan
+- Wat heb je gedaan
 
-•Welke leeruitkomst (optioneel)
+- Welke leeruitkomst (optioneel)
 
-•Wat ging goed?
+- Wat ging goed?
 
-•Wat kan beter?
+- Wat kan beter?
 
  Bij “Wat ging er
 goed?” en “Wat kan er beter”, houd je de volgende richtlijnen aan:
 
--            Je bent net zo concreet als in je teamcontract. Dus
+- Je bent net zo concreet als in je teamcontract. Dus
 niet “We hadden een goede stand-up” Dat zegt niet zoveel. Stel de vraag: *wat
 maakte dat je stand-up “goed” was?*
 
--            Om aan te geven wat er goed was aan je
+- Om aan te geven wat er goed was aan je
 beroepsproduct, **maak je gebruik van kwaliteitscriteria of indicatoren**:  “Onze stand-up verliep goed: als scrummaster
 kapte ik een discussie tijdens de stand-up af en regelde dat die daarbuiten
 werd opgepakt. Iedereen was betrokken”
@@ -90,11 +90,11 @@ erbij van wie het komt.
 
 Hier zijn meerdere opties.
 
--            Je kunt dezelfde strategie gebruiken als
+- Je kunt dezelfde strategie gebruiken als
 feedback van een studiegenoot. Zorg er wel voor dat de feedback kwalitatief
 inhoudelijk is. Met “De opdrachtgever vond het prima” kunnen wij niet zoveel.
 
--            Als jouw opdrachtgever feedback heeft geschreven
+- Als jouw opdrachtgever feedback heeft geschreven
 in een email of op een andere plek zou je daar apart bewijs voor aan kunnen
 maken. Geef dan zelf een korte, kwalitatief inhoudelijk samenvatting onder
 Bewijsfeedback en koppel deze aan de juiste doelen.
@@ -113,7 +113,6 @@ iedere bewerking maak je een nieuwe versie van het vrije tekstveld.
 De andere optie is om hem te loggen als een
 Story activiteit. We krijgen dan meerdere CI/CD activiteiten gelinkt aan
 stories op jullie bord.
-
 
 
 
