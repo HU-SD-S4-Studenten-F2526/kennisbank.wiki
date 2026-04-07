@@ -1,10 +1,6 @@
-<style>
-</style>
-
 # Portflow Portfolio FAQ
 
-**1.**       **Ik ben al heel lang aan het wachten op
-mijn feedback verzoek. Waar blijft die feedback?**
+## 1. Ik ben al heel lang aan het wachten op mijn feedback verzoek. Waar blijft die feedback?
 
 Wij geven de voorkeur aan het geven van de feedback *in* de
 les. Jij schrijft deze feedback dan zelf op en stuurt ons een validatie- of
@@ -30,7 +26,7 @@ Neem ook het initiatief om naar je docent toe te gaan.
 
 
 
-**2.**       **Hoe schrijf ik goede bewijsfeedback?**
+## 2. Hoe schrijf ik goede bewijsfeedback?
 
 In de bewijsfeedback willen we de volgende punten zien
 terugkomen:
@@ -57,8 +53,7 @@ werd opgepakt. Iedereen was betrokken”
 
 
 
-**3.**       **Moet ik altijd opschrijven waarom mijn
-item een bepaalde leeruitkomst aantoont?**
+## 3. Moet ik altijd opschrijven waarom mijn item een bepaalde leeruitkomst aantoont?
 
 Nee.
 
@@ -71,7 +66,7 @@ verwachten dus dat je in de uitleg de indicatoren van de leeruitkomst gebruikt.
 
 
 
-**4.**       **Mijn bewijsfeedback is afgewezen.**
+## 4. Mijn bewijsfeedback is afgewezen.
 
 Als je docent het niet helemaal een is met
 je opgeschreven feedback dan kan deze afgewezen worden. Dat is geen probleem.
@@ -84,16 +79,14 @@ validatieverzoek indienen.
 
 
 
-**5.**       **Ik wil feedback van een andere student in
-mijn bewijsfeedback zetten.**
+## 5. Ik wil feedback van een andere student in mijn bewijsfeedback zetten.
 
 Copy/paste de feedback in je portfolio. Zet
 erbij van wie het komt.
 
 
 
-**6.**       **Ik wil feedback van de opdrachtgever in
-mijn bewijsfeedback zetten.**
+## 6. Ik wil feedback van de opdrachtgever in mijn bewijsfeedback zetten.
 
 Hier zijn meerdere opties.
 
@@ -108,8 +101,7 @@ Bewijsfeedback en koppel deze aan de juiste doelen.
 
 
 
-**7. Hoe zet ik mijn werk aan de CI/CD
-pipeline en de CI/CD strategie in mijn portfolio?**
+## 7. Hoe zet ik mijn werk aan de CI/CD pipeline en de CI/CD strategie in mijn portfolio?
 
 Jullie CI/CD strategie is een ongoing
 progress. Je mag deze dan ook net zo behandelen als de activiteiten,
@@ -121,7 +113,6 @@ iedere bewerking maak je een nieuwe versie van het vrije tekstveld.
 De andere optie is om hem te loggen als een
 Story activiteit. We krijgen dan meerdere CI/CD activiteiten gelinkt aan
 stories op jullie bord.
-
 
 
 
