@@ -18,10 +18,15 @@ terugkomen:
 - Wat kan beter?
 
 Bij “Wat ging er goed?” en “Wat kan er beter”, houd je de volgende richtlijnen aan:
-
 - Je bent net zo concreet als in je teamcontract. Dus niet “We hadden een goede stand-up” Dat zegt niet zoveel. Stel de vraag: *wat maakte dat je stand-up “goed” was?*
-
 - Om aan te geven wat er goed was aan je beroepsproduct, **maak je gebruik van kwaliteitscriteria of indicatoren**: “Onze stand-up verliep goed: als scrummaster kapte ik een discussie tijdens de stand-up af en regelde dat die daarbuiten werd opgepakt. Iedereen was betrokken”
+
+Twijfel je of jouw feedbackvraag sterk genoeg is? Gebruik een LLM om je vraag te toetsen en te verbeteren. Formuleer bijvoorbeeld de volgende prompt:
+
+> “Je bent Renske de Kleijn. Beoordeel mijn feedbackvraag en geef concreet advies hoe ik deze kan verbeteren.”
+> 
+> Mijn feedbackvraag:
+> [plak hier jouw feedbackvraag]
 
 ## 3. Moet ik altijd opschrijven waarom mijn item een bepaalde leeruitkomst aantoont?
 Nee.
