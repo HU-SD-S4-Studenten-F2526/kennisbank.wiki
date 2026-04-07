@@ -64,7 +64,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 ---
 
-### Design Patterns
+### Creational Design Patterns
 
 #### Creational Patterns
 
@@ -98,7 +98,7 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - De methode verbergt de complexiteit van objectcreatie
 - Wordt gebruikt in de codebase
 
-#### Structural Patterns
+### Structural Design Patterns
 
 ##### Decorator
 
@@ -109,6 +109,78 @@ De criteria worden gebruikt door studenten én beoordelaars.
 - Hebben aantoonbare meerwaarde
 
 #### Behavioral Patterns
+
+- Adapter is een interface die de gewenste functionaliteit definieert
+- Adapterklasse implementeert deze interface en bevat een instantie van de adaptee
+- Adapter vertaalt de interface van de adaptee naar de gewenste interface
+- Wordt gebruikt in de codebase
+- Heeft duidelijke meerwaarde
+
+#### Facade
+
+- Er is een complex subsysteem met meerdere klassen
+- Facade biedt een eenvoudige interface voor het subsysteem
+- Facade verbergt de complexiteit van het subsysteem
+- Buiten de facade wordt enkel de facade gebruikt, er is geen directe link naar de subsystemen binnen de facade
+- Wordt gebruikt in de codebase
+- Heeft duidelijke meerwaarde
+
+#### Gateway
+
+- Er is een externe service of systeem waarmee gecommuniceerd moet worden
+- Gateway biedt een interface voor communicatie met deze externe service
+- Gateway verbergt de details van de communicatie (bijv. HTTP, database)
+- Alleen de gateway wordt gebruikt om te communiceren met de externe service
+- Wordt gebruikt in de codebase
+- Heeft duidelijke meerwaarde
+
+#### DTO
+
+- DTO’s zijn duidelijk gemarkeerd (bijv. met `DTO` suffix, of een aparte folder)
+- DTO’s bevatten alleen data, geen gedrag
+- DTO’s worden gebruikt voor communicatie tussen lagen (bijv. controller ↔ service)
+- DTO’s worden niet onnodig gebruikt (bijv. niet voor interne service-communicatie)
+- DTO’s bevatten alleen relevante velden voor hun specifieke use case
+- DTO’s zijn immutable
+- Worden gebruikt in de codebase
+- Hebben duidelijke meerwaarde
+
+### Behavioral Design Patterns
+
+#### Observer
+
+- Er is een subject dat een lijst van observers bijhoudt
+- Observers kunnen zich registreren en afmelden bij het subject
+- Wanneer het subject verandert, worden alle geregistreerde observers op de hoogte gebracht
+- Observers reageren op notificaties van het subject
+- Wordt gebruikt in de codebase
+- Heeft duidelijke meerwaarde
+
+#### Template Method
+
+- Er is een abstracte klasse met een template method die het algoritme definieert
+- De template method voert een gespecificeerd stappenplan/algoritme uit gedefinieerd in een opvolging van abstracte of concrete methoden
+- Subklassen overschrijven specifieke stappen uit dit stappenplan waar nodig
+- Er zijn minstens twee concrete implementaties van de Template pattern
+- Wordt gebruikt in de codebase
+- Heeft duidelijke meerwaarde
+
+#### State
+
+- Er is een contextklasse die zijn gedrag verandert op basis van zijn interne staat
+- Er zijn verschillende state-klassen die een specifieke staat van de context vertegenwoordigen
+- Elke state-klasse implementeert een gemeenschappelijke interface die de acties definieert die kunnen worden uitgevoerd
+- De contextklasse kan van state veranderen
+- Wordt gebruikt in de codebase
+- Heeft duidelijke meerwaarde
+
+#### Strategy
+
+- Er wordt gebruik gemaakt van een interface met beschrijvende naam
+- Elke concrete strategie implementeert deze interface
+- Contextklasse gebruikt een strategie-object om algoritmen uit te voeren
+- Wordt gebruikt in de codebase
+- Heeft duidelijke meerwaarde
 
 ---
 
@@ -135,7 +207,8 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 - **Volledige paddekking in gedrag:** happy path, alternatieve paden en foutpaden zijn expliciet getest.
 
-- **Equivalentieklassen & grenswaarden zijn zichtbaar gebruikt:** je laat (bijv. in een klein tabelletje) zien welke klassen je hebt gekozen en welke grenswaarden je test (net binnen/net buiten).
+- **Equivalentieklassen & grenswaarden zijn zichtbaar gebruikt:** je laat (bijv. in een klein tabelletje) zien welke
+  klassen je hebt gekozen en welke grenswaarden je test (net binnen/net buiten).
 
 - **Geen “over-testen”:** je test niet “alle waarden”, maar de **unieke gedragingen**.
 
@@ -195,7 +268,8 @@ De criteria worden gebruikt door studenten én beoordelaars.
   
   - (architecturally significant) nonfunctional requirements
     
-    - Kwaliteitsattribuutscenario van de ISO 25010 uitgewerkt adhv Source, Stimulus, Environment, Artifact, Response, Response Measure
+    - Kwaliteitsattribuutscenario van de ISO 25010 uitgewerkt adhv Source, Stimulus, Environment, Artifact,
+      Response, Response Measure
     
     - Rationale
     
@@ -239,7 +313,8 @@ De criteria worden gebruikt door studenten én beoordelaars.
     
     - Het standpunt is helder geformuleerd.
     
-    - De argumenten zijn feitelijk en relevant: er worden feiten gebruikt, je verwijst naar bronnen en concrete voorbeelden.
+    - De argumenten zijn feitelijk en relevant: er worden feiten gebruikt, je verwijst naar bronnen en concrete
+      voorbeelden.
     
     - Je gebruikt signaalwoorden om de structuur aan te geven denk aan: zoals, want, dus, omdat.
     
@@ -251,7 +326,8 @@ De criteria worden gebruikt door studenten én beoordelaars.
     
     - Kern: je geeft de argumenten voor je standpunt
     
-    - Slot: je komt tot de conclusie en geeft indien nodig een korte samenvatting. Dit is alleen nodig bij een langer stuk.
+    - Slot: je komt tot de conclusie en geeft indien nodig een korte samenvatting. Dit is alleen nodig bij een
+      langer stuk.
 
 ### UML (algemeen)
 
@@ -384,11 +460,12 @@ De criteria worden gebruikt door studenten én beoordelaars.
 
 ### Stand-up
 
-- Iedereen is actief betrokken en doet mee 
-- Efficient: geen langdradige discussies, grotere problemen worden na de standup verder opgepakt 
-- Er is structuur in de standup 
-- positieve, bemoedigende sfeer. Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen bespreekbaar. 
-- De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates. 
+- Iedereen is actief betrokken en doet mee
+- Efficient: geen langdradige discussies, grotere problemen worden na de standup verder opgepakt
+- Er is structuur in de standup
+- positieve, bemoedigende sfeer. Teamleden nemen verantwoordelijkheid, communiceren helder en maken belemmeringen
+  bespreekbaar.
+- De stand-up is aantoonbaar gericht op voortgang richting het Sprintdoel en niet enkel op individuele statusupdates.
 
 ### User stories
 
