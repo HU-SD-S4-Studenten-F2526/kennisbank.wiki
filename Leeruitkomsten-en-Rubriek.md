@@ -123,7 +123,9 @@
 
 # Over de niveaus
 
-Voor Semester 4 willen we doorgaans situatieniveau of hoger zien. Beknopt (bron Copilot):
+Voor Semester 4 willen we doorgaans situatieniveau of hoger zien. Wil je iets toevoegen wat niet in de portfolio-matrix gekoppeld is, bedenk dan eerst of het taakniveau is. Indien het taakniveau is, koppel het dan niet.
+
+Beknopt (bron Copilot):
 
 **1. Taakniveau (laagste niveau)**
 
