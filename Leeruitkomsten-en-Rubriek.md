@@ -14,6 +14,14 @@
 |                            | Analyse en conclusies zijn logisch, samenhangend en beargumenteerd, inclusief maatschappelijke overwegingen.                                   |                        |
 |                            | De student bewaakt kwaliteit door periodieke reflectie en onderbouwde aanpassingen.                                                            |                        |
 
+### Voorbeelden
+
+| Voorbeeld                                                                        | Wel/niet  | Rationale                                                                                                                                                                                                                                                                                                                                                                             |
+| -------------------------------------------------------------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Onderzoek naar verschillende technieken om te kunnen gebruiken voor een probleem | Wel       | Je zit hier op probleemniveau, misschien zelfs situatieniveau, gegeven dat het een degelijk onderzoek is met duidelijke probleemstelling, mogelijke oplossingen, criteria van die oplossingen, bronnen (zodat het onderzoek herhaalbaar is), en een conclusie/aanbeveling                                                                                                             |
+| Onderzoek naar hoe een techniek te gebruiken                                     | Niet      | Dit is taakniveau en daarmee ligt de lat niet hoog genoeg voor S4. Waar dit bij voorgaande semesters misschien wel goed was, voor S4 moet je meer laten zien. Een dergelijk voorbeeld heeft namelijk als implicatie: 'deze techniek moet je gebruiken', en vervolgens schrijf je een handleiding of best practices. Dat laat niet zien dat je nadenkt over alternatieven, of criteria |
+| Een PR met wijzigingen op een bestaand onderzoek                                 | Misschien | Afhankelijk van de ordegrootte. Een stuk UML of alleen een stukje tekst is taakniveau en toont hier niets aan. Als je binnen een onderzoek een significant deel oppakt waarin je probleemstelling, oplossing, alternatieven, etc. raakt, dan waarschijnlijk wel.                                                                                                                      |
+
 ---
 
 ## Leeruitkomst 2 – Organiserend vermogen
@@ -42,6 +50,13 @@
 |                            | De communicatie is begrijpelijk, correct en afgestemd op de context en doelgroep.                     |                        |
 |                            | De student toont bewustzijn van verschillen in achtergrond en belangen en handelt hier passend naar.  |                        |
 
+### Voorbeelden
+
+| Voorbeeld                             | Wel/niet       | Rationale                                                                                                                                                                                                                                                                                                                                                           |
+| ------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Feedback in een PR                    | Niet           | Je mag verwachten dat van een ontwikkelaar dat die netjes technisch inhoudelijke feedback kan schrijven. Dat is taakniveau. Al geef je nog zo duidelijk, netjes, en concreet feedback in een PR, daarmee toon je niet een hoger niveau van interactief vermogen aan, en daarmee niet relevant voor S4                                                               |
+| Je lost onenigheid op binnen het team | Waarschijnlijk | Mits je dit proactief, op nette degelijke manier ter sprake kunt brengen, dat je concreet en duidelijk kan aangeven wat de situatie was, waarom je besloot actie te ondernemen, hoe het gesprek verliep, wat jouw bijdrage binnen dit gesprek is geweest, en wat het resultaat is (zeer waarschijnlijk moet er ergens een verandering in gedrag worden afgesproken) |
+
 ---
 
 ## Leeruitkomst 4 – Lerend vermogen
@@ -55,6 +70,16 @@
 |                            | Reflectie op eigen handelen en waarden in relatie tot anderen is systematisch en onderbouwd.                      |                        |
 |                            | Aanpassingen in gedrag worden onderbouwd door reflectie en/of feedback van betrokkenen.                           |                        |
 |                            | De student toont de consequenties van eigen handelen voor de context te overzien en past het handelen daarop aan. |                        |
+
+### Voorbeelden
+
+| Voorbeeld                                                   | Wel/niet            | Rationale                                                                                                                                                                   |
+| ----------------------------------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Een stuk waarin je uitlegt wat je geleerd hebt              | Waarschijnlijk niet | Alles wat je doet leer je van, dat is niet goed genoeg voor interactief vermogen. Als je iets leert is daarmee effectief alles lerend vermogen en dat is niet de bedoeling. |
+| Je stelt een plan op om iets te leren, en acteert daar naar | Wel                 | Als je doelbewust zelf gaat leren valt het hier onder. Maar dat vereist ook dat je duidelijk voor jezelf stelt:<br/>- wat<br/>- waarom<br/>- hoe<br/>- reflectie            |
+| Je past je eigen gedrag aan                                 | Waarschijnlijk wel  | Als je goed onderbouwd kan benoemen wat je hebt gedaan, denk aan de STARR-methodiek                                                                                         |
+
+---
 
 ---
 
@@ -95,3 +120,30 @@
 | Hier kun je nog verbeteren | Indicatoren ‘op niveau’                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | Dit heb je goed gedaan |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
 |                            | - **Modulariteit is aantoonbaar:** modules/packages hebben duidelijke verantwoordelijkheden en grenzen; afhankelijkheden zijn bewust en beperkt.<br>- **Cohesie en coupling zijn beargumenteerd:** voorbeelden waar je functies/klassen hebt gesplitst/samengevoegd om cohesie te verhogen of coupling te verlagen (met rationale).<br>- **Dependency Injection is consequent toegepast:** afhankelijkheden via interfaces/constructors, test doubles mogelijk; minimale hardcoded dependencies.<br>- **ISO25010-eisen zijn vertaald naar meetbaar gedrag:** per relevante eigenschap (performance efficiency, flexibility, maintainability) staat *wat betekent dit in deze context* en *hoe tonen we het aan*.<br>- **Performance efficiency is onderbouwd:** metingen (bijv. response times, load test, profiler) + gerichte optimalisaties met voor/na-resultaat.<br>- **Flexibility is aangetoond:** uitbreidingen/varianten zijn mogelijk zonder grote rewrites (bijv. via configuratie, patterns, plugin/strategy); voorbeeld van change met beperkte impact.<br>- **Onderhoudbaarheid is aantoonbaar verbeterd:** clean code, consistente architectuur, teststrategie, en documentatie die overdraagbaarheid ondersteunt. |                        |
+
+# Over de niveaus
+
+Voor Semester 4 willen we doorgaans situatieniveau of hoger zien. Beknopt (bron Copilot):
+
+**1. Taakniveau (laagste niveau)**
+
+- Je voert **afgebakende taken** uit.
+- Probleem en oplossing zijn grotendeels **gegeven**.
+- Focus op **implementeren** (bijv. een functie schrijven volgens specificatie).
+- Beperkte zelfstandigheid.
+
+**2. Probleemniveau (middelste niveau)**
+
+- Je krijgt een **probleem**, maar niet de volledige oplossing.
+- Je moet **analyseren, keuzes maken en ontwerpen**.
+- Meerdere oplossingsrichtingen mogelijk.
+- Meer **zelfstandigheid en onderbouwing** nodig.
+
+**3. Situatieniveau (hoogste niveau)**
+
+- Je werkt binnen een **brede context of praktijksituatie** (organisatie, stakeholders, randvoorwaarden).
+- Probleem is vaak **onduidelijk of dynamisch**.
+- Je bepaalt zelf wat het probleem precies is én hoe je het oplost.
+- Focus op **afwegingen, impact en verantwoording** (technisch + organisatorisch).
+
+Voor meer info, zie de https://www.hbo-i.nl/wp-content/uploads/2024/02/24040_HBOi_Domeinbeschrijving_NL.pdf
