@@ -20,7 +20,7 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 🔶 Spikes
 
-##                    
+##                        
 
 | Sprint | Specialisatie         | Week                                                                    | Maandag                              | Dinsdag            | Woensdag                                                                                                                                                                | Vrijdag          |
 |--------|-----------------------|-------------------------------------------------------------------------|--------------------------------------|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
@@ -106,7 +106,7 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 | Les 3 | woensdag 18 maart | [CI/CD theorie](CI-CD-Theorie)<br/>[Opdracht handmatig lingo deployen](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Handmatig-Lingo-op-Azure-deployen) | CI/CD de deployment pipeline                                                                   | **CI/CD strategie**<br>**CI/CD implementatie**                                                                                                                                                                                                      |
 | Les 4 | vrijdag 20 maart  |                                                                                                                                                                       | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio) | [**Proeve van bekwaamheid**](S4-Portfolio#portfolio-item---proeve-van-bekwaamheid) (Portfolio)                                                                                                                                                      |
 
-###                    
+###                        
 
 ## Architecture
 
@@ -161,12 +161,12 @@ Periode: **maandag 9 februari t/m zondag 12 juli**
 
 ### Week 11 (maandag 4 mei t/m vrijdag 8 mei)
 
-| Les   | Datum          | Voorbereiden | In de les | Opmerking     |
-|-------|----------------|--------------|-----------|---------------|
-| Les 1 | maandag 4 mei  |              |           |               |
-| Les 2 | dinsdag 5 mei  |              |           | **Vrije dag** |
-| Les 3 | woensdag 6 mei |              |           |               |
-| Les 4 | vrijdag 8 mei  |              |           |               |
+| Les   | Datum          | Voorbereiden                                                                                                                                                                                                                                                                                                                                               | In de les        | Opmerking     |
+|-------|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|---------------|
+| Les 1 | maandag 4 mei  |                                                                                                                                                                                                                                                                                                                                                            |                  |               |
+| Les 2 | dinsdag 5 mei  |                                                                                                                                                                                                                                                                                                                                                            |                  | **Vrije dag** |
+| Les 3 | woensdag 6 mei | * Maak [Workshop QAW](https://github.com/HU-SD-S4-Studenten-F2526/kennisbank/wiki/Workshop-QAW), stel scenario's voor je project op, specifiek voor performance-gerelateerde eisen <br/> * Per persoon: Benoem één stuk code waarvan je gevoelsmatig denkt dat er performance optimalisatie moet worden uitgevoerd om dit beter / sneller te laten werken. | 🟣1. Performance |               |
+| Les 4 | vrijdag 8 mei  |                                                                                                                                                                                                                                                                                                                                                            |                  |               |
 
 ### Week 12 (maandag 11 mei t/m vrijdag 15 mei)
 
