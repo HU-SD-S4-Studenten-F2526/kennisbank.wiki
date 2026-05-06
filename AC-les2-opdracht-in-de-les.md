@@ -6,8 +6,6 @@ Je analyseert jullie eigen codebase op design-principes met GitHub Copilot,
 onderzoekt de bevindingen kritisch en bouwt een beargumenteerde shortlist
 die je kunt gebruiken in de eindpresentatie of overdracht.
 
-
-
 ## Stap 1 – GitHub Copilot installeren (10 min)
 
 1. Open IntelliJ → `Settings` → `Plugins` → zoek op `GitHub Copilot`
@@ -68,15 +66,11 @@ Voor elk issue minimaal:
 
 **Je hebt 15 minuten. Stop daarna, ook als de lijst nog groeit.**
 
-
-
 ## Stap 3 – Verdeel de issues (5 min)
 
 - Bekijk `solid-ice-analyse.md` samen
 - Ieder teamlid pakt **minimaal 1 issue**
 - Leg in het bestand vast wie welk issue heeft
-
-
 
 ## Stap 4 – Onderzoek jouw issue (20 min)
 
@@ -103,8 +97,6 @@ Stel: een nieuw team neemt dit project over.
 - Maakt dit code moeilijk te begrijpen, testen of uitbreiden?
 - Is het acceptabel om dit als technische schuld te laten staan? Waarom wel of niet?
 
-
-
 ## Stap 5 – Terug naar het team: prioriteren (15 min)
 
 Elk teamlid presenteert zijn bevinding in **max 2 minuten**:
@@ -126,8 +118,6 @@ Het team maakt samen een shortlist (onderaan in `solid-ice-analyse.md`):
 - ⚪ Geen issue – Copilot had het mis, motiveer waarom
 
 Commit en push dit bestand naar de projectrepo.
-
-
 
 ## Stap 6 – Carousel: overtuig een ander team (20 min)
 
@@ -152,7 +142,7 @@ van een ander team. Je zit dus met 2 mensen van je eigen project +
 
 ---
 
-**De criteria — als jij luistert, check je dit:**
+**De criteria**
 
 | #   | Criterium                   | Wat je checkt                                                        |
 | --- | --------------------------- | -------------------------------------------------------------------- |
@@ -183,8 +173,6 @@ Open je portfolio en maak een nieuw **bewijsstuk** aan.
 
 **Type:** vrije tekstveld **Naam:** `solid-ice-analyse` **Koppel aan:** Leeruitkomst 6 (Realiseren) en Leeruitkomst 8 (ISO)
 
-
-
 **In het vrije tekstveld zet je:**
 
 - Link naar `solid-ice-analyse.md`
@@ -197,5 +185,3 @@ Open je portfolio en maak een nieuw **bewijsstuk** aan.
 2. **De feedback die jouw team kreeg** op de vijf criteria (concreet en lokaliseerbaar, principe correct, impact aangetoond, maatschappelijk perspectief, prioritering onderbouwd) — en wat je daarmee gaat doen voor de eindpresentatie of overdracht.
 
 > Houd het compact. Iemand zonder toegang tot jullie code moet jouw redenering kunnen volgen via de link naar `solid-ice-analyse.md`.
-
-

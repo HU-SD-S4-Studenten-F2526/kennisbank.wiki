@@ -35,12 +35,12 @@ Vrijdag 8 mei krijg je meer informatie over de laatste portfolio items en de afs
 
 ### Week 12 (maandag 11 mei t/m vrijdag 15 mei) — Sprint 5, Advanced Coding
 
-| Les   | Datum           | Voorbereiden | In de les                              | Portfolio item |
-| ----- | --------------- | ------------ | -------------------------------------- | -------------- |
-| Les 1 | maandag 11 mei  |              | AC Les 3 – SOLID & ICE                 |                |
-| Les 2 | dinsdag 12 mei  |              | AC Les 4 – Architectuuur: 4+N en lagen |                |
-| Les 3 | woensdag 13 mei |              | AC Les 5 – Big O                       |                |
-| Les 4 | vrijdag 15 mei  |              | AC Les 6 – Map vs List, Quick sort     |                |
+| Les   | Datum           | Voorbereiden                           | In de les                                                                  | Portfolio item |
+| ----- | --------------- | -------------------------------------- | -------------------------------------------------------------------------- | -------------- |
+| Les 1 | maandag 11 mei  | [Voorbereiding](AC-les2-voorbereiding) | AC Les 3 – SOLID & ICE<br>[Opdracht in de les](AC-les2-opdracht-in-de-les) |                |
+| Les 2 | dinsdag 12 mei  |                                        | AC Les 4 – Architectuuur: 4+N en lagen                                     |                |
+| Les 3 | woensdag 13 mei |                                        | AC Les 5 – Big O                                                           |                |
+| Les 4 | vrijdag 15 mei  |                                        | AC Les 6 – Map vs List, Quick sort                                         |                |
 
 ### Week 13 (maandag 18 mei t/m vrijdag 22 mei) — Sprint 6, Advanced Coding
 

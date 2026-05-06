@@ -7,6 +7,7 @@
 | [3. Integratietesten Service en/of Controller](3-integratietesten-service-enof-controller) |                  |                  |                 |            |                  | X`             | X          |         |
 | [4. End to end testen](S4-Portfolio-de-Codebase#3-end-to-end-testen)                       |                  |                  |                 |            |                  | X              | X          |         |
 | [5. Design patterns in de codebase](#5-design-patterns-in-de-codebase)                     |                  |                  |                 |            | X                | X              |            |         |
+| [6. SOLID & ICE analyse van de codebase](#6-solid--ice-analyse-van-de-codebase)            | X                |                  | X               |            |                  | X              | X          |         |
 
 ## 
 
@@ -282,3 +283,45 @@ Architecture les 2 en 6
 [Kennisbank: Design Patterns](Design-Patterns)
 
 https://refactoring.guru/design-patterns
+
+## 6. SOLID & ICE analyse van de codebase
+
+### Vorm van de opdracht
+
+Een portfolio-item waarin je aantoont dat je **SOLID- en ICE-principes** in jullie eigen codebase herkent, kritisch beoordeelt en je conclusies beargumenteert — inclusief een onderbouwing vanuit het perspectief van onderhoudbaarheid.
+
+### Wie werken er mee
+
+Jijzelf en je projectteam (medestudenten). De analyse en de prioritering doen jullie als team. Het kritisch onderzoeken van een individueel issue en de portfolio-bewijsvoering doe jij zelf.
+
+### Wat doe je
+
+Je voert met je team een **Copilot-analyse** uit op de hele codebase en legt de gevonden issues vast in `solid-ice-analyse.md` in jullie projectrepo.
+
+Je onderzoekt zelf **minimaal één issue** en beargumenteert of het een echt probleem is, wat de impact is en wat het betekent voor onderhoudbaarheid.
+
+Het team maakt op basis van alle individuele analyses een **shortlist** met prioriteiten. In een carousel verdedig je deze shortlist tegenover een ander team en gebruik je de feedback om je argumentatie te verbeteren.
+
+### Wat is het resultaat
+
+Je levert bewijs in de vorm van:
+
+- de **`solid-ice-analyse.md`** in jullie projectrepo, met de volledige issuelijst en de geprioriteerde shortlist -> link naar het bestand
+
+- jouw **toegewezen issue(s)** met beargumenteerde conclusie: is het een echt probleem, wat is de impact, en wat betekent het voor onderhoudbaarheid -> link naar de sectie in het bestand
+
+- de **commit(s)** waarin jouw bijdrage aan het bestand zichtbaar is -> link naar de commit
+
+- de **feedback** uit de carousel (op de vijf criteria: concreet, principe correct, impact, maatschappelijk perspectief, onderbouwde prio) en wat je daarmee hebt gedaan -> kort beschreven in je portfolio
+
+- jouw **reflectie**: welk tegenargument uit de carousel heeft je denken veranderd of bevestigd?
+
+*(Kort en navolgbaar: iemand anders moet jouw redenering kunnen volgen zonder jouw project te kennen.)*
+
+### Portfolio activiteit:
+
+### Inspiratie
+
+De opdracht staat hier: [Advanced Coding les 2 – In de les](AC-les2-opdracht-in-de-les)
+
+https://refactoring.guru/refactoring/smells
