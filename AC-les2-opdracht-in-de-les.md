@@ -12,7 +12,6 @@ die je kunt gebruiken in de eindpresentatie of overdracht.
 2. Installeer de plugin → herstart IntelliJ
 3. Log in via `Tools → GitHub Copilot → Login`
 4. Klaar als je in de statusbalk "Copilot" ziet staan
-5. 
 
 ## Stap 2 – Analyseer jullie codebase (15 min)
 
