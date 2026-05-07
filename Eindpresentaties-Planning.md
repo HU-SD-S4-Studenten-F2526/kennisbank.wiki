@@ -73,22 +73,7 @@ Vul per oefenmoment in wat jullie dan af willen hebben. Dit is een grove plannin
 | **Generale repetitie week 8 juni**            |                                |                           |
 | **Eindpresentatie / overdracht week 15 juni** |                                |                           |
 
----
 
-## Stories aanmaken
-
-Noteer hier de GitHub-issues die jullie na de les aanmaken voor het werk dat nog ontbreekt. Schrijf ze zo concreet dat je er direct een story van kunt maken.
-
-| Wat | Stroming | Wie pakt dit op? |
-| --- | -------- | ---------------- |
-|     |          |                  |
-|     |          |                  |
-|     |          |                  |
-|     |          |                  |
-|     |          |                  |
-|     |          |                  |
-
----
 
 ## Koppeling aan leeruitkomsten
 
