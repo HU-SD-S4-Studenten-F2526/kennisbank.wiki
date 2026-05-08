@@ -11,7 +11,13 @@ We maken vanaf nu geen onderscheid meer tussen project- en theorielessen. Elke l
 
 [Het oude rooster vind je hier.](Compleet-Rooster)
 
-Vrijdag 8 mei krijg je meer informatie over de laatste portfolio items en de afsluiting van het semester.
+
+
+Hier vind je de uitgebreide informatie over de eindopdrachten:
+
+ [De afsluiting van semester 4 — Hogeschool Utrecht](https://hu-sd-s4-studenten-f2526.github.io/kennisbank/)
+
+
 
 ## Markeringen
 
@@ -35,39 +41,39 @@ Vrijdag 8 mei krijg je meer informatie over de laatste portfolio items en de afs
 
 ### Week 12 (maandag 11 mei t/m vrijdag 15 mei) — Sprint 5, Advanced Coding
 
-| Les   | Datum           | Voorbereiden                           | In de les                                                                  | Portfolio item |
-| ----- | --------------- | -------------------------------------- | -------------------------------------------------------------------------- | -------------- |
-| Les 1 | maandag 11 mei  | [Voorbereiding](AC-les2-voorbereiding) | AC Les 3 – SOLID & ICE<br>[Opdracht in de les](AC-les2-opdracht-in-de-les) |                |
-| Les 2 | dinsdag 12 mei  |                                        | AC Les 4 – Architectuuur: 4+N en lagen                                     |                |
-| Les 3 | woensdag 13 mei |                                        | AC Les 5 – Big O                                                           |                |
-| Les 4 | vrijdag 15 mei  |                                        | AC Les 6 – Map vs List, Quick sort                                         |                |
+| Les   | Datum           | Voorbereiden                                        | In de les                                                                                       | Portfolio item                                                                                                                         |
+| ----- | --------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Les 1 | maandag 11 mei  | [Voorbereiding](AC-les2-voorbereiding)              | AC Les 3 – SOLID & ICE<br>[Opdracht in de les](AC-les2-opdracht-in-de-les)                      | [Opdracht beschrijving](AC-les2-opdracht-in-de-les)<br>[Portfolio item](S4-Portfolio-de-Codebase#6-solid--ice-analyse-van-de-codebase) |
+| Les 2 | dinsdag 12 mei  | [Voorbereiding](AC-les3-DDD-en-Lagen-voorbereiding) | AC Les 4 – Architectuuur: 4+N en lagen<br/>[Opdracht in de les](AC-les3-DDD-en-Lagen-in-de-les) |                                                                                                                                        |
+| Les 3 | woensdag 13 mei |                                                     | AC Les 5 – Big O <br> Introductie Onderzoek                                                     |                                                                                                                                        |
+| Les 4 | vrijdag 15 mei  |                                                     | GEEN LES                                                                                        |                                                                                                                                        |
 
 ### Week 13 (maandag 18 mei t/m vrijdag 22 mei) — Sprint 6, Advanced Coding
 
-| Les   | Datum           | Voorbereiden | In de les                                | Portfolio item |
-| ----- | --------------- | ------------ | ---------------------------------------- | -------------- |
-| Les 1 | maandag 18 mei  |              | 🔄 Review Carousel                       |                |
-| Les 2 | dinsdag 19 mei  |              | AC Les 7 – Bubble sort                   |                |
-| Les 3 | woensdag 20 mei |              | AC Les 8 – Merge sort, introductie spike |                |
-| Les 4 | vrijdag 22 mei  |              | AC Les 9 – Tree structure                |                |
+| Les   | Datum           | Voorbereiden | In de les                                                 | Portfolio item |
+| ----- | --------------- | ------------ | --------------------------------------------------------- | -------------- |
+| Les 1 | maandag 18 mei  |              | 🔄 Review Carousel                                        |                |
+| Les 2 | dinsdag 19 mei  |              | AC Les 6 – Map vs List, Quick sort                        |                |
+| Les 3 | woensdag 20 mei |              | AC Les 7 – Merge sort & Bubble sort <br>introductie spike |                |
+| Les 4 | vrijdag 22 mei  |              | AC Les 8 – Tree structure                                 |                |
 
 ### Week 14 (maandag 25 mei t/m vrijdag 29 mei) — Sprint 6, Advanced Coding
 
 | Les   | Datum           | Voorbereiden | In de les                                                                                   | Portfolio item |
 | ----- | --------------- | ------------ | ------------------------------------------------------------------------------------------- | -------------- |
 | Les 1 | maandag 25 mei  |              | 🆓 Vrije dag                                                                                |                |
-| Les 2 | dinsdag 26 mei  |              | AC Les 10 – Verantwoording schrijven                                                        | Verantwoording |
+| Les 2 | dinsdag 26 mei  |              | AC Les 9 – Verantwoording schrijven                                                         | Verantwoording |
 | Les 3 | woensdag 27 mei |              | Onbegeleide projectles                                                                      |                |
 | Les 4 | vrijdag 29 mei  |              | 🎯 Proeve van Bekwaamheid<br>**Let op: beide klassen van 9.00 tot 12.00 lokaal HL15-3.058** |                |
 
 ### Week 15 (maandag 1 juni t/m vrijdag 5 juni) — Sprint 7, Spike
 
-| Les   | Datum           | Voorbereiden                     | In de les                                      | Portfolio item |
-| ----- | --------------- | -------------------------------- | ---------------------------------------------- | -------------- |
-| Les 1 | maandag 1 juni  |                                  | 🔄 Review Carousel                             |                |
-| Les 2 | dinsdag 2 juni  | Onderwerp spike voorbereiden     | Spike 1 – Onderwerp goedkeuren · 🎯 Peilmoment |                |
-| Les 3 | woensdag 3 juni |                                  | Spike 2 – Onderwerp goedkeuren · 🎯 Peilmoment |                |
-| Les 4 | vrijdag 5 juni  | Bronnen verzamelen en beoordelen | Spike 3 – Bronnen: waarom is deze bron goed?   |                |
+| Les   | Datum           | Voorbereiden                     | In de les          | Portfolio item |
+| ----- | --------------- | -------------------------------- | ------------------ | -------------- |
+| Les 1 | maandag 1 juni  |                                  | 🔄 Review Carousel |                |
+| Les 2 | dinsdag 2 juni  | Onderwerp spike voorbereiden     | 🎯 Peilmoment      |                |
+| Les 3 | woensdag 3 juni |                                  | 🎯 Peilmoment      |                |
+| Les 4 | vrijdag 5 juni  | Bronnen verzamelen en beoordelen |                    |                |
 
 ### Week 16 (maandag 8 juni t/m vrijdag 12 juni) — Sprint 7, Spike
 
