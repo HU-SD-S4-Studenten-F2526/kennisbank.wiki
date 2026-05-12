@@ -11,6 +11,8 @@ We maken vanaf nu geen onderscheid meer tussen project- en theorielessen. Elke l
 
 [Het oude rooster vind je hier.](Compleet-Rooster)
 
+
+
 Hier vind je de uitgebreide informatie over de eindopdrachten:
 
 [De afsluiting van semester 4 — Hogeschool Utrecht](https://hu-sd-s4-studenten-f2526.github.io/kennisbank/)
@@ -37,12 +39,12 @@ Hier vind je de uitgebreide informatie over de eindopdrachten:
 
 ### Week 12 (maandag 11 mei t/m vrijdag 15 mei) — Sprint 5, Advanced Coding
 
-| Les   | Datum           | Voorbereiden                                        | In de les                                                                                                               | Portfolio item                                                                                                                         |
-| ----- | --------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Les 1 | maandag 11 mei  | [Voorbereiding](AC-les2-voorbereiding)              | AC Les 3 – SOLID & ICE<br>[Opdracht in de les](AC-les2-opdracht-in-de-les)<br>[Uitleg presentaties](AC-teampresentatie) | [Opdracht beschrijving](AC-les2-opdracht-in-de-les)<br>[Portfolio item](S4-Portfolio-de-Codebase#6-solid--ice-analyse-van-de-codebase) |
-| Les 2 | dinsdag 12 mei  | [Voorbereiding](AC-les3-DDD-en-Lagen-voorbereiding) | AC Les 4 – Architectuuur: 4+N en lagen<br/>[Opdracht in de les](AC-les3-DDD-en-Lagen-in-de-les)                         | [Lagen in je architectuur document](S4-Portfolio-Architectuur-Document#lagen-binnen-het-architectuurdocument)                          |
-| Les 3 | woensdag 13 mei |                                                     | AC Les 5 – Big O <br><br>Introductie Onderzoek                                                                          | [Uitleg presentaties](AC-teampresentatie)                                                                                              |
-| Les 4 | vrijdag 15 mei  |                                                     | GEEN LES<br>Tijd om je presentatie voor te bereiden.                                                                    |                                                                                                                                        |
+| Les   | Datum           | Voorbereiden                                        | In de les                                                                                       | Portfolio item                                                                                                                         |
+| ----- | --------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Les 1 | maandag 11 mei  | [Voorbereiding](AC-les2-voorbereiding)              | AC Les 3 – SOLID & ICE<br>[Opdracht in de les](AC-les2-opdracht-in-de-les)                      | [Opdracht beschrijving](AC-les2-opdracht-in-de-les)<br>[Portfolio item](S4-Portfolio-de-Codebase#6-solid--ice-analyse-van-de-codebase) |
+| Les 2 | dinsdag 12 mei  | [Voorbereiding](AC-les3-DDD-en-Lagen-voorbereiding) | AC Les 4 – Architectuuur: 4+N en lagen<br/>[Opdracht in de les](AC-les3-DDD-en-Lagen-in-de-les) | [Lagen in het architectuur document](S4-Portfolio-Architectuur-Document#lagen-binnen-het-architectuurdocument) |
+| Les 3 | woensdag 13 mei |                                                     | AC Les 5 – Big O <br> Introductie Onderzoek                                                     |                                                                                                                                        |
+| Les 4 | vrijdag 15 mei  |                                                     | GEEN LES                                                                                        |                                                                                                                                        |
 
 ### Week 13 (maandag 18 mei t/m vrijdag 22 mei) — Sprint 6, Advanced Coding
 

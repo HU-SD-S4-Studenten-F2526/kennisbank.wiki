@@ -69,8 +69,6 @@ Zo niet, deel het dan met je docenten ;)
   
   - Voor de andere peilmomenten: **Met niveaus**, en **wel zelfevaluatie**. Doe de schaal 'Boven, op, nog niet op...'
 
-
-
 **Stap 1**
 
 Ga in je portfolio naar "Doelen & Voortgang".
@@ -86,8 +84,6 @@ Klik op "Nieuw evaluatieverzoek":
 - Geef de evaluatie de naam: `Peilmoment-<nr>`
 
 - Selecteer al je docenten als reviewers
-
-
 
 **Peilmoment 2+**
 
@@ -121,8 +117,6 @@ Let er op dat je niet de indicatoren puntsgewijs als checklist gaat behandelen e
 Gebruik dit stuk ook vooral om kort 'highlights' aan te stippen. Als er een bewijsstuk is waar je specifiek trots op bent binnen deze leeruitkomst, is het aan te raden hier naar te linken bijvoorbeeld (maak het ons makkelijk je zelfevaluatie te volgen)
 
 De docenten gaan eenzelfde soort evaluatie invullen. Tijdens het peilmoment staat de evaluatie (geen oordeel) al vast, je hoeft hier dus niet je portfolio te verdedigen. We gaan met name de verschillen in evaluatie bespreken.
-
-
 
 **Peilmoment 1**
 
