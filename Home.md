@@ -67,7 +67,7 @@ Hier vind je de uitgebreide informatie over de eindopdrachten:
 | Les   | Datum           | Voorbereiden                     | In de les          | Portfolio item |
 | ----- | --------------- | -------------------------------- | ------------------ | -------------- |
 | Les 1 | maandag 1 juni  |                                  | 🔄 Review Carousel |                |
-| Les 2 | dinsdag 2 juni  | Onderwerp spike voorbereiden     | 🎯 Peilmoment      |                |
+| Les 2 | dinsdag 2 juni  |                                  | 🎯 Peilmoment      |                |
 | Les 3 | woensdag 3 juni |                                  | 🎯 Peilmoment      |                |
 | Les 4 | vrijdag 5 juni  | Bronnen verzamelen en beoordelen |                    |                |
 
