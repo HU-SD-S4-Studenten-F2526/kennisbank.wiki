@@ -85,5 +85,3 @@ Gebruik daarbij deze controlevragen:
 - Is duidelijk welk risico dat oplevert?
 - Is duidelijk welke maatregel jullie nemen tegen verdere architectural erosion?
 - Is duidelijk hoe dit later terugkomt in de eindpresentatie en overdracht?
-
-

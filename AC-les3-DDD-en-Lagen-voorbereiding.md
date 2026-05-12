@@ -10,15 +10,9 @@ De lagen-architectuur en het rijke domein model komen uit *Domain Driven Desing*
 
 **Ter voorbereiding kun je de tekst over DDD hieronder lezen**.
 
-
-
 ## Wat gaan we daarmee doen in de les?
 
 We komen in de slides van de les terug op DDD. Ook komt deze voorkennis van pas bij het maken van het hoofdstuk over lagen in je architectuur-document.
-
-
-
-
 
 ## Domain-Driven-Design
 
@@ -51,7 +45,3 @@ Het essentiële principe van de lagenarchitectuur is volgens Evans dat een compl
 Volgens Evans maakt deze architectuur onderhoud “less expensive” omdat gescheiden lagen minder sterk met elkaar verweven zijn. Een wijziging in de gebruikersinterface hoeft dan niet door te werken in de domeinlogica. Een wijziging in de database hoeft niet te betekenen dat de businessregels herschreven moeten worden. Elke laag kan zich in een ander tempo ontwikkelen en kan door andere mensen of teams worden aangepast, zonder dat telkens het hele systeem opnieuw begrepen moet worden. Dat is vooral belangrijk bij complexe applicaties: de kosten van onderhoud zitten niet alleen in het typen van nieuwe code, maar vooral in het begrijpen waar een wijziging thuishoort en welke gevolgen die wijziging heeft.
 
 Evans benadrukt daarbij dat isolatie niet betekent dat lagen niets met elkaar te maken hebben. Ze moeten juist samenwerken, maar op een gecontroleerde manier. De application layer mag bijvoorbeeld domeinobjecten aansturen, maar moet geen domeinregels overnemen. De infrastructure layer mag technische services leveren, maar moet het domeinmodel niet vervormen. Wanneer die scheiding lukt, kan het domeinmodel rijker en preciezer worden. Ontwikkelaars kunnen dan blijven werken aan een model dat de business werkelijk uitdrukt, in plaats van aan een systeem waarin businesslogica verstopt zit tussen knoppen, queries, controllers en frameworkcode.
-
-
-
-
