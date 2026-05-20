@@ -49,18 +49,18 @@ Hier vind je de uitgebreide informatie over de eindopdrachten:
 | Les   | Datum           | Voorbereiden                                                  | In de les                                                                       | Portfolio item                                                             |
 | ----- | --------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | Les 1 | maandag 18 mei  |                                                               | 🔄 Review Carousel                                                              | [Eindpresentaties](https://hu-sd-s4-studenten-f2526.github.io/kennisbank/) |
-| Les 2 | dinsdag 19 mei  |                                                               | AC Les 6 – Map vs List, Portfolio peerreview                                            |                                                                            |
+| Les 2 | dinsdag 19 mei  |                                                               | AC Les 6 – Map vs List, Portfolio peerreview                                    |                                                                            |
 | Les 3 | woensdag 20 mei | [Hoofdvraag formuleren](AC-les7-hoofdvraag-formuleren-spikes) | AC Les 7 – Merge sort & Bubble sort <br>Onderzoek: afgebakend praktijkvraagstuk |                                                                            |
-| Les 4 | vrijdag 22 mei  |                                                               | AC Les 8 – Quick sort, Tree structure<br>Onderzoek: betrouwbare bronnen                     |                                                                            |
+| Les 4 | vrijdag 22 mei  |                                                               | AC Les 8 – Quick sort, Tree structure<br>Onderzoek: betrouwbare bronnen         |                                                                            |
 
 ### Week 14 (maandag 25 mei t/m vrijdag 29 mei) — Sprint 6, Advanced Coding
 
-| Les   | Datum           | Voorbereiden | In de les                                                                                   | Portfolio item |
-| ----- | --------------- | ------------ | ------------------------------------------------------------------------------------------- | -------------- |
-| Les 1 | maandag 25 mei  |              | 🆓 Vrije dag                                                                                |                |
-| Les 2 | dinsdag 26 mei  |              | AC Les 9 – Verantwoording schrijven                                                         | Verantwoording |
-| Les 3 | woensdag 27 mei |              | Onbegeleide projectles                                                                      |                |
-| Les 4 | vrijdag 29 mei  |              | 🎯 Proeve van Bekwaamheid<br>**Let op: beide klassen van 9.00 tot 12.00 lokaal HL15-3.058** |                |
+| Les   | Datum           | Voorbereiden                                                                   | In de les                                                                                   | Portfolio item |
+| ----- | --------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- | -------------- |
+| Les 1 | maandag 25 mei  |                                                                                | 🆓 Vrije dag                                                                                |                |
+| Les 2 | dinsdag 26 mei  | [Theoretisch kader en bronnenlijst](Spikes-huiswerk-bronnen-theoretisch-kader) | AC Les 9 – Verantwoording schrijven<br>Onderzoek: methoden                                  | Verantwoording |
+| Les 3 | woensdag 27 mei |                                                                                | Onbegeleide projectles                                                                      |                |
+| Les 4 | vrijdag 29 mei  |                                                                                | 🎯 Proeve van Bekwaamheid<br>**Let op: beide klassen van 9.00 tot 12.00 lokaal HL15-3.058** |                |
 
 ### Week 15 (maandag 1 juni t/m vrijdag 5 juni) — Sprint 7, Spike
 
