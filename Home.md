@@ -49,9 +49,9 @@ Hier vind je de uitgebreide informatie over de eindopdrachten:
 | Les   | Datum           | Voorbereiden                                                  | In de les                                                                       | Portfolio item                                                             |
 | ----- | --------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | Les 1 | maandag 18 mei  |                                                               | 🔄 Review Carousel                                                              | [Eindpresentaties](https://hu-sd-s4-studenten-f2526.github.io/kennisbank/) |
-| Les 2 | dinsdag 19 mei  |                                                               | AC Les 6 – Map vs List, Quick sort                                              |                                                                            |
+| Les 2 | dinsdag 19 mei  |                                                               | AC Les 6 – Map vs List, Portfolio peerreview                                            |                                                                            |
 | Les 3 | woensdag 20 mei | [Hoofdvraag formuleren](AC-les7-hoofdvraag-formuleren-spikes) | AC Les 7 – Merge sort & Bubble sort <br>Onderzoek: afgebakend praktijkvraagstuk |                                                                            |
-| Les 4 | vrijdag 22 mei  |                                                               | AC Les 8 – Tree structure<br>Onderzoek: betrouwbare bronnen                     |                                                                            |
+| Les 4 | vrijdag 22 mei  |                                                               | AC Les 8 – Quick sort, Tree structure<br>Onderzoek: betrouwbare bronnen                     |                                                                            |
 
 ### Week 14 (maandag 25 mei t/m vrijdag 29 mei) — Sprint 6, Advanced Coding
 
