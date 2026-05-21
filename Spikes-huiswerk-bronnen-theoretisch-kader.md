@@ -15,8 +15,6 @@ Minimaal vijf begrippen die je gaan helpen je hoofdvraag te beantwoorden. Per be
 - Minimaal één bron die deze definitie of dit begrip onderbouwt
 - Een korte toelichting (twee à drie zinnen) waarin je uitlegt waarom dit begrip relevant is voor jouw hoofdvraag
 
-
-
 | Criterium             | Beschrijving                                                                                            |
 | --------------------- | ------------------------------------------------------------------------------------------------------- |
 | Relevant              | Bewuste afweging van welke bronnen wel en niet bruikbaar zijn voor jouw hoofdvraag en proof of concept. |
@@ -45,8 +43,6 @@ In een onderzoek verwijs je altijd naar bronnen wanneer je een bewering doet die
 - Wanneer je een citaat gebruikt (letterlijke tekst tussen aanhalingstekens)
 
 Je verwijst **niet** bij algemene kennis ("een for-loop herhaalt code") en niet bij je eigen analyses of conclusies.
-
-
 
 | Criterium      | Beschrijving                                       |
 | -------------- | -------------------------------------------------- |
