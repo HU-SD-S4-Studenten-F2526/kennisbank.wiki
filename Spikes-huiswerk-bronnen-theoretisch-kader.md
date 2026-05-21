@@ -2,13 +2,9 @@ Tijdens de lessen over onderzoek bouwen we stap voor stap een klein onderzoeksdo
 
 Voor de volgende les, schrijf je een beknopt theoretisch kader en stel je een bronnenlijst op.
 
-
-
 ## Wat lever je in?
 
 *Je mag zelf kiezen of je in Portflow een vrije tekstveld gebruikt of een Word document oplevert. Vul steeds hetzelfde portfolio item aan.*
-
-
 
 ### 1. Een beknopt theoretisch kader
 
@@ -20,6 +16,14 @@ Minimaal vijf begrippen die je gaan helpen je hoofdvraag te beantwoorden. Per be
 - Een korte toelichting (twee à drie zinnen) waarin je uitlegt waarom dit begrip relevant is voor jouw hoofdvraag
 
 
+
+| Criterium             | Beschrijving                                                                                            |
+| --------------------- | ------------------------------------------------------------------------------------------------------- |
+| Relevant              | Bewuste afweging van welke bronnen wel en niet bruikbaar zijn voor jouw hoofdvraag en proof of concept. |
+| Precies               | Duidelijk over centrale begrippen, modellen en methoden en hun definities en hun onderlinge relatie.    |
+| Inhoudelijk verankerd | Het beantwoorden van de hoofdvraag<br> draagt bij aan het oplossen van het praktijkvraagstuk.           |
+
+![](C:\Users\annet.boog\AppData\Roaming\marktext\images\2026-05-21-15-07-02-image.png)
 
 ### 2. Een bronnenlijst
 
@@ -41,3 +45,13 @@ In een onderzoek verwijs je altijd naar bronnen wanneer je een bewering doet die
 - Wanneer je een citaat gebruikt (letterlijke tekst tussen aanhalingstekens)
 
 Je verwijst **niet** bij algemene kennis ("een for-loop herhaalt code") en niet bij je eigen analyses of conclusies.
+
+
+
+| Criterium      | Beschrijving                                       |
+| -------------- | -------------------------------------------------- |
+| Betrouwbaar    | wie is de auteur, wat is hun positie?              |
+| Volledig       | krijg je het hele verhaal of een fragment?         |
+| Controleerbaar | verwijst de bron zelf naar bronnen?                |
+| Juist          | kloppen de beweringen, ook bij andere bronnen?     |
+| Actueel        | is dit nog geldig in jouw vakgebied? (2018 ≠ 2024) |
