@@ -55,19 +55,19 @@ Hier vind je de uitgebreide informatie over de eindopdrachten:
 
 ### Week 14 (maandag 25 mei t/m vrijdag 29 mei) — Sprint 6, Advanced Coding
 
-| Les   | Datum           | Voorbereiden                                                                   | In de les                                                                                   | Portfolio item |
-| ----- | --------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- | -------------- |
-| Les 1 | maandag 25 mei  |                                                                                | 🆓 Vrije dag                                                                                |                |
-| Les 2 | dinsdag 26 mei  | [Theoretisch kader en bronnenlijst](Spikes-huiswerk-bronnen-theoretisch-kader) | AC Les 9 – Verantwoording schrijven<br>Onderzoek: methoden                                  | Verantwoording |
-| Les 3 | woensdag 27 mei |                                                                                | Onbegeleide projectles                                                                      |                |
-| Les 4 | vrijdag 29 mei  |                                                                                | 🎯 Proeve van Bekwaamheid<br>**Let op: beide klassen van 9.00 tot 12.00 lokaal HL15-3.058** |                |
+| Les   | Datum           | Voorbereiden                                                                   | In de les                                                             | Portfolio item |
+| ----- | --------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------------- | -------------- |
+| Les 1 | maandag 25 mei  |                                                                                | 🆓 Vrije dag                                                          |                |
+| Les 2 | dinsdag 26 mei  | [Theoretisch kader en bronnenlijst](Spikes-huiswerk-bronnen-theoretisch-kader) | AC Les 9 – Verantwoording schrijven<br>Onderzoek: methoden            | Verantwoording |
+| Les 3 | woensdag 27 mei |                                                                                | Onbegeleide projectles                                                |                |
+| Les 4 | vrijdag 29 mei  |                                                                                | 🎯 <br>**Let op: beide klassen van 9.00 tot 12.00 lokaal HL15-3.058** |                |
 
 ### Week 15 (maandag 1 juni t/m vrijdag 5 juni) — Sprint 7, Spike
 
 | Les   | Datum           | Voorbereiden | In de les          | Portfolio item |
 | ----- | --------------- | ------------ | ------------------ | -------------- |
 | Les 1 | maandag 1 juni  |              | 🔄 Review Carousel |                |
-| Les 2 | dinsdag 2 juni  |              | 🎯 Peilmoment      |                |
+| Les 2 | dinsdag 2 juni  |              | Onderzoek: Analyse |                |
 | Les 3 | woensdag 3 juni |              | 🎯 Peilmoment      |                |
 | Les 4 | vrijdag 5 juni  |              |                    |                |
 
@@ -84,12 +84,12 @@ Hier vind je de uitgebreide informatie over de eindopdrachten:
 
 **Let op:** De indeling van deze week staat nog niet vast. 
 
-| Les   | Datum            | Voorbereiden                  | In de les               | Portfolio item |
-| ----- | ---------------- | ----------------------------- | ----------------------- | -------------- |
-| Les 1 | maandag 15 juni  | Eindpresentatie klaar         | ⭐ Eindpresentaties      |                |
-| Les 2 | dinsdag 16 juni  | Poster klaar                  | ⭐ Posterpresentaties    |                |
-| Les 3 | woensdag 17 juni |                               | ⭐ Posterpresentaties    |                |
-| Les 4 | vrijdag 19 juni  | Overdrachtsdocumentatie klaar | ⭐ Technische overdracht |                |
+| Les   | Datum            | Voorbereiden | In de les               | Portfolio item |
+| ----- | ---------------- | ------------ | ----------------------- | -------------- |
+| Les 1 | maandag 15 juni  |              | ⭐ Eindpresentaties      |                |
+| Les 2 | dinsdag 16 juni  |              | ⭐ Technische overdracht |                |
+| Les 3 | woensdag 17 juni |              | ⭐ Posterpresentaties    |                |
+| Les 4 | vrijdag 19 juni  |              |                         |                |
 
 ### Afrondingsweek (maandag 22 juni t/m vrijdag 26 juni)
 
