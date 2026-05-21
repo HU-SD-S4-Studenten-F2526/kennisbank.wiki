@@ -59,7 +59,7 @@ Hier vind je de uitgebreide informatie over de eindopdrachten:
 | Les   | Datum           | Voorbereiden                                                                   | In de les                                                                                           | Portfolio item |
 |-------|-----------------|--------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|----------------|
 | Les 1 | maandag 25 mei  |                                                                                | 🆓 Vrije dag                                                                                        |                |
-| Les 2 | dinsdag 26 mei  | [Theoretisch kader en bronnenlijst](Spikes-huiswerk-bronnen-theoretisch-kader) | AC Les 9 – Verantwoording schrijven<br>Onderzoek: methoden                                          | Verantwoording |
+| Les 2 | dinsdag 26 mei  | [Theoretisch kader en bronnenlijst](Spikes-huiswerk-bronnen-theoretisch-kader) | AC Les 9 – Verantwoording schrijven<br>Onderzoek: methoden [Peilmoment-voorbereiden](Peilmoment-voorbereiden)                                         | Verantwoording |
 | Les 3 | woensdag 27 mei |                                                                                | Onbegeleide projectles                                                                              |                |
 | Les 4 | vrijdag 29 mei  |                                                                                | Mogelijkheid tot vragen feedback <br>**Let op: beide klassen van 9.00 tot 12.00 lokaal HL15-3.058** |                |
 
