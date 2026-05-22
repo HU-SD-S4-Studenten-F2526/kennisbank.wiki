@@ -65,12 +65,12 @@ Hier vind je de uitgebreide informatie over de eindopdrachten:
 
 ### Week 15 (maandag 1 juni t/m vrijdag 5 juni) — Sprint 7, Spike
 
-| Les   | Datum           | Voorbereiden | In de les                        | Portfolio item |
-| ----- | --------------- | ------------ | -------------------------------- | -------------- |
-| Les 1 | maandag 1 juni  |              | 🔄 Review Carousel               |                |
-| Les 2 | dinsdag 2 juni  |              | Onderzoek: Analyse               |                |
-| Les 3 | woensdag 3 juni |              | 🎯 Peilmoment                    |                |
-| Les 4 | vrijdag 5 juni  |              | Mogelijkheid tot vragen feedback |                |
+| Les   | Datum           | Voorbereiden                                                     | In de les                        | Portfolio item |
+| ----- | --------------- | ---------------------------------------------------------------- | -------------------------------- | -------------- |
+| Les 1 | maandag 1 juni  |                                                                  | 🔄 Review Carousel               |                |
+| Les 2 | dinsdag 2 juni  | [Deelvragen en methoden afhebben](Spikes-deelvragen-en-methoden) | Onderzoek: Analyse               |                |
+| Les 3 | woensdag 3 juni |                                                                  | 🎯 Peilmoment                    |                |
+| Les 4 | vrijdag 5 juni  |                                                                  | Mogelijkheid tot vragen feedback |                |
 
 ### Week 16 (maandag 8 juni t/m vrijdag 12 juni) — Sprint 7, Spike
 
