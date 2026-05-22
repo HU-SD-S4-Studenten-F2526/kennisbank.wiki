@@ -1,4 +1,4 @@
-Tijdens de lessen over onderzoek bouwen we stap voor stap een klein onderzoeksdocument op dat de basis vomrt voor je posterpresentatie in de eindweek van het semester. Je bouwt dit op *een portfolio item* in Portflow.
+Tijdens de lessen over onderzoek bouwen we stap voor stap een klein onderzoeksdocument op dat de basis vomrt voor je posterpresentatie in de eindweek van het semester. Je bouwt dit op als *een portfolio item* in Portflow.
 
 Voor de volgende les, schrijf je een beknopt theoretisch kader en stel je een bronnenlijst op.
 
