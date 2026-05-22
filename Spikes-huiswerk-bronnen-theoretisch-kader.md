@@ -15,11 +15,11 @@ Minimaal vijf begrippen die je gaan helpen je hoofdvraag te beantwoorden. Per be
 - Minimaal één bron die deze definitie of dit begrip onderbouwt
 - Een korte toelichting (twee à drie zinnen) waarin je uitlegt waarom dit begrip relevant is voor jouw hoofdvraag
 
-| Criterium             | Beschrijving                                                                                            |
-| --------------------- | ------------------------------------------------------------------------------------------------------- |
-| Relevant              | Bewuste afweging van welke bronnen wel en niet bruikbaar zijn voor jouw hoofdvraag en proof of concept. |
-| Precies               | Duidelijk over centrale begrippen, modellen en methoden en hun definities en hun onderlinge relatie.    |
-| Inhoudelijk verankerd | Het beantwoorden van de hoofdvraag<br> draagt bij aan het oplossen van het praktijkvraagstuk.           |
+| Criterium             | Beschrijving                                                                                                                    |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Relevant              | Bewuste afweging van welke concepten, modellen en methodes wel en niet bruikbaar zijn voor jouw hoofdvraag en proof of concept. |
+| Precies               | Duidelijk over centrale begrippen, modellen en methoden en hun definities en hun onderlinge relatie.                            |
+| Inhoudelijk verankerd | Het beantwoorden van de hoofdvraag<br> draagt bij aan het oplossen van het praktijkvraagstuk.                                   |
 
 ![](C:\Users\annet.boog\AppData\Roaming\marktext\images\2026-05-21-15-07-02-image.png)
 
