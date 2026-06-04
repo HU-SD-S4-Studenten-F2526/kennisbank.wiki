@@ -74,75 +74,47 @@ normen in relatie tot andermans handelen, waarden en normen en past dit gedrag z
 
 ## Leeruitkomst 5 – Ontwerpen
 
-**De student stelt een model op van de lagen en componenten, het gedrag en de omgeving van een softwaresysteem en zijn
-deelsystemen. De student analyseert de gestelde en te verwachten behoeftes van de stakeholders. Rekening houdend met
-reeds bestaande softwarecomponenten. De student beschrijft hoe het systeem verandert onder invloed van geplande
-aanpassingen. De student realiseert code die passend is voor de architectuur, waar mogelijk en zinnig met gebruik van de
-juiste design patterns.**
+**De student ontwerpt onderbouwd een navolgbare software-architectuur en objectontwerp, op basis van
+stakeholderbehoeften en relevante kwaliteitsattributen. De student maakt beargumenteerde ontwerpkeuzes (inclusief
+hergebruik en design patterns), analyseert wijzigingsimpact en bewaakt consistentie tussen architectuur en verdere
+uitwerking.**
 
-| Hier kun je nog verbeteren | Indicatoren 'op niveau'                                                                                                                                                                                                                                                                                     | Dit heb je goed gedaan |
-|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-|                            | **5.1 Architectuurmodellen zijn compleet en navolgbaar**                                                                                                                                                                                                                                                    |                        |
-|                            | **5.2 De student werkt volgens het 4+N viewmodel:** Logical view (componenten & domeinstructuur), Development view (package/lagenstructuur), Process view (sequence diagrammen), Physical view (deployment / infrastructuur), +1 Scenario's (concrete use cases die de architectuur onderbouwen)            |                        |
-|                            | **5.3 Gedrag en omgeving zijn uitgewerkt:** belangrijkste flows (sequence/activiteit) + externe systemen, databronnen, gebruikersrollen, integraties                                                                                                                                                        |                        |
-|                            | **5.4 Stakeholderbehoeften zijn expliciet gemaakt:** per stakeholder wat ze nodig hebben, en welke kwaliteitseisen/constraints daaruit volgen                                                                                                                                                               |                        |
-|                            | **5.5 Re-use is onderbouwd:** bestaande componenten/libs/services zijn geïnventariseerd; keuze "hergebruiken vs nieuw bouwen" is gemotiveerd (kosten/risico/compatibiliteit/kwaliteit)                                                                                                                      |                        |
-|                            | **5.6 Impact van wijzigingen is beschreven:** bij geplande aanpassingen staat wat er verandert in componenten, data, interfaces en risico's                                                                                                                                                                 |                        |
-|                            | **5.8 Architectural erosion wordt herkend en geadresseerd:** risico's op vervuiling van lagen of ongewenste afhankelijkheden worden benoemd; er zijn maatregelen genomen (bijv. code reviews, architectuurregels, dependency checks); de relatie tussen architectuurdocument en code is aantoonbaar bewaakt |                        |
-|                            | **5.9 Design patterns zijn bewust gekozen:** per pattern (bijv. Strategy/Factory/Adapter/Observer) staat *waarom*, *welk probleem*, en het is terug te vinden in code + uitleg in documentatie/PR                                                                                                           |                        |
-|                            | **6.3 OO-ontwerp is zichtbaar:** Er is een domeinmodel/klassendiagram en een heldere objectstructuur in code; verantwoordelijkheden zijn logisch verdeeld                                                                                                                                                   |                        |
-|                            | **6.4 SOLID wordt aangetoond met voorbeelden:** per principe minimaal één concreet stuk code/PR waar je laat zien hoe je het toepast (of een refactor die het verbetert)                                                                                                                                    |                        |
-|                            | **6.5 GoF patterns worden aantoonbaar toegepast:** pattern in code + korte motivatie (waarom dit pattern hier, wat was het alternatief)                                                                                                                                                                     |                        |
-|                            | **6.6 ICE (Interface / Composition / Encapsulation) is aantoonbaar toegepast** in ontwerp én code                                                                                                                                                                                                           |                        |
+| Hier kun je nog verbeteren | Indicatoren 'op niveau'                                                                                                                                                                                                                                                                                                            | Dit heb je goed gedaan |
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
+|                            | **5.1 Architectuur en structuur zijn navolgbaar gemodelleerd:** het systeem is vastgelegd in samenhangende views (minimaal logisch, development, proces, deployment en scenario's), passend bij context en schaal.                                                                                                                 |                        |
+|                            | **5.2 Stakeholderbehoeften en kwaliteitseisen zijn vertaald naar ontwerpkeuzes:** behoeften, constraints en relevante ISO 25010-kwaliteitsattributen zijn expliciet en herleidbaar naar architectuur- en componentkeuzes.                                                                                                          |                        |
+|                            | **5.3 Ontwerpkeuzes zijn beargumenteerd op alternatieven en hergebruik:** keuzes voor nieuwbouw vs. re-use, patterns en technische richting zijn onderbouwd met afwegingen (o.a. risico, onderhoudbaarheid, compatibiliteit, kosten/baten).                                                                                        |                        |
+|                            | **5.4 OO- en modulaire ontwerpprincipes zijn aantoonbaar toegepast:** verantwoordelijkheden, interfaces, compositie, encapsulation, SOLID en afhankelijkheden zijn logisch verdeeld en ondersteunen uitbreidbaarheid; er is een domeinmodel/klassendiagram met heldere objectstructuur.                                            |                        |
+|                            | **5.5 Impact en ontwerpconsistentie worden bewaakt:** wijzigingen worden vooraf geanalyseerd op impact (componenten, data, interfaces, risico's) en risico op architecturale vervuiling wordt actief beheerst via reviews, architectuurregels of dependency checks; de relatie tussen architectuurdocument en code is aantoonbaar. |                        |
 
 ---
 
 ## Leeruitkomst 6 – Realiseren
 
-**De student definieert en borgt de functionele kwaliteit van software volgens de ISO 25010-normen. De student ontwerpt
-en realiseert op basis van het object georiënteerd programmeermodel. De student past SOLID-principes en Gang of Four
-design patterns toe. De student evalueert en
-verbetert de onderhoudbaarheid en testbaarheid van de resulterende software aan de hand van clean code, declarativiteit
-en best practices.**
+**De student realiseert software die aantoonbaar voldoet aan functionele eisen en architectuurkaders. De student past
+ontwerpprincipes en patterns bewust toe, operationaliseert relevante kwaliteitsattributen in code en tests, en verbetert
+onderhoudbaarheid en testbaarheid iteratief.**
 
-| Hier kun je nog verbeteren | Indicatoren 'op niveau'                                                                                                                                                                                                                              | Dit heb je goed gedaan |
-|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-|                            | **6.1 Functionele kwaliteit is gedefinieerd en geborgd:** acceptatiecriteria + tests die aantonen dat functionaliteit klopt (unit/integratie/API/end-to-end)                                                                                         |                        |
-|                            | **6.2 ISO 25010 is concreet vertaald naar "wat testen we":** bijv. correctness (asserties), functional completeness (coverage op stories), appropriateness (doel bereikt)                                                                            |                        |
-|                            | **6.7 Spring Boot + persistentie correct ingezet:** duidelijke lagen (controller/service/repository), transacties waar nodig, mapping/validatie, en persistente modellen passend bij domein                                                          |                        |
-|                            | **6.8 Onderhoudbaarheid/testbaarheid is geëvalueerd en verbeterd:** refactors met reden (clean code, declarativiteit), testbaarheid verbeterd (DI, smaller methods, pure functions), en best practices toegepast (naming, immutability waar passend) |                        |
-|                            | **5.7 Code past aantoonbaar bij de architectuur:** package-structuur/laaggrenzen worden bewaakt (bijv. geen domain↔infra leaks), en dit blijkt uit code-review/architectuurregels/conventies                                                         |                        |
+| Hier kun je nog verbeteren | Indicatoren 'op niveau'                                                                                                                                                                                                                                                               | Dit heb je goed gedaan |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
+|                            | **6.1 De student realiseert werkende software conform acceptatiecriteria:** functioneel gedrag is aantoonbaar correct met passende testniveaus (unit/integratie/API/end-to-end waar relevant).                                                                                        |                        |
+|                            | **6.2 Code en implementatie zijn in lijn met architectuur en domein:** laaggrenzen, package-structuur, domeinlogica, validatie, mapping en persistentie zijn consistent en uitlegbaar toegepast (bijv. duidelijke lagen controller/service/repository, transacties waar nodig).       |                        |
+|                            | **6.3 Ontwerpprincipes en patterns zijn zichtbaar in code:** SOLID, ICE en relevante GoF-patterns zijn bewust toegepast met concrete motivatie per principe/pattern; traceerbaar in code en/of PR's, inclusief toelichting op het alternatief.                                        |                        |
+|                            | **6.4 Kwaliteitsattributen zijn vertaald naar realiseerbare en testbare code-eisen:** relevante ISO 25010-aspecten (zoals correctheid, onderhoudbaarheid, flexibiliteit) zijn geoperationaliseerd in implementatiekeuzes en tests.                                                    |                        |
+|                            | **6.5 Onderhoudbaarheid en testbaarheid worden iteratief verbeterd:** refactors en codeverbeteringen zijn beargumenteerd en aantoonbaar gericht op leesbaarheid, wijzigbaarheid en testbaarheid (bijv. DI, kleinere methoden, pure functions, naamgeving, immutability waar passend). |                        |
 
 ---
 
 ## Leeruitkomst 7 – Manage & Control
 
-**De student borgt iteratief dat de programmacode conform ontwerp is en continu voldoet aan kwaliteitsnormen die passend
-zijn voor het systeem. De student integreert en publiceert in teamverband continu een webapplicatie op een (cloud)
-platform. De student past een iteratief ontwikkelproces toe om in teamverband stap voor stap een product of oplossing te
-verbeteren op basis van feedback en evaluatie van eerdere versies.**
+**De student borgt in continu de softwarekwaliteit en voortgang door expliciete kwaliteitsnormen,
+geautomatiseerde CI/CD en navolgbare governance op ontwerp- en codeafspraken. De student werkt iteratief op basis van
+feedback en toont met metingen aan dat relevante kwaliteitsdoelen in de context worden gehaald.**
 
-| Hier kun je nog verbeteren | Indicatoren 'op niveau'                                                                                                                                                                    | Dit heb je goed gedaan |
-|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-|                            | **7.1 Conform ontwerp wordt bewaakt:** reviews + architectuur-/codeconventies + (waar mogelijk) automatische checks (linting, static analysis, arch rules)                                 |                        |
-|                            | **7.2 Kwaliteitsnormen zijn concreet:** afgesproken thresholds/regels (tests, coverage, formatting, security checks, performance budgets) en die draaien in CI                             |                        |
-|                            | **7.3 CI/CD is aantoonbaar teammatig ingericht:** pipeline stages (build/test/scan/package/deploy), met zichtbare runs per PR/merge                                                        |                        |
-|                            | **7.4 Continu integreren gebeurt echt:** atomic PR's, frequente merges, conflicts opgelost; bewijs via Git history/PR-ritme                                                                |                        |
-|                            | **7.5 Iteratief verbeteren op feedback:** feedbackbronnen + evaluatie (retro/demo/usertest) -> backlog-aanpassing -> volgende versie met verbeteringen; zichtbaar in changelog/issue links |                        |
-
----
-
-## Leeruitkomst 8 – ISO25010
-
-**De student ontwerpt en realiseert een modulair systeem met een passende mate van cohesie, dependency injection en
-coupling zodat de oplossing voldoet aan de ISO 25010 normen, performance efficiency, flexibility, onderhoudbaarheid die
-de context eist.**
-
-| Hier kun je nog verbeteren | Indicatoren 'op niveau'                                                                                                                                                                                       | Dit heb je goed gedaan |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-|                            | **8.1 Modulariteit is aantoonbaar:** modules/packages hebben duidelijke verantwoordelijkheden en grenzen; afhankelijkheden zijn bewust en beperkt                                                             |                        |
-|                            | **8.2 Cohesie en coupling zijn beargumenteerd:** voorbeelden waar je functies/klassen hebt gesplitst/samengevoegd om cohesie te verhogen of coupling te verlagen (met rationale)                              |                        |
-|                            | **8.4 ISO25010-eisen zijn vertaald naar meetbaar gedrag:** per relevante eigenschap (performance efficiency, flexibility, maintainability) staat *wat betekent dit in deze context* en *hoe tonen we het aan* |                        |
-|                            | **8.5 Performance efficiency is onderbouwd:** metingen (bijv. response times, load test, profiler) + gerichte optimalisaties met voor/na-resultaat                                                            |                        |
-|                            | **8.6 Flexibility is aangetoond:** uitbreidingen/varianten zijn mogelijk zonder grote rewrites (bijv. via configuratie, patterns, plugin/strategy); voorbeeld van change met beperkte impact                  |                        |
-|                            | **8.7 Onderhoudbaarheid is aantoonbaar verbeterd:** clean code, consistente architectuur, teststrategie, en documentatie die overdraagbaarheid ondersteunt                                                    |                        |
+| Hier kun je nog verbeteren | Indicatoren 'op niveau'                                                                                                                                                                                                                                          | Dit heb je goed gedaan |
+|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
+|                            | **7.1 Kwaliteit wordt gestuurd met expliciete normen en meetpunten:** het team hanteert concrete kwaliteitsafspraken (tests, coverage, style/static analysis, security/performance waar relevant) en maakt deze zichtbaar en controleerbaar.                     |                        |
+|                            | **7.2 Kwaliteitsborging is geautomatiseerd in CI/CD:** build-test-scan-package-deploy stappen zijn ingericht en worden structureel gebruikt in de PR/merge-flow; pipeline-runs zijn zichtbaar per PR/merge.                                                      |                        |
+|                            | **7.3 Conformiteit met ontwerp en afspraken wordt actief bewaakt:** reviews, architectuurregels en teamconventies voorkomen regressie en ongewenste afhankelijkheden; waar mogelijk ondersteund door automatische checks.                                        |                        |
+|                            | **7.4 Het team werkt aantoonbaar iteratief en feedback-gedreven:** feedback uit demo's, retro's, gebruikers of stakeholders leidt navolgbaar tot backlog- en productverbeteringen; zichtbaar in Git-history, PR-ritme, changelog of issue-links.                 |                        |
+|                            | **7.5 Relevante ISO 25010-doelen zijn meetbaar aangetoond:** voor minimaal performance efficiency, flexibiliteit en onderhoudbaarheid is duidelijk gemaakt wat "goed" betekent in deze context en hoe dit met concreet bewijs (metingen, voor/na) is aangetoond. |                        |
